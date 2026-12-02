@@ -3,7 +3,7 @@
   "attribution": "Fixture APY for mythyl scaffolding. Production data will join MoA&FW DES / UPAg / data.gov.in district Area–Production–Yield tables (GODL-India). District polygons join on LGD codes from the open LGD district layer.",
   "comparability": "Agricultural years are July–June (year N = N–(N+1)). Fixture rows use illustrative values for a small district sample so /crops runs before the APY and district-geo PRs merge. Prefer Final Estimates when swapping in live data; label any provisional year explicitly.",
   "districtsGeoPath": "/geo/india-districts.geojson",
-  "lgdProperty": "lgd_code",
+  "lgdProperty": "dist_lgd",
   "fixture": true,
   "sources": [
     {

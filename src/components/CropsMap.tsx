@@ -33,8 +33,23 @@ import {
   type CropId,
   type CropMetric,
 } from "@/lib/crops";
-import { INDIA_BOUNDS, INDIA_CENTER, INDIA_FIT_PADDING } from "@/lib/geo";
+import {
+  DISTRICT_LGD_PROP,
+  INDIA_BOUNDS,
+  INDIA_CENTER,
+  INDIA_DISTRICTS_URL,
+  INDIA_FIT_PADDING,
+  INDIA_STATES_URL,
+  isJoinableDistrictLgd,
+} from "@/lib/geo";
 import { CropsYears } from "./CropsYears";
+
+/** Keep non-joinable polygons (e.g. dist_lgd "0") out of APY fill/hit layers. */
+const JOINABLE_DISTRICT_FILTER: ExpressionSpecification = [
+  "all",
+  ["has", DISTRICT_LGD_PROP],
+  ["!=", ["to-string", ["get", DISTRICT_LGD_PROP]], "0"],
+];
 
 function prefersQuietMotion(): boolean {
   return window.matchMedia("(max-width: 800px), (prefers-reduced-motion: reduce)").matches;
@@ -47,22 +62,18 @@ function fitCountry(map: MapLibreMap) {
   });
 }
 
-function fillExpression(
-  crop: CropId,
-  year: number,
-  metric: CropMetric,
-  lgdProperty: string,
-): ExpressionSpecification {
+function fillExpression(crop: CropId, year: number, metric: CropMetric): ExpressionSpecification {
   const { min, max } = valueExtent(crop, year, metric);
   const pairs: (string | string)[] = [];
   for (const district of DISTRICTS) {
+    if (!isJoinableDistrictLgd(district.lgd_code)) continue;
     const row = rowForDistrict(district.lgd_code, crop, year);
     if (!row) continue;
     const value = metricValue(row, metric);
     if (value <= 0) continue;
     pairs.push(district.lgd_code, colorForMetric(value, min, max));
   }
-  return ["match", ["to-string", ["get", lgdProperty]], ...pairs, "#1c2418"] as unknown as ExpressionSpecification;
+  return ["match", ["to-string", ["get", DISTRICT_LGD_PROP]], ...pairs, "#1c2418"] as unknown as ExpressionSpecification;
 }
 
 export function CropsMap() {
@@ -80,7 +91,7 @@ export function CropsMap() {
   const paintFill = useCallback(() => {
     const map = mapRef.current;
     if (!map?.getLayer("district-fill")) return;
-    map.setPaintProperty("district-fill", "fill-color", fillExpression(crop, year, metric, META.lgdProperty));
+    map.setPaintProperty("district-fill", "fill-color", fillExpression(crop, year, metric));
   }, [crop, year, metric]);
 
   const showCountry = useCallback(() => {
@@ -111,8 +122,8 @@ export function CropsMap() {
         version: 8,
         glyphs: "https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf",
         sources: {
-          districts: { type: "geojson", data: META.districtsGeoPath },
-          india: { type: "geojson", data: "/geo/india-states.geojson" },
+          districts: { type: "geojson", data: INDIA_DISTRICTS_URL },
+          india: { type: "geojson", data: INDIA_STATES_URL },
         },
         layers: [
           { id: "background", type: "background", paint: { "background-color": "#0c110d" } },
@@ -136,8 +147,9 @@ export function CropsMap() {
             id: "district-fill",
             type: "fill",
             source: "districts",
+            filter: JOINABLE_DISTRICT_FILTER,
             paint: {
-              "fill-color": fillExpression(crop, year, metric, META.lgdProperty),
+              "fill-color": fillExpression(crop, year, metric),
               "fill-opacity": 0.92,
             },
           },
@@ -145,6 +157,7 @@ export function CropsMap() {
             id: "district-line",
             type: "line",
             source: "districts",
+            filter: JOINABLE_DISTRICT_FILTER,
             paint: {
               "line-color": "#d8c9a8",
               "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.5, 7, 1.2],
@@ -155,7 +168,7 @@ export function CropsMap() {
             id: "district-hot",
             type: "line",
             source: "districts",
-            filter: ["==", ["to-string", ["get", META.lgdProperty]], ""],
+            filter: ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], ""],
             paint: {
               "line-color": "#f2e6cc",
               "line-width": ["interpolate", ["linear"], ["zoom"], 4, 1.5, 7, 2.8],
@@ -188,26 +201,26 @@ export function CropsMap() {
     });
 
     map.on("mousemove", "district-fill", (event) => {
-      const raw = event.features?.[0]?.properties?.[META.lgdProperty];
-      const code = raw == null ? undefined : String(raw);
-      if (!code) return;
+      const raw = event.features?.[0]?.properties?.[DISTRICT_LGD_PROP];
+      const code = raw == null ? "" : String(raw);
+      if (!isJoinableDistrictLgd(code)) return;
       map.getCanvas().style.cursor = "pointer";
       setHoveredLgd(code);
       if (map.getLayer("district-hot")) {
-        map.setFilter("district-hot", ["==", ["to-string", ["get", META.lgdProperty]], code]);
+        map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], code]);
       }
     });
     map.on("mouseleave", "district-fill", () => {
       map.getCanvas().style.cursor = "";
       setHoveredLgd(null);
       if (map.getLayer("district-hot") && !selectedRef.current) {
-        map.setFilter("district-hot", ["==", ["to-string", ["get", META.lgdProperty]], ""]);
+        map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], ""]);
       }
     });
     map.on("click", "district-fill", (event) => {
-      const raw = event.features?.[0]?.properties?.[META.lgdProperty];
-      const code = raw == null ? undefined : String(raw);
-      if (!code) return;
+      const raw = event.features?.[0]?.properties?.[DISTRICT_LGD_PROP];
+      const code = raw == null ? "" : String(raw);
+      if (!isJoinableDistrictLgd(code)) return;
       if (selectedRef.current === code) {
         setSelectedLgd(null);
         fitCountry(map);
@@ -258,7 +271,7 @@ export function CropsMap() {
     const map = mapRef.current;
     if (!map?.getLayer("district-hot")) return;
     const code = selectedLgd ?? hoveredLgd ?? "";
-    map.setFilter("district-hot", ["==", ["to-string", ["get", META.lgdProperty]], code]);
+    map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], code]);
   }, [selectedLgd, hoveredLgd]);
 
   const focusLgd = selectedLgd ?? hoveredLgd;

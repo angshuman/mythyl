@@ -51,10 +51,16 @@ export type CropsMeta = {
   span: string;
   attribution: string;
   comparability: string;
-  /** Path under /public for LGD district polygons (sibling geo PR). */
+  /**
+   * Path under /public for LGD district polygons.
+   * Prefer `INDIA_DISTRICTS_URL` from `@/lib/geo` at runtime; this mirrors the geo PR contract.
+   */
   districtsGeoPath: string;
-  /** GeoJSON feature property that holds the LGD district code. */
-  lgdProperty: string;
+  /**
+   * GeoJSON feature property for the LGD district code.
+   * Must be `dist_lgd` (see `DISTRICT_LGD_PROP`); exclude `"0"` from joins.
+   */
+  lgdProperty: "dist_lgd" | string;
   fixture: boolean;
   sources: { title: string; url: string; year?: number }[];
 };

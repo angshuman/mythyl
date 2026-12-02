@@ -47,7 +47,9 @@ export function cropOf(id: string): CropDef | undefined {
 }
 
 export function districtOf(lgdCode: string): CropDistrict | undefined {
-  return DISTRICT_BY_LGD.get(String(lgdCode));
+  const code = String(lgdCode);
+  if (code === "0") return undefined;
+  return DISTRICT_BY_LGD.get(code);
 }
 
 export function formatAgYear(year: number): string {
