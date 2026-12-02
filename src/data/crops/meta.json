@@ -1,0 +1,30 @@
+{
+  "span": "2019–20 to 2023–24",
+  "attribution": "Fixture APY for mythyl scaffolding. Production data will join MoA&FW DES / UPAg / data.gov.in district Area–Production–Yield tables (GODL-India). District polygons join on LGD codes from the open LGD district layer.",
+  "comparability": "Agricultural years are July–June (year N = N–(N+1)). Fixture rows use illustrative values for a small district sample so /crops runs before the APY and district-geo PRs merge. Prefer Final Estimates when swapping in live data; label any provisional year explicitly.",
+  "districtsGeoPath": "/geo/india-districts.geojson",
+  "lgdProperty": "lgd_code",
+  "fixture": true,
+  "sources": [
+    {
+      "title": "DES crops APY report",
+      "url": "https://data.desagri.gov.in/website/crops-apy-report-web",
+      "year": 2025
+    },
+    {
+      "title": "UPAg districtwise APY API",
+      "url": "https://data.upag.gov.in/redoc",
+      "year": 2025
+    },
+    {
+      "title": "data.gov.in crop production statistics",
+      "url": "https://www.data.gov.in/dataset-group-name/crop-production-statistics",
+      "year": 2024
+    },
+    {
+      "title": "GODL-India open data license",
+      "url": "https://data.gov.in/government-open-data-license-india",
+      "year": 2012
+    }
+  ]
+}

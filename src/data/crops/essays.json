@@ -1,0 +1,32 @@
+[
+  {
+    "id": "district",
+    "title": "District grain, not plots",
+    "kicker": "Resolution",
+    "color": "#8fb573",
+    "paragraphs": [
+      "Open government APY stops at the district. Plot and village production are not published as a national time series, so this map paints LGD districts — the same unit DES and UPAg report.",
+      "When district boundaries split or merge, the join key is the LGD code, not the English name. Missing cells stay missing; we do not invent yields."
+    ]
+  },
+  {
+    "id": "years",
+    "title": "Five agricultural years",
+    "kicker": "Time",
+    "color": "#c9a66b",
+    "paragraphs": [
+      "The scrubber walks agricultural years (July–June). Final Estimates lag the farm season; a provisional newest year should be labelled until DES settles it.",
+      "Season still matters: Kharif rice and Rabi wheat are different rows. Whole-year sugarcane sits beside them without being forced into a monsoon bin."
+    ]
+  },
+  {
+    "id": "crops",
+    "title": "Major cereals and cash crops",
+    "kicker": "Basket",
+    "color": "#d4a574",
+    "paragraphs": [
+      "The first cut keeps a short basket — rice, wheat, maize, sugarcane, cotton, soybean, mustard, tur — so the choropleth stays readable.",
+      "Production (tonnes), area (hectares), and yield can be swapped without changing the geography. Cotton units follow whatever the upstream DES table publishes."
+    ]
+  }
+]

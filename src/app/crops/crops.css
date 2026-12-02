@@ -1,0 +1,156 @@
+.map-page[data-atlas="crops"] {
+  --ink: #0c110d;
+  --small: #8fb573;
+  --medium: #c9a66b;
+  --large: #7a5a38;
+}
+
+.map-page[data-atlas="crops"] .map-tools-label {
+  background: #0c110d;
+}
+
+.map-page[data-atlas="crops"] .map-tools-row {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 0.65rem 1rem;
+  align-items: center;
+}
+
+.map-page[data-atlas="crops"] .map-tools .map-filters {
+  flex-wrap: wrap;
+}
+
+.map-page[data-atlas="crops"] .map-tools .map-filters button {
+  padding: 0.36rem 0.72rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  min-height: 2rem;
+}
+
+.map-page[data-atlas="crops"] .map-tools .map-filters button .swatch {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 2px;
+}
+
+.map-page[data-atlas="crops"] .map-slider {
+  flex: 1 1 16rem;
+  min-width: 14rem;
+}
+
+.map-page[data-atlas="crops"] .map-slider input[type="range"] {
+  accent-color: #8fb573;
+}
+
+.crops-map,
+.crops-map.maplibregl-map {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.map-page[data-atlas="crops"] .map-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.map-page[data-atlas="crops"] .map-shell.crop-shell-open {
+  grid-template-columns: minmax(0, 1fr) min(28rem, 42%);
+}
+
+.map-page[data-atlas="crops"] .map-shell .map-canvas {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.map-shell[data-atlas="crops"] .maplibregl-ctrl-bottom-left {
+  display: none;
+}
+
+.map-page[data-atlas="crops"] .crop-panel .card-close {
+  margin-top: 0;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.74rem;
+}
+
+.map-page[data-atlas="crops"] .years {
+  border-top: 1px solid rgba(143, 181, 115, 0.22);
+  background:
+    radial-gradient(1200px 280px at 50% -40px, rgba(143, 181, 115, 0.06), transparent 70%),
+    #0c110d;
+}
+
+.map-page[data-atlas="crops"] .years-kicker {
+  color: #8fb573;
+}
+
+.map-page[data-atlas="crops"] .crop-years-head {
+  align-items: flex-start;
+}
+
+.map-page[data-atlas="crops"] .years-note {
+  margin: 0.55rem 0 0;
+  max-width: 52rem;
+  color: var(--paper-dim);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.crop-year-rail {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.55rem;
+  padding: 0.85rem 1.5rem 1.4rem;
+}
+
+.crop-year-rail button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba(231, 220, 200, 0.16);
+  background: rgba(7, 8, 6, 0.35);
+  color: var(--paper);
+  text-align: left;
+  cursor: pointer;
+}
+
+.crop-year-rail button strong {
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.crop-year-rail button span {
+  color: var(--paper-dim);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.crop-year-rail button.on {
+  border-color: rgba(143, 181, 115, 0.55);
+  background: rgba(143, 181, 115, 0.1);
+}
+
+@media (max-width: 800px) {
+  .map-page[data-atlas="crops"] .map-shell.crop-shell-open {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .map-page[data-atlas="crops"] .crop-panel {
+    max-height: 42%;
+  }
+
+  .map-page[data-atlas="crops"] .map-tools {
+    padding-bottom: 0.35rem;
+  }
+}
