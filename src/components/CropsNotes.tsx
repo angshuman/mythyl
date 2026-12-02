@@ -21,7 +21,10 @@ export function CropsNotes() {
               <b>Summer</b> — hot-weather / Zaid (~Mar–Jun); thinner coverage
             </li>
             <li>
-              <b>Whole year</b> — one annual row (e.g. long-duration crops); do not invent it by summing seasons
+              <b>Whole year</b> — one annual row (e.g. long-duration crops); not included in All seasons
+            </li>
+            <li>
+              <b>All seasons</b> — map-derived sum of Kharif + Rabi + Summer for one crop; not a DES annual cell
             </li>
           </ul>
         </article>

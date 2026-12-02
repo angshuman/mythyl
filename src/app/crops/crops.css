@@ -33,13 +33,56 @@
   border-radius: 2px;
 }
 
-.map-page[data-atlas="crops"] .map-slider {
-  flex: 1 1 16rem;
-  min-width: 14rem;
+.map-page[data-atlas="crops"] .map-slider.crop-year-slider {
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  box-sizing: border-box;
+  gap: 0.55rem;
 }
 
-.map-page[data-atlas="crops"] .map-slider input[type="range"] {
+.map-page[data-atlas="crops"] .crop-year-step {
+  flex: 0 0 auto;
+}
+
+.map-page[data-atlas="crops"] .crop-year-label {
+  flex: 0 0 5.6rem;
+  width: 5.6rem;
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+  font-size: 1.2rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.map-page[data-atlas="crops"] .crop-year-range {
+  flex: 1 1 auto;
+  min-width: 7rem;
+  width: 100%;
+  margin: 0;
   accent-color: #8fb573;
+}
+
+.map-page[data-atlas="crops"] .crop-year-status {
+  flex: 0 0 5.4rem;
+  width: 5.4rem;
+  text-align: right;
+  font-style: normal;
+  color: var(--paper-dim);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.map-page[data-atlas="crops"] .crop-season-note {
+  margin: 0.15rem 0 0;
+  padding: 0 0.1rem;
+  color: var(--paper-dim);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  max-width: 48rem;
 }
 
 .crops-map,
@@ -76,6 +119,81 @@
   margin-top: 0;
   padding: 0.4rem 0.85rem;
   font-size: 0.74rem;
+}
+
+.map-page[data-atlas="crops"] .crop-panel {
+  overflow: auto;
+}
+
+.crop-stack {
+  margin-top: 0.85rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid rgba(231, 220, 200, 0.14);
+}
+
+.crop-stack-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.crop-stack h3 {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+
+.crop-stack-readout {
+  color: var(--paper-dim);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.crop-stack svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.crop-stack-tick {
+  fill: rgba(231, 220, 200, 0.45);
+  font-size: 8px;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.crop-stack-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.7rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.crop-stack-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  color: var(--paper-dim);
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+}
+
+.crop-stack-legend i {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 1px;
+}
+
+.crop-stack-empty,
+.crop-panel-footnote {
+  color: var(--paper-dim);
+  font-size: 0.8rem;
+  line-height: 1.4;
 }
 
 .map-page[data-atlas="crops"] .years {

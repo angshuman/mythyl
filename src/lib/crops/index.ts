@@ -96,6 +96,30 @@ export const SEASON_LABEL: Record<CropSeason, string> = {
   whole_year: "Whole year",
 };
 
+/** Map/chart season control: a single APY season, or a derived sum of monsoon seasons. */
+export type SeasonFilter = CropSeason | "all";
+
+/** Seasons included in the derived “All seasons (sum)” total — never `whole_year`. */
+export const SUM_SEASONS: CropSeason[] = ["kharif", "rabi", "summer"];
+
+export const DEFAULT_SEASON_FILTER: SeasonFilter = "all";
+
+export const SEASON_FILTER_LABEL: Record<string, string> = {
+  all: "All seasons",
+  ...SEASON_LABEL,
+};
+
+export const ALL_SEASONS_DISCLAIMER =
+  "All seasons sums Kharif + Rabi + Summer for this crop — a derived total, not a DES annual row.";
+
+export function resolveSeasons(filter: SeasonFilter): CropSeason[] {
+  return filter === "all" ? SUM_SEASONS : [filter];
+}
+
+export function seasonFilterLabel(filter: SeasonFilter): string {
+  return filter === "all" ? "All seasons (sum)" : SEASON_LABEL[filter];
+}
+
 export function yearStatus(year: AgYear): ApyStatus | undefined {
   return META.years.find((y) => y.year === year)?.status;
 }
@@ -135,22 +159,87 @@ export function seasonsFor(crop: CropSlug, year: AgYear): CropSeason[] {
   return Array.from(new Set(filterApy(year, { crop }).map((row) => row.season))).sort();
 }
 
+export type ApySnapshot = {
+  area_ha: number;
+  production_tonnes: number;
+  yield: number | null;
+  season: SeasonFilter;
+  derived: boolean;
+};
+
+function emptySnapshot(season: SeasonFilter): ApySnapshot {
+  return {
+    area_ha: 0,
+    production_tonnes: 0,
+    yield: null,
+    season,
+    derived: season === "all",
+  };
+}
+
+/** District × crop × year snapshot for a season filter (single season or K+R+S sum). */
+export function snapshotForDistrict(
+  distLgd: string,
+  crop: CropSlug,
+  year: AgYear,
+  season: SeasonFilter,
+): ApySnapshot | null {
+  const code = String(distLgd);
+  if (!code || code === "0") return null;
+  const seasons = resolveSeasons(season);
+  let area = 0;
+  let production = 0;
+  let hit = false;
+  for (const part of seasons) {
+    const row = filterApy(year, { crop, season: part, dist_lgd: code })[0];
+    if (!row) continue;
+    hit = true;
+    if (row.area_ha != null) area += row.area_ha;
+    if (row.production_tonnes != null) production += row.production_tonnes;
+  }
+  if (!hit) return null;
+  const snap = emptySnapshot(season);
+  snap.area_ha = area;
+  snap.production_tonnes = production;
+  snap.yield = area > 0 ? (production * 1000) / area : null;
+  return snap;
+}
+
 export function rowForDistrict(
   distLgd: string,
   crop: CropSlug,
   year: AgYear,
-  season?: CropSeason,
+  season?: CropSeason | SeasonFilter,
 ): CropApyRow | undefined {
   const code = String(distLgd);
   if (!code || code === "0") return undefined;
-  const resolved = season ?? defaultSeason(crop, year);
-  return filterApy(year, { crop, season: resolved, dist_lgd: code })[0];
+  const filter = (season ?? defaultSeason(crop, year)) as SeasonFilter;
+  if (filter === "all") {
+    const snap = snapshotForDistrict(code, crop, year, "all");
+    if (!snap) return undefined;
+    return {
+      dist_lgd: code,
+      crop,
+      season: "kharif",
+      year,
+      area_ha: snap.area_ha,
+      production_tonnes: snap.production_tonnes,
+      yield: snap.yield ?? undefined,
+    };
+  }
+  return filterApy(year, { crop, season: filter, dist_lgd: code })[0];
 }
 
 export function metricValue(row: CropApyRow, metric: CropMetric): number | null {
   if (metric === "area") return row.area_ha ?? null;
   if (metric === "yield") return row.yield ?? null;
   return row.production_tonnes ?? null;
+}
+
+export function metricFromSnapshot(snap: ApySnapshot, metric: CropMetric): number | null {
+  if (metric === "area") return snap.area_ha > 0 ? snap.area_ha : null;
+  if (metric === "production") return snap.production_tonnes > 0 ? snap.production_tonnes : null;
+  return snap.yield != null && snap.yield > 0 ? snap.yield : null;
 }
 
 export function formatMetric(value: number, metric: CropMetric): string {
@@ -160,16 +249,45 @@ export function formatMetric(value: number, metric: CropMetric): string {
   return `${Math.round(value).toLocaleString("en-IN")} t`;
 }
 
+/** Per-district metric values for choropleth paint (supports All-seasons sum). */
+export function districtMetricMap(
+  crop: CropSlug,
+  year: AgYear,
+  metric: CropMetric,
+  season: SeasonFilter,
+): Map<string, number> {
+  const out = new Map<string, number>();
+  if (season === "all") {
+    const codes = new Set<string>();
+    for (const part of SUM_SEASONS) {
+      for (const row of filterApy(year, { crop, season: part })) {
+        if (row.dist_lgd && row.dist_lgd !== "0") codes.add(row.dist_lgd);
+      }
+    }
+    for (const code of codes) {
+      const snap = snapshotForDistrict(code, crop, year, "all");
+      if (!snap) continue;
+      const value = metricFromSnapshot(snap, metric);
+      if (value != null && value > 0) out.set(code, value);
+    }
+    return out;
+  }
+  for (const row of filterApy(year, { crop, season })) {
+    if (!row.dist_lgd || row.dist_lgd === "0") continue;
+    const value = metricValue(row, metric);
+    if (value != null && value > 0) out.set(row.dist_lgd, value);
+  }
+  return out;
+}
+
 export function valueExtent(
   crop: CropSlug,
   year: AgYear,
   metric: CropMetric,
-  season?: CropSeason,
+  season?: CropSeason | SeasonFilter,
 ): { min: number; max: number } {
-  const resolved = season ?? defaultSeason(crop, year);
-  const values = filterApy(year, { crop, season: resolved })
-    .map((row) => metricValue(row, metric))
-    .filter((value): value is number => value != null && value > 0);
+  const filter = (season ?? DEFAULT_SEASON_FILTER) as SeasonFilter;
+  const values = Array.from(districtMetricMap(crop, year, metric, filter).values());
   if (!values.length) return { min: 0, max: 1 };
   return { min: Math.min(...values), max: Math.max(...values) };
 }
@@ -243,21 +361,23 @@ export type StateYearValue = {
 };
 
 /**
- * District APY → state production series for one crop×season across all shipped years.
- * Skips non-joinable `dist_lgd` and null production.
+ * District APY → state production series for one crop×season filter across all shipped years.
+ * Skips non-joinable `dist_lgd` and null production. `all` sums Kharif+Rabi+Summer only.
  */
-export function stateProductionSeries(crop: CropSlug, season: CropSeason): StateYearValue[] {
+export function stateProductionSeries(crop: CropSlug, season: SeasonFilter): StateYearValue[] {
   const byState = new Map<string, StateYearValue>();
   for (const year of AG_YEARS) {
-    for (const row of filterApy(year, { crop, season })) {
-      if (!row.dist_lgd || row.dist_lgd === "0") continue;
-      const value = row.production_tonnes;
-      if (value == null || !(value > 0)) continue;
-      const key = stateKeyOf(row);
-      const current = byState.get(key) ?? { key, label: stateLabelOf(row), byYear: {} };
-      current.byYear[year] = (current.byYear[year] ?? 0) + value;
-      if (!current.label || current.label === "Unknown") current.label = stateLabelOf(row);
-      byState.set(key, current);
+    for (const part of resolveSeasons(season)) {
+      for (const row of filterApy(year, { crop, season: part })) {
+        if (!row.dist_lgd || row.dist_lgd === "0") continue;
+        const value = row.production_tonnes;
+        if (value == null || !(value > 0)) continue;
+        const key = stateKeyOf(row);
+        const current = byState.get(key) ?? { key, label: stateLabelOf(row), byYear: {} };
+        current.byYear[year] = (current.byYear[year] ?? 0) + value;
+        if (!current.label || current.label === "Unknown") current.label = stateLabelOf(row);
+        byState.set(key, current);
+      }
     }
   }
   return Array.from(byState.values());
@@ -274,7 +394,7 @@ export type TrendFacet = {
  */
 export function productionTrendFacets(
   crop: CropSlug,
-  season: CropSeason,
+  season: SeasonFilter,
   opts: { topN?: number; rankYear?: AgYear; includeIndia?: boolean } = {},
 ): { facets: TrendFacet[]; india: TrendFacet | null; rankYear: AgYear } {
   const topN = opts.topN ?? 8;
@@ -314,4 +434,83 @@ export function productionTrendFacets(
       ? null
       : { key: "india", label: "All India", points: toPoints(indiaByYear) };
   return { facets, india, rankYear };
+}
+
+export type StackedYear = {
+  agYear: AgYear;
+  year: number;
+  /** Production tonnes by crop slug. */
+  byCrop: Partial<Record<CropSlug, number>>;
+  total: number;
+};
+
+function productionForScope(
+  year: AgYear,
+  crop: CropSlug,
+  season: SeasonFilter,
+  scope: { dist_lgd?: string; stateKey?: string },
+): number {
+  let total = 0;
+  for (const part of resolveSeasons(season)) {
+    for (const row of filterApy(year, { crop, season: part, dist_lgd: scope.dist_lgd })) {
+      if (!row.dist_lgd || row.dist_lgd === "0") continue;
+      if (scope.stateKey && stateKeyOf(row) !== scope.stateKey) continue;
+      if (row.production_tonnes != null && row.production_tonnes > 0) total += row.production_tonnes;
+    }
+  }
+  return total;
+}
+
+/** Stacked production by crop over years for one district (season filter applied). */
+export function districtCropStack(distLgd: string, season: SeasonFilter): StackedYear[] {
+  const code = String(distLgd);
+  return AG_YEARS.map((agYear) => {
+    const byCrop: Partial<Record<CropSlug, number>> = {};
+    let total = 0;
+    for (const crop of CROPS) {
+      const value = productionForScope(agYear, crop, season, { dist_lgd: code });
+      if (value > 0) {
+        byCrop[crop] = value;
+        total += value;
+      }
+    }
+    return { agYear, year: yearStart(agYear), byCrop, total };
+  }).filter((row) => Number.isFinite(row.year));
+}
+
+/** Stacked production by crop over years for one state key (`state_id` or `lgd:…`). */
+export function stateCropStack(stateKey: string, season: SeasonFilter): StackedYear[] {
+  return AG_YEARS.map((agYear) => {
+    const byCrop: Partial<Record<CropSlug, number>> = {};
+    let total = 0;
+    for (const crop of CROPS) {
+      const value = productionForScope(agYear, crop, season, { stateKey });
+      if (value > 0) {
+        byCrop[crop] = value;
+        total += value;
+      }
+    }
+    return { agYear, year: yearStart(agYear), byCrop, total };
+  }).filter((row) => Number.isFinite(row.year));
+}
+
+export function focusStateKey(focus: {
+  state_id?: string;
+  state_lgd?: string;
+}): string | null {
+  if (focus.state_id) return focus.state_id;
+  if (focus.state_lgd) return `lgd:${focus.state_lgd}`;
+  return null;
+}
+
+export function focusStateLabel(focus: {
+  state_id?: string;
+  state_lgd?: string;
+  stname?: string;
+}): string {
+  if (focus.state_id) return titleFromStateId(focus.state_id);
+  if (focus.state_lgd && EXTRA_STATE_LABELS[focus.state_lgd]) return EXTRA_STATE_LABELS[focus.state_lgd];
+  if (focus.stname) return focus.stname;
+  if (focus.state_lgd) return `State LGD ${focus.state_lgd}`;
+  return "Parent state";
 }

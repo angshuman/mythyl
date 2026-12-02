@@ -2,13 +2,13 @@
 
 import { useMemo, useState } from "react";
 import {
-  SEASON_LABEL,
   cropOf,
   formatMetric,
   productionTrendFacets,
+  seasonFilterLabel,
   type AgYear,
-  type CropSeason,
   type CropSlug,
+  type SeasonFilter,
   type TrendFacet,
 } from "@/lib/crops";
 
@@ -117,7 +117,7 @@ export function CropsTrends({
   year,
 }: {
   crop: CropSlug;
-  season: CropSeason;
+  season: SeasonFilter;
   year: AgYear;
 }) {
   const cropDef = cropOf(crop);
@@ -137,7 +137,9 @@ export function CropsTrends({
       <section className="section crop-trends" id="trends" data-atlas="crops">
         <p className="map-kicker">Trends</p>
         <h2>Production by state</h2>
-        <p>No state series for {cropDef?.label ?? crop} · {SEASON_LABEL[season]} in the shipped years.</p>
+        <p>
+          No state series for {cropDef?.label ?? crop} · {seasonFilterLabel(season)} in the shipped years.
+        </p>
       </section>
     );
   }
@@ -146,7 +148,7 @@ export function CropsTrends({
     <section className="section crop-trends" id="trends" data-atlas="crops">
       <p className="map-kicker">Trends · district roll-up</p>
       <h2>
-        Production by state · {cropDef?.label ?? crop} · {SEASON_LABEL[season]}
+        Production by state · {cropDef?.label ?? crop} · {seasonFilterLabel(season)}
       </h2>
       <p className="crop-trends-lede">
         Small multiples of total production (tonnes) across agricultural years. Top states ranked on {rankYear} Final;

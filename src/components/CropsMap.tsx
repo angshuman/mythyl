@@ -16,25 +16,31 @@ if (typeof window !== "undefined") {
 
 import {
   AG_YEARS,
+  ALL_SEASONS_DISCLAIMER,
   CROP_DEFS,
+  DEFAULT_SEASON_FILTER,
   DEFAULT_YEAR,
   META,
   METRIC_LABEL,
   SEASON_LABEL,
   colorForMetric,
   cropOf,
-  defaultSeason,
-  filterApy,
+  districtCropStack,
+  districtMetricMap,
+  focusStateKey,
+  focusStateLabel,
   formatMetric,
-  metricValue,
-  rowForDistrict,
+  metricFromSnapshot,
+  seasonFilterLabel,
   seasonsFor,
+  snapshotForDistrict,
+  stateCropStack,
   valueExtent,
   yearStatus,
   type AgYear,
   type CropMetric,
-  type CropSeason,
   type CropSlug,
+  type SeasonFilter,
 } from "@/lib/crops";
 import {
   DISTRICT_LGD_PROP,
@@ -47,6 +53,7 @@ import {
   isJoinableDistrictLgd,
 } from "@/lib/geo";
 import { CropsNotes } from "./CropsNotes";
+import { CropsStackedChart } from "./CropsStackedChart";
 import { CropsTrends } from "./CropsTrends";
 import { CropsYears } from "./CropsYears";
 
@@ -62,6 +69,7 @@ type FocusDistrict = {
   dtname: string;
   stname?: string;
   state_id?: string;
+  state_lgd?: string;
 };
 
 function prefersQuietMotion(): boolean {
@@ -79,15 +87,13 @@ function fillExpression(
   crop: CropSlug,
   year: AgYear,
   metric: CropMetric,
-  season: CropSeason,
+  season: SeasonFilter,
 ): ExpressionSpecification {
   const { min, max } = valueExtent(crop, year, metric, season);
   const pairs: (string | string)[] = [];
-  for (const row of filterApy(year, { crop, season })) {
-    if (!isJoinableDistrictLgd(row.dist_lgd)) continue;
-    const value = metricValue(row, metric);
-    if (value == null || value <= 0) continue;
-    pairs.push(row.dist_lgd, colorForMetric(value, min, max));
+  for (const [code, value] of districtMetricMap(crop, year, metric, season)) {
+    if (!isJoinableDistrictLgd(code) || value <= 0) continue;
+    pairs.push(code, colorForMetric(value, min, max));
   }
   if (!pairs.length) {
     return "#1c2418" as unknown as ExpressionSpecification;
@@ -105,6 +111,7 @@ function featureFocus(feature: GeoJSON.Feature | undefined): FocusDistrict | nul
     dtname: String(props.dtname ?? props.name ?? `LGD ${code}`),
     stname: props.stname != null ? String(props.stname) : undefined,
     state_id: props.state_id != null ? String(props.state_id) : undefined,
+    state_lgd: props.state_lgd != null ? String(props.state_lgd) : undefined,
   };
 }
 
@@ -114,7 +121,7 @@ export function CropsMap() {
   const centersRef = useRef<Map<string, [number, number]>>(new Map());
   const [crop, setCrop] = useState<CropSlug>("rice");
   const [year, setYear] = useState<AgYear>(DEFAULT_YEAR);
-  const [season, setSeason] = useState<CropSeason>(() => defaultSeason("rice", DEFAULT_YEAR));
+  const [season, setSeason] = useState<SeasonFilter>(DEFAULT_SEASON_FILTER);
   const [metric, setMetric] = useState<CropMetric>("production");
   const [hovered, setHovered] = useState<FocusDistrict | null>(null);
   const [selected, setSelected] = useState<FocusDistrict | null>(null);
@@ -125,8 +132,11 @@ export function CropsMap() {
   const availableSeasons = useMemo(() => seasonsFor(crop, year), [crop, year]);
 
   useEffect(() => {
-    const next = defaultSeason(crop, year);
-    setSeason((current) => (availableSeasons.includes(current) ? current : next));
+    setSeason((current) => {
+      if (current === "all") return current;
+      if (availableSeasons.includes(current)) return current;
+      return DEFAULT_SEASON_FILTER;
+    });
   }, [crop, year, availableSeasons]);
 
   const paintFill = useCallback(() => {
@@ -338,13 +348,22 @@ export function CropsMap() {
   }, [selected, hovered]);
 
   const focus = selected ?? hovered;
-  const focusRow = focus ? rowForDistrict(focus.dist_lgd, crop, year, season) : undefined;
+  const focusSnap = focus ? snapshotForDistrict(focus.dist_lgd, crop, year, season) : null;
   const cropDef = cropOf(crop);
   const yearIndex = Math.max(0, AG_YEARS.indexOf(year));
   const status = yearStatus(year);
   const covered = useMemo(
-    () => filterApy(year, { crop, season }).filter((row) => isJoinableDistrictLgd(row.dist_lgd)).length,
-    [crop, year, season],
+    () => districtMetricMap(crop, year, metric, season).size,
+    [crop, year, metric, season],
+  );
+  const selectedStateKey = selected ? focusStateKey(selected) : null;
+  const districtStack = useMemo(
+    () => (selected ? districtCropStack(selected.dist_lgd, season) : []),
+    [selected, season],
+  );
+  const stateStack = useMemo(
+    () => (selectedStateKey ? stateCropStack(selectedStateKey, season) : []),
+    [selectedStateKey, season],
   );
 
   return (
@@ -358,7 +377,7 @@ export function CropsMap() {
             </p>
             <h1>Crop production in India</h1>
             <em className="map-tools-count">
-              {covered} districts · {cropDef?.label ?? crop} · {SEASON_LABEL[season]} ·{" "}
+              {covered} districts · {cropDef?.label ?? crop} · {seasonFilterLabel(season)} ·{" "}
               {METRIC_LABEL[metric].toLowerCase()}
             </em>
           </div>
@@ -379,47 +398,56 @@ export function CropsMap() {
                   {METRIC_LABEL[item]}
                 </button>
               ))}
+              <button
+                type="button"
+                className={season === "all" ? "on" : ""}
+                title={ALL_SEASONS_DISCLAIMER}
+                onClick={() => setSeason("all")}
+              >
+                All seasons
+              </button>
               {availableSeasons.map((item) => (
                 <button
                   key={item}
                   type="button"
                   className={season === item ? "on" : ""}
-                  title={item === defaultSeason(crop, year) ? "Default season for this crop" : undefined}
                   onClick={() => setSeason(item)}
                 >
                   {SEASON_LABEL[item]}
                 </button>
               ))}
             </div>
-            <div className="map-slider" aria-label="Agricultural year">
+            <div className="map-slider crop-year-slider" aria-label="Agricultural year">
               <button
                 type="button"
+                className="crop-year-step"
                 disabled={yearIndex <= 0}
                 onClick={() => setYear(AG_YEARS[Math.max(0, yearIndex - 1)])}
               >
                 −
               </button>
-              <label>
-                <span>{year}</span>
-                <input
-                  type="range"
-                  min={0}
-                  max={Math.max(0, AG_YEARS.length - 1)}
-                  step={1}
-                  value={yearIndex}
-                  onChange={(event) => setYear(AG_YEARS[Number(event.target.value)] ?? DEFAULT_YEAR)}
-                />
-              </label>
+              <span className="crop-year-label">{year}</span>
+              <input
+                type="range"
+                className="crop-year-range"
+                min={0}
+                max={Math.max(0, AG_YEARS.length - 1)}
+                step={1}
+                value={yearIndex}
+                onChange={(event) => setYear(AG_YEARS[Number(event.target.value)] ?? DEFAULT_YEAR)}
+              />
               <button
                 type="button"
+                className="crop-year-step"
                 disabled={yearIndex >= AG_YEARS.length - 1}
                 onClick={() => setYear(AG_YEARS[Math.min(AG_YEARS.length - 1, yearIndex + 1)])}
               >
                 +
               </button>
-              <em>{status ?? "year"}</em>
+              <em className="crop-year-status">{status ?? "year"}</em>
             </div>
           </div>
+          {season === "all" ? <p className="crop-season-note">{ALL_SEASONS_DISCLAIMER}</p> : null}
           <div className="map-tools-row">
             <p className="map-tools-label">Crop</p>
             <div className="map-filters map-legend">
@@ -445,16 +473,16 @@ export function CropsMap() {
               style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
             />
             {mapError ? <p className="map-error">{mapError}</p> : null}
-            {focus && focusRow && !selected ? (
+            {focus && focusSnap && !selected ? (
               <div className="map-tip state-hover">
                 <strong>{focus.dtname}</strong>
                 <span>
-                  {year} · {cropDef?.label} · {SEASON_LABEL[season]}
-                  {metricValue(focusRow, "production") != null
-                    ? ` · ${formatMetric(metricValue(focusRow, "production") as number, "production")}`
+                  {year} · {cropDef?.label} · {seasonFilterLabel(season)}
+                  {metricFromSnapshot(focusSnap, "production") != null
+                    ? ` · ${formatMetric(metricFromSnapshot(focusSnap, "production") as number, "production")}`
                     : ""}
-                  {metricValue(focusRow, "area") != null
-                    ? ` · ${formatMetric(metricValue(focusRow, "area") as number, "area")}`
+                  {metricFromSnapshot(focusSnap, "area") != null
+                    ? ` · ${formatMetric(metricFromSnapshot(focusSnap, "area") as number, "area")}`
                     : ""}
                 </span>
               </div>
@@ -465,7 +493,7 @@ export function CropsMap() {
               <div className="state-panel-head">
                 <div>
                   <p className="map-kicker">
-                    {(selected.stname ?? selected.state_id ?? "India").toString()} · LGD {selected.dist_lgd}
+                    {focusStateLabel(selected)} · LGD {selected.dist_lgd}
                   </p>
                   <h2>{selected.dtname}</h2>
                 </div>
@@ -473,45 +501,63 @@ export function CropsMap() {
                   India
                 </button>
               </div>
-              {focusRow ? (
+              {focusSnap ? (
                 <>
                   <div className="card-meta">
                     <span data-scale="union">{cropDef?.label}</span>
-                    <span data-scale="state">{SEASON_LABEL[season]}</span>
+                    <span data-scale="state">{seasonFilterLabel(season)}</span>
                     <span>
                       {year}
                       {status === "provisional" ? " · provisional" : ""}
                     </span>
                   </div>
                   <p className="spark-figure">
-                    {metricValue(focusRow, metric) != null
-                      ? formatMetric(metricValue(focusRow, metric) as number, metric)
+                    {metricFromSnapshot(focusSnap, metric) != null
+                      ? formatMetric(metricFromSnapshot(focusSnap, metric) as number, metric)
                       : "No value"}
                   </p>
                   <ul className="map-card-sources">
-                    {metricValue(focusRow, "production") != null ? (
+                    {metricFromSnapshot(focusSnap, "production") != null ? (
                       <li className="map-card-source">
-                        Production · {formatMetric(metricValue(focusRow, "production") as number, "production")}
+                        Production ·{" "}
+                        {formatMetric(metricFromSnapshot(focusSnap, "production") as number, "production")}
                       </li>
                     ) : null}
-                    {metricValue(focusRow, "area") != null ? (
+                    {metricFromSnapshot(focusSnap, "area") != null ? (
                       <li className="map-card-source">
-                        Area · {formatMetric(metricValue(focusRow, "area") as number, "area")}
+                        Area · {formatMetric(metricFromSnapshot(focusSnap, "area") as number, "area")}
                       </li>
                     ) : null}
-                    {metricValue(focusRow, "yield") != null ? (
+                    {metricFromSnapshot(focusSnap, "yield") != null ? (
                       <li className="map-card-source">
-                        Yield · {formatMetric(metricValue(focusRow, "yield") as number, "yield")}
+                        Yield · {formatMetric(metricFromSnapshot(focusSnap, "yield") as number, "yield")}
                       </li>
                     ) : null}
                   </ul>
+                  {season === "all" ? <p className="map-card-summary">{ALL_SEASONS_DISCLAIMER}</p> : null}
                 </>
               ) : (
                 <p className="map-card-summary">
-                  No {cropDef?.label.toLowerCase()} · {SEASON_LABEL[season].toLowerCase()} row for {year}.
+                  No {cropDef?.label.toLowerCase()} · {seasonFilterLabel(season).toLowerCase()} for {year}.
                 </p>
               )}
-              <p className="map-card-summary">{META.comparability}</p>
+              <CropsStackedChart
+                kicker="District · production by crop"
+                title={selected.dtname}
+                series={districtStack}
+                highlightAgYear={year}
+              />
+              {selectedStateKey ? (
+                <CropsStackedChart
+                  kicker="Parent state · production by crop"
+                  title={focusStateLabel(selected)}
+                  series={stateStack}
+                  highlightAgYear={year}
+                />
+              ) : (
+                <p className="map-card-summary">No parent-state key on this district polygon.</p>
+              )}
+              <p className="map-card-summary crop-panel-footnote">{META.attribution.split(".")[0]}.</p>
             </article>
           ) : null}
         </div>
