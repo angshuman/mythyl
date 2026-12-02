@@ -1,3 +1,72 @@
+/** Static GeoJSON served from `public/geo/` (MapLibre `geojson` sources). */
+export const INDIA_STATES_URL = "/geo/india-states.geojson";
+export const INDIA_DISTRICTS_URL = "/geo/india-districts.geojson";
+export const INDIA_DISTRICT_CENTROIDS_URL = "/geo/india-district-centroids.geojson";
+export const SOUTH_ASIA_URL = "/geo/south-asia.geojson";
+
+/**
+ * Primary join field on `india-districts.geojson` / centroids.
+ * Match DES / UPAg / data.gov.in rows on LGD district code (string), not `dtname`.
+ */
+export const DISTRICT_LGD_PROP = "dist_lgd" as const;
+export const STATE_LGD_PROP = "state_lgd" as const;
+
+/**
+ * LGD state/UT code → mythyl `states.json` `id`.
+ * Telangana (`36`) and merged DNHDD (`38`) have no 1:1 mythyl id yet.
+ */
+export const STATE_LGD_TO_ID: Record<string, string> = {
+  "1": "jammu-and-kashmir",
+  "2": "himachal-pradesh",
+  "3": "punjab",
+  "4": "chandigarh",
+  "5": "uttaranchal",
+  "6": "haryana",
+  "7": "delhi",
+  "8": "rajasthan",
+  "9": "uttar-pradesh",
+  "10": "bihar",
+  "11": "sikkim",
+  "12": "arunachal-pradesh",
+  "13": "nagaland",
+  "14": "manipur",
+  "15": "mizoram",
+  "16": "tripura",
+  "17": "meghalaya",
+  "18": "assam",
+  "19": "west-bengal",
+  "20": "jharkhand",
+  "21": "orissa",
+  "22": "chhattisgarh",
+  "23": "madhya-pradesh",
+  "24": "gujarat",
+  "27": "maharashtra",
+  "28": "andhra-pradesh",
+  "29": "karnataka",
+  "30": "goa",
+  "31": "lakshadweep",
+  "32": "kerala",
+  "33": "tamil-nadu",
+  "34": "puducherry",
+  "35": "andaman",
+  "37": "ladakh",
+};
+
+export type DistrictGeoProps = {
+  dist_lgd: string;
+  state_lgd: string;
+  dtname: string;
+  stname: string;
+  dtcode11?: string | null;
+  stcode11?: string | null;
+  state_id?: string;
+};
+
+/** True when a district polygon can join APY / LGD-keyed tables. */
+export function isJoinableDistrictLgd(distLgd: string | null | undefined): boolean {
+  return Boolean(distLgd && distLgd !== "0");
+}
+
 /** Match the landing SVG projection so dots sit on the silhouette. */
 export const LANDING_VIEW = {
   minLon: 68,
