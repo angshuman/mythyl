@@ -212,7 +212,12 @@ export function CropsTrends({
       </p>
       {india ? (
         <div className="crop-trend-india">
-          <MiniLine facet={india} sharedMax={indiaMax} color="#8fb573" highlightYear={highlightYear} />
+          <MiniLine
+            facet={india}
+            sharedMax={indiaMax}
+            color={cropDef?.color ?? "#6fcf70"}
+            highlightYear={highlightYear}
+          />
         </div>
       ) : null}
       <div className="crop-trend-grid">
@@ -221,7 +226,7 @@ export function CropsTrends({
             key={facet.key}
             facet={facet}
             sharedMax={sharedMax}
-            color={facet.key === "rest" ? "#9a937e" : "#d4b56a"}
+            color={facet.key === "rest" ? "#9aa3b5" : (cropDef?.color ?? "#e2b84a")}
             highlightYear={highlightYear}
           />
         ))}

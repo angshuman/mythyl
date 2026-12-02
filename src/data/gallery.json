@@ -34,5 +34,14 @@
     "title": "Public works in India, 1947–now",
     "lede": "Dams, steel towns, ports, highways, metros, nuclear stations, space centres and new towns after independence.",
     "cover": "works-mark"
+  },
+  {
+    "id": "crops",
+    "href": "/crops",
+    "kind": "Map",
+    "span": "2014–25",
+    "title": "Crop production in India",
+    "lede": "District choropleth of area, production, and yield for major cereals and cash crops across recent agricultural years.",
+    "cover": "crops-mark"
   }
 ]

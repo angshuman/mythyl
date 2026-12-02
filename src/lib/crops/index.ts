@@ -69,16 +69,17 @@ export const PRIMARY_SEASON: Record<CropSlug, CropSeason> = {
   gram: "rabi",
 };
 
+/** Categorical colors on the dark atlas ground — spaced in hue, readable in legends/stacks. */
 export const CROP_DEFS: CropDef[] = [
-  { id: "rice", label: "Rice", color: "#8fb573" },
-  { id: "wheat", label: "Wheat", color: "#d4b56a" },
-  { id: "maize", label: "Maize", color: "#c9a227" },
-  { id: "sugarcane", label: "Sugarcane", color: "#7eb8a0" },
-  { id: "cotton", label: "Cotton", color: "#c4a06a" },
-  { id: "soybean", label: "Soybean", color: "#9a937e" },
-  { id: "rapeseed_mustard", label: "Mustard", color: "#e3b23c" },
-  { id: "tur", label: "Tur", color: "#a67c52" },
-  { id: "gram", label: "Gram", color: "#b89b6a" },
+  { id: "rice", label: "Rice", color: "#6fcf70" },
+  { id: "wheat", label: "Wheat", color: "#e2b84a" },
+  { id: "maize", label: "Maize", color: "#ef8f2e" },
+  { id: "sugarcane", label: "Sugarcane", color: "#2db5a0" },
+  { id: "cotton", label: "Cotton", color: "#e5d9c8" },
+  { id: "soybean", label: "Soybean", color: "#5b8def" },
+  { id: "rapeseed_mustard", label: "Mustard", color: "#f4d35e" },
+  { id: "tur", label: "Tur", color: "#e06c75" },
+  { id: "gram", label: "Gram", color: "#c4956a" },
 ];
 
 export const METRIC_LABEL: Record<CropMetric, string> = {
