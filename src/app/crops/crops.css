@@ -139,6 +139,7 @@
   overflow: auto;
   padding: 0.95rem 1.05rem 1.15rem;
   box-sizing: border-box;
+  background: #0c110d;
 }
 
 .map-page[data-atlas="crops"] .crop-panel .state-panel-head {
@@ -440,8 +441,8 @@
 
 @media (max-width: 800px) {
   /*
-   * Bottom sheet over the map (not a squeezed second grid row).
-   * Tall filter rows shrink the shell; a stacked auto row became a thin strip.
+   * True stack: map on top, opaque detail panel below (page scrolls).
+   * Overlay sheets bled through MapLibre and made charts unreadable.
    */
   .map-page[data-atlas="crops"] .map-stage:has(.crop-shell-open) {
     height: auto;
@@ -452,48 +453,60 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: minmax(0, 1fr);
-    min-height: 52svh;
+    min-height: 48svh;
   }
 
   .map-page[data-atlas="crops"] .map-shell.crop-shell-open {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: minmax(48svh, 1fr);
-    min-height: 72svh;
+    grid-template-rows: minmax(36svh, 40svh) auto;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
   }
 
   .map-page[data-atlas="crops"] .map-shell .map-canvas {
     position: relative;
     grid-row: 1;
     grid-column: 1;
-    min-height: 48svh;
+    min-height: 36svh;
     height: 100%;
+  }
+
+  .map-page[data-atlas="crops"] .map-shell.crop-shell-open .map-canvas {
+    grid-row: 1;
+    min-height: 36svh;
+    max-height: 40svh;
   }
 
   .map-page[data-atlas="crops"] .map-shell.crop-shell-open .crop-panel {
     position: relative;
-    grid-row: 1;
+    grid-row: 2;
     grid-column: 1;
-    justify-self: stretch;
-    align-self: end;
-    z-index: 6;
+    z-index: 5;
+    align-self: stretch;
     width: 100%;
     height: auto;
-    min-height: min(54svh, 30rem);
-    max-height: min(68svh, 36rem);
+    min-height: 52svh;
+    max-height: none;
     border-left: 0;
-    border-top: 1px solid var(--rule);
-    box-shadow: 0 -12px 28px rgba(0, 0, 0, 0.35);
-    padding: 1.05rem 1.1rem 1.35rem;
-    gap: 0.7rem;
-    overflow: auto;
-    -webkit-overflow-scrolling: touch;
+    border-top: 1px solid rgba(231, 220, 200, 0.2);
+    background: #0c110d;
+    box-shadow: none;
+    padding: 1.1rem 1.1rem 1.5rem;
+    gap: 0.75rem;
+    overflow: visible;
+  }
+
+  .map-page[data-atlas="crops"] .map-shell.crop-shell-open .maplibregl-ctrl-bottom-right,
+  .map-page[data-atlas="crops"] .map-shell.crop-shell-open .maplibregl-ctrl-attrib {
+    display: none;
   }
 
   .map-page[data-atlas="crops"] .crop-panel .state-panel-head {
     position: sticky;
     top: 0;
     z-index: 1;
-    background: rgba(9, 13, 12, 0.97);
+    background: #0c110d;
     padding: 0.15rem 0 0.55rem;
     margin: 0 0 0.15rem;
   }
