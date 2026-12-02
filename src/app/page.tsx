@@ -4,11 +4,9 @@ import { MythylMark } from "@/components/MythylMark";
 import { RajMark } from "@/components/RajMark";
 import { StatesMark } from "@/components/StatesMark";
 import { WorksMark } from "@/components/WorksMark";
-import { CropsMark } from "@/components/CropsMark";
 import { GALLERY, type GalleryPiece } from "@/lib/gallery";
 import { allConflicts } from "@/lib/conflicts";
 import { allConflicts as allRaj, allIncidents as rajDays } from "@/lib/raj";
-import { AG_YEARS, CROPS, districtCount } from "@/lib/crops";
 import { STATES, EVENTS } from "@/lib/states";
 import { PROJECTS } from "@/lib/works";
 
@@ -63,13 +61,7 @@ export default async function Home() {
                           { value: PROJECTS.length, label: "projects" },
                           { value: PROJECTS.filter((row) => row.scale === "landmark").length, label: "landmarks" },
                         ]
-                      : piece.id === "crops"
-                        ? [
-                            { value: CROPS.length, label: "crops" },
-                            { value: districtCount(), label: "districts" },
-                            { value: AG_YEARS.length, label: "ag years" },
-                          ]
-                        : []
+                      : []
             }
           />
         ))}
@@ -92,7 +84,6 @@ function PieceCard({
         {piece.cover === "raj-mark" ? <RajMark /> : null}
         {piece.cover === "states-mark" ? <StatesMark /> : null}
         {piece.cover === "works-mark" ? <WorksMark /> : null}
-        {piece.cover === "crops-mark" ? <CropsMark /> : null}
       </div>
       <div className="piece-copy">
         <p className="piece-kicker">
