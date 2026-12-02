@@ -14,8 +14,10 @@ Sibling schema coordination (PR field names): `dist_lgd`, `crop`, `season`, `yea
 
 | Agricultural year | Status | Source |
 | --- | --- | --- |
-| 2019-20 … 2023-24 | **Final** (for map defaults) | UPAg district APY via India Data Portal |
+| 2014-15 … 2023-24 | **Final** (ten years; map defaults) | UPAg district APY via India Data Portal |
 | 2024-25 | **Provisional** | Same feed; label until Final Estimates settle |
+
+UPAg IDP dump begins 2013–14; this window is the ~10-year Final cut ending at the latest Final, plus provisional newest year. Older DES/APS (from 1997–98) needs a separate genealogy pass — see project `docs/crop-apy-historical-coverage.md`.
 
 **Crops:** rice, wheat, maize, sugarcane, cotton, soybean, rapeseed_mustard, tur, gram.
 

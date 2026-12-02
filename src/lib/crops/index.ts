@@ -1,4 +1,9 @@
 import metaRow from "@/data/crops/meta.json";
+import apy2014 from "@/data/crops/apy-2014-15.json";
+import apy2015 from "@/data/crops/apy-2015-16.json";
+import apy2016 from "@/data/crops/apy-2016-17.json";
+import apy2017 from "@/data/crops/apy-2017-18.json";
+import apy2018 from "@/data/crops/apy-2018-19.json";
 import apy2019 from "@/data/crops/apy-2019-20.json";
 import apy2020 from "@/data/crops/apy-2020-21.json";
 import apy2021 from "@/data/crops/apy-2021-22.json";
@@ -20,6 +25,11 @@ export * from "./schema";
 export const META = metaRow as CropApyMeta;
 
 export const APY_BY_YEAR: Record<AgYear, CropApyYearFile> = {
+  "2014-15": apy2014 as CropApyYearFile,
+  "2015-16": apy2015 as CropApyYearFile,
+  "2016-17": apy2016 as CropApyYearFile,
+  "2017-18": apy2017 as CropApyYearFile,
+  "2018-19": apy2018 as CropApyYearFile,
   "2019-20": apy2019 as CropApyYearFile,
   "2020-21": apy2020 as CropApyYearFile,
   "2021-22": apy2021 as CropApyYearFile,
@@ -193,7 +203,7 @@ export function districtCount(year: AgYear = DEFAULT_YEAR): number {
   return new Set(filterApy(year).map((row) => row.dist_lgd)).size;
 }
 
-/** Calendar start of an ag-year label (`2019-20` → 2019). */
+/** Calendar start of an ag-year label (`2014-15` → 2014). */
 export function yearStart(year: AgYear): number {
   const match = /^(\d{4})/.exec(year);
   return match ? Number(match[1]) : Number.NaN;

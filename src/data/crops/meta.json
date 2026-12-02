@@ -30,6 +30,36 @@
   ],
   "years": [
     {
+      "year": "2014-15",
+      "status": "final",
+      "file": "apy-2014-15.json",
+      "row_count": 4938
+    },
+    {
+      "year": "2015-16",
+      "status": "final",
+      "file": "apy-2015-16.json",
+      "row_count": 4989
+    },
+    {
+      "year": "2016-17",
+      "status": "final",
+      "file": "apy-2016-17.json",
+      "row_count": 5295
+    },
+    {
+      "year": "2017-18",
+      "status": "final",
+      "file": "apy-2017-18.json",
+      "row_count": 5456
+    },
+    {
+      "year": "2018-19",
+      "status": "final",
+      "file": "apy-2018-19.json",
+      "row_count": 5492
+    },
+    {
       "year": "2019-20",
       "status": "final",
       "file": "apy-2019-20.json",
@@ -72,7 +102,7 @@
     "yield": "kg/ha"
   },
   "status_notes": {
-    "final": "Treated as Final district releases for map defaults (2019-20 through 2023-24).",
+    "final": "Treated as Final district releases for map defaults (2014-15 through 2023-24; ten agricultural years).",
     "provisional": "2024-25 is labelled provisional until Final Estimates settle; keep available but do not present as Final."
   },
   "attribution": "Ministry of Agriculture & Farmers Welfare / UPAg district APY, obtained via India Data Portal (CKAN package area-production-yield-apy), Open Data Commons Attribution License (ODC-BY). Underlying statistics: Directorate of Economics & Statistics (DES), MoA&FW.",

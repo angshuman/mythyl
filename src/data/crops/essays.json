@@ -11,11 +11,11 @@
   },
   {
     "id": "years",
-    "title": "Five Final years, one provisional",
+    "title": "Ten Final years, one provisional",
     "kicker": "Time",
     "color": "#c9a66b",
     "paragraphs": [
-      "The scrubber walks agricultural years 2019-20 through 2024-25. Final Estimates cover 2019-20 to 2023-24; 2024-25 is labelled provisional until DES settles it.",
+      "The scrubber walks agricultural years 2014-15 through 2024-25. Final Estimates cover ten years 2014-15 to 2023-24; 2024-25 is labelled provisional until DES settles it.",
       "Season still matters: the map defaults to whole_year when present, otherwise the crop’s primary season (kharif for rice, rabi for wheat, and so on)."
     ]
   },
