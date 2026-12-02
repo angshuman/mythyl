@@ -1,6 +1,6 @@
 import galleryRows from "@/data/gallery.json";
 
-export type GalleryCover = "india-mark" | "raj-mark" | "states-mark" | "works-mark";
+export type GalleryCover = "india-mark" | "raj-mark" | "states-mark" | "works-mark" | "crops-mark";
 
 export type GalleryPiece = {
   id: string;

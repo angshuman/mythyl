@@ -299,10 +299,23 @@ a {
     rgba(231, 220, 200, 0.05);
 }
 
+.piece[data-piece="crops"] {
+  background:
+    radial-gradient(900px 280px at 18% -10%, rgba(143, 181, 115, 0.1), transparent 60%),
+    rgba(231, 220, 200, 0.025);
+}
+
+.piece[data-piece="crops"]:hover {
+  background:
+    radial-gradient(900px 280px at 18% -10%, rgba(143, 181, 115, 0.18), transparent 60%),
+    rgba(231, 220, 200, 0.05);
+}
+
 .india-mark,
 .raj-mark,
 .states-mark,
-.works-mark {
+.works-mark,
+.crops-mark {
   position: relative;
 }
 
@@ -313,7 +326,9 @@ a {
 .states-mark-svg svg,
 .states-mark-dots,
 .works-mark-svg svg,
-.works-mark-dots {
+.works-mark-dots,
+.crops-mark-svg svg,
+.crops-mark-dots {
   width: 100%;
   height: auto;
   display: block;
@@ -322,7 +337,8 @@ a {
 .india-mark-dots,
 .raj-mark-dots,
 .states-mark-dots,
-.works-mark-dots {
+.works-mark-dots,
+.crops-mark-dots {
   position: absolute;
   inset: 0;
   overflow: visible;
@@ -370,6 +386,17 @@ a {
   animation: draw-land 2.4s ease forwards;
 }
 
+.crops-mark-svg #fill-states path,
+.crops-mark-svg #fill-northeast path {
+  fill: rgba(143, 181, 115, 0.05);
+  stroke: rgba(143, 181, 115, 0.78);
+  stroke-width: 0.7;
+  stroke-linejoin: round;
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  animation: draw-land 2.4s ease forwards;
+}
+
 .raj-mark-svg #fill-land path {
   fill: rgba(196, 160, 106, 0.07);
   stroke: rgba(196, 160, 106, 0.82);
@@ -389,7 +416,8 @@ a {
 .india-mark-dots circle,
 .raj-mark-dots circle,
 .states-mark-dots circle,
-.works-mark-dots circle {
+.works-mark-dots circle,
+.crops-mark-dots circle {
   opacity: 0;
   transform-origin: center;
   animation: pop-dot 0.7s ease forwards;
@@ -492,10 +520,12 @@ a {
   .india-mark-svg path,
   .states-mark-svg path,
   .works-mark-svg path,
+  .crops-mark-svg path,
   .raj-mark-svg path,
   .india-mark-dots circle,
   .states-mark-dots circle,
   .works-mark-dots circle,
+  .crops-mark-dots circle,
   .raj-mark-dots circle {
     animation: none !important;
     stroke-dashoffset: 0;
@@ -533,6 +563,10 @@ a {
 
 .map-page[data-atlas="works"] .page-nav {
   background: #0c0e12;
+}
+
+.map-page[data-atlas="crops"] .page-nav {
+  background: #0c110d;
 }
 
 .view-switch {

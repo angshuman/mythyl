@@ -1,0 +1,32 @@
+[
+  {
+    "id": "district",
+    "title": "District grain, not plots",
+    "kicker": "Resolution",
+    "color": "#6fcf70",
+    "paragraphs": [
+      "Open government APY stops at the district. Plot and village production are not published as a national time series, so this map paints LGD districts — joined on dist_lgd, never English names.",
+      "Muzaffarabad and Mirpur ship with dist_lgd \"0\" on the geography layer; they stay on the outline but are excluded from APY joins."
+    ]
+  },
+  {
+    "id": "years",
+    "title": "Ten Final years, one provisional",
+    "kicker": "Time",
+    "color": "#e2b84a",
+    "paragraphs": [
+      "The scrubber walks agricultural years 2014-15 through 2024-25. Final Estimates cover ten years 2014-15 to 2023-24; 2024-25 is labelled provisional until DES settles it.",
+      "Season still matters: the map defaults to whole_year when present, otherwise the crop’s primary season (kharif for rice, rabi for wheat, and so on)."
+    ]
+  },
+  {
+    "id": "crops",
+    "title": "Major cereals and cash crops",
+    "kicker": "Basket",
+    "color": "#ef8f2e",
+    "paragraphs": [
+      "The basket is rice, wheat, maize, sugarcane, cotton, soybean, rapeseed–mustard, tur, and gram — the same slugs as the APY ingest.",
+      "Production (tonnes), area (hectares), and yield (kg/ha) can be swapped without changing the geography. Cotton follows UPAg publication units."
+    ]
+  }
+]
