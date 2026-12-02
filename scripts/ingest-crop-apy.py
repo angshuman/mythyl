@@ -46,8 +46,14 @@ CROP_MAP = {
     "Gram": "gram",
 }
 
-# Agricultural years to ship. Newest is labelled provisional in meta.
+# Agricultural years to ship (~10 Final + newest provisional).
+# UPAg IDP dump starts 2013-14; we take 2014-15…2023-24 Final + 2024-25 provisional.
 YEAR_MAP = {
+    "2014-2015": "2014-15",
+    "2015-2016": "2015-16",
+    "2016-2017": "2016-17",
+    "2017-2018": "2017-18",
+    "2018-2019": "2018-19",
     "2019-2020": "2019-20",
     "2020-2021": "2020-21",
     "2021-2022": "2021-22",
@@ -56,7 +62,18 @@ YEAR_MAP = {
     "2024-2025": "2024-25",
 }
 
-FINAL_YEARS = {"2019-20", "2020-21", "2021-22", "2022-23", "2023-24"}
+FINAL_YEARS = {
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+}
 PROVISIONAL_YEARS = {"2024-25"}
 
 SEASON_MAP = {
@@ -240,7 +257,7 @@ def write_outputs(by_year: dict[str, list[dict]], source_url: str) -> None:
             "yield": "kg/ha",
         },
         "status_notes": {
-            "final": "Treated as Final district releases for map defaults (2019-20 through 2023-24).",
+            "final": "Treated as Final district releases for map defaults (2014-15 through 2023-24; ten agricultural years).",
             "provisional": "2024-25 is labelled provisional until Final Estimates settle; keep available but do not present as Final.",
         },
         "attribution": (
