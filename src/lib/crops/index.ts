@@ -1,40 +1,75 @@
-import apyRows from "@/data/crops/apy.json";
-import districtRows from "@/data/crops/districts.json";
-import essayRows from "@/data/crops/essays.json";
 import metaRow from "@/data/crops/meta.json";
+import apy2019 from "@/data/crops/apy-2019-20.json";
+import apy2020 from "@/data/crops/apy-2020-21.json";
+import apy2021 from "@/data/crops/apy-2021-22.json";
+import apy2022 from "@/data/crops/apy-2022-23.json";
+import apy2023 from "@/data/crops/apy-2023-24.json";
+import apy2024 from "@/data/crops/apy-2024-25.json";
 import type {
-  ApyRow,
-  CropDef,
-  CropDistrict,
-  CropEssay,
-  CropId,
-  CropMetric,
-  CropsMeta,
+  AgYear,
+  ApyStatus,
+  CropApyMeta,
+  CropApyRow,
+  CropApyYearFile,
+  CropSeason,
+  CropSlug,
 } from "./schema";
 
 export * from "./schema";
 
-export const APY = apyRows as ApyRow[];
-export const DISTRICTS = districtRows as CropDistrict[];
-export const ESSAYS = essayRows as CropEssay[];
-export const META = metaRow as CropsMeta;
+export const META = metaRow as CropApyMeta;
 
-export const CROPS: CropDef[] = [
+export const APY_BY_YEAR: Record<AgYear, CropApyYearFile> = {
+  "2019-20": apy2019 as CropApyYearFile,
+  "2020-21": apy2020 as CropApyYearFile,
+  "2021-22": apy2021 as CropApyYearFile,
+  "2022-23": apy2022 as CropApyYearFile,
+  "2023-24": apy2023 as CropApyYearFile,
+  "2024-25": apy2024 as CropApyYearFile,
+};
+
+export const AG_YEARS = META.years.map((y) => y.year);
+export const FINAL_YEARS = META.years.filter((y) => y.status === "final").map((y) => y.year);
+export const CROPS = META.crops as CropSlug[];
+
+/** Default map year: latest Final (provisional 2024-25 stays available on the scrubber). */
+export const DEFAULT_YEAR: AgYear = FINAL_YEARS[FINAL_YEARS.length - 1] ?? AG_YEARS[AG_YEARS.length - 1];
+
+export type CropMetric = "production" | "area" | "yield";
+
+export type CropDef = {
+  id: CropSlug;
+  label: string;
+  color: string;
+};
+
+/**
+ * Documented season default when `whole_year` is absent.
+ * Prefer `whole_year` via `defaultSeason()` when the year file has that season for the crop.
+ */
+export const PRIMARY_SEASON: Record<CropSlug, CropSeason> = {
+  rice: "kharif",
+  wheat: "rabi",
+  maize: "kharif",
+  sugarcane: "kharif",
+  cotton: "kharif",
+  soybean: "kharif",
+  rapeseed_mustard: "rabi",
+  tur: "kharif",
+  gram: "rabi",
+};
+
+export const CROP_DEFS: CropDef[] = [
   { id: "rice", label: "Rice", color: "#8fb573" },
   { id: "wheat", label: "Wheat", color: "#d4b56a" },
   { id: "maize", label: "Maize", color: "#c9a227" },
   { id: "sugarcane", label: "Sugarcane", color: "#7eb8a0" },
   { id: "cotton", label: "Cotton", color: "#c4a06a" },
   { id: "soybean", label: "Soybean", color: "#9a937e" },
-  { id: "mustard", label: "Mustard", color: "#e3b23c" },
+  { id: "rapeseed_mustard", label: "Mustard", color: "#e3b23c" },
   { id: "tur", label: "Tur", color: "#a67c52" },
+  { id: "gram", label: "Gram", color: "#b89b6a" },
 ];
-
-export const YEARS = Array.from(new Set(APY.map((row) => row.year))).sort((a, b) => a - b);
-export const YEAR_MIN = YEARS[0] ?? 2019;
-export const YEAR_MAX = YEARS[YEARS.length - 1] ?? 2023;
-
-export const DISTRICT_BY_LGD = new Map(DISTRICTS.map((district) => [district.lgd_code, district]));
 
 export const METRIC_LABEL: Record<CropMetric, string> = {
   production: "Production",
@@ -42,80 +77,89 @@ export const METRIC_LABEL: Record<CropMetric, string> = {
   yield: "Yield",
 };
 
+export const SEASON_LABEL: Record<CropSeason, string> = {
+  kharif: "Kharif",
+  rabi: "Rabi",
+  summer: "Summer",
+  autumn: "Autumn",
+  winter: "Winter",
+  whole_year: "Whole year",
+};
+
+export function yearStatus(year: AgYear): ApyStatus | undefined {
+  return META.years.find((y) => y.year === year)?.status;
+}
+
+export function apyForYear(year: AgYear): CropApyYearFile | undefined {
+  return APY_BY_YEAR[year];
+}
+
+export function filterApy(
+  year: AgYear,
+  opts: { crop?: CropSlug; season?: CropSeason; dist_lgd?: string } = {},
+): CropApyRow[] {
+  const file = APY_BY_YEAR[year];
+  if (!file) return [];
+  return file.rows.filter((row) => {
+    if (opts.crop && row.crop !== opts.crop) return false;
+    if (opts.season && row.season !== opts.season) return false;
+    if (opts.dist_lgd && row.dist_lgd !== opts.dist_lgd) return false;
+    return true;
+  });
+}
+
 export function cropOf(id: string): CropDef | undefined {
-  return CROPS.find((crop) => crop.id === id);
+  return CROP_DEFS.find((crop) => crop.id === id);
 }
 
-export function districtOf(lgdCode: string): CropDistrict | undefined {
-  const code = String(lgdCode);
-  if (code === "0") return undefined;
-  return DISTRICT_BY_LGD.get(code);
+/** Prefer whole_year when present for that crop×year; else the documented primary season. */
+export function defaultSeason(crop: CropSlug, year: AgYear): CropSeason {
+  const rows = filterApy(year, { crop });
+  if (rows.some((row) => row.season === "whole_year")) return "whole_year";
+  const primary = PRIMARY_SEASON[crop];
+  if (rows.some((row) => row.season === primary)) return primary;
+  return rows[0]?.season ?? primary;
 }
 
-export function formatAgYear(year: number): string {
-  const end = String(year + 1).slice(-2);
-  return `${year}–${end}`;
+export function seasonsFor(crop: CropSlug, year: AgYear): CropSeason[] {
+  return Array.from(new Set(filterApy(year, { crop }).map((row) => row.season))).sort();
 }
 
-export function metricValue(row: ApyRow, metric: CropMetric): number {
-  if (metric === "area") return row.area_ha;
-  if (metric === "yield") return row.yield;
-  return row.production_tonnes;
+export function rowForDistrict(
+  distLgd: string,
+  crop: CropSlug,
+  year: AgYear,
+  season?: CropSeason,
+): CropApyRow | undefined {
+  const code = String(distLgd);
+  if (!code || code === "0") return undefined;
+  const resolved = season ?? defaultSeason(crop, year);
+  return filterApy(year, { crop, season: resolved, dist_lgd: code })[0];
+}
+
+export function metricValue(row: CropApyRow, metric: CropMetric): number | null {
+  if (metric === "area") return row.area_ha ?? null;
+  if (metric === "yield") return row.yield ?? null;
+  return row.production_tonnes ?? null;
 }
 
 export function formatMetric(value: number, metric: CropMetric): string {
   if (metric === "area") return `${Math.round(value).toLocaleString("en-IN")} ha`;
   if (metric === "yield") return `${Math.round(value).toLocaleString("en-IN")} kg/ha`;
   if (value >= 1_000_000) return `${(value / 1_000_000).toFixed(2)} Mt`;
-  if (value >= 1_000) return `${Math.round(value).toLocaleString("en-IN")} t`;
   return `${Math.round(value).toLocaleString("en-IN")} t`;
 }
 
-export function rowsFor(crop: CropId | string, year: number, season?: string | null): ApyRow[] {
-  return APY.filter((row) => {
-    if (row.crop !== crop || row.year !== year) return false;
-    if (season && season !== "all" && row.season !== season) return false;
-    return true;
-  });
-}
-
-export function rowForDistrict(
-  lgdCode: string,
-  crop: CropId | string,
-  year: number,
-  season?: string | null,
-): ApyRow | undefined {
-  const code = String(lgdCode);
-  const matches = rowsFor(crop, year, season).filter((row) => String(row.lgd_code) === code);
-  if (!matches.length) return undefined;
-  if (matches.length === 1) return matches[0];
-  // Aggregate seasons when filter is "all".
-  return matches.reduce(
-    (acc, row) => ({
-      ...acc,
-      area_ha: acc.area_ha + row.area_ha,
-      production_tonnes: acc.production_tonnes + row.production_tonnes,
-      yield:
-        acc.area_ha + row.area_ha > 0
-          ? Math.round(
-              ((acc.production_tonnes + row.production_tonnes) * 1000) / (acc.area_ha + row.area_ha),
-            )
-          : 0,
-      season: "Whole Year",
-    }),
-    { ...matches[0], area_ha: 0, production_tonnes: 0, yield: 0 },
-  );
-}
-
 export function valueExtent(
-  crop: CropId | string,
-  year: number,
+  crop: CropSlug,
+  year: AgYear,
   metric: CropMetric,
-  season?: string | null,
+  season?: CropSeason,
 ): { min: number; max: number } {
-  const values = rowsFor(crop, year, season)
+  const resolved = season ?? defaultSeason(crop, year);
+  const values = filterApy(year, { crop, season: resolved })
     .map((row) => metricValue(row, metric))
-    .filter((value) => value > 0);
+    .filter((value): value is number => value != null && value > 0);
   if (!values.length) return { min: 0, max: 1 };
   return { min: Math.min(...values), max: Math.max(...values) };
 }
@@ -135,11 +179,16 @@ function lerpColor(a: string, b: string, t: number): string {
 /** Low values are deep umber; high values are leaf-gold. */
 export function colorForMetric(value: number, min: number, max: number): string {
   const t =
-    max === min ? 0.5 : Math.max(0, Math.min(1, (Math.log(value + 1) - Math.log(min + 1)) / (Math.log(max + 1) - Math.log(min + 1))));
+    max === min
+      ? 0.5
+      : Math.max(
+          0,
+          Math.min(1, (Math.log(value + 1) - Math.log(min + 1)) / (Math.log(max + 1) - Math.log(min + 1))),
+        );
   if (t < 0.5) return lerpColor("#1c2418", "#5f7a42", t * 2);
   return lerpColor("#5f7a42", "#d8e0a8", (t - 0.5) * 2);
 }
 
-export function seasonsFor(crop: CropId | string, year: number): string[] {
-  return Array.from(new Set(rowsFor(crop, year).map((row) => row.season))).sort();
+export function districtCount(year: AgYear = DEFAULT_YEAR): number {
+  return new Set(filterApy(year).map((row) => row.dist_lgd)).size;
 }

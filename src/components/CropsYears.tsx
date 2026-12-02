@@ -1,13 +1,13 @@
 "use client";
 
-import { META, YEARS, formatAgYear } from "@/lib/crops";
+import { AG_YEARS, META, yearStatus, type AgYear } from "@/lib/crops";
 
 export function CropsYears({
   year,
   onSelectYear,
 }: {
-  year: number;
-  onSelectYear: (year: number) => void;
+  year: AgYear;
+  onSelectYear: (year: AgYear) => void;
 }) {
   return (
     <section className="years" id="years" data-atlas="crops">
@@ -19,19 +19,23 @@ export function CropsYears({
         </div>
       </div>
       <div className="crop-year-rail" role="list">
-        {YEARS.map((item) => (
-          <button
-            key={item}
-            type="button"
-            role="listitem"
-            className={item === year ? "on" : ""}
-            onClick={() => onSelectYear(item)}
-          >
-            <strong>{formatAgYear(item)}</strong>
-            <span>{item === YEARS[YEARS.length - 1] && META.fixture ? "fixture · treat as provisional" : "fixture Final"}</span>
-          </button>
-        ))}
+        {AG_YEARS.map((item) => {
+          const status = yearStatus(item);
+          return (
+            <button
+              key={item}
+              type="button"
+              role="listitem"
+              className={item === year ? "on" : ""}
+              onClick={() => onSelectYear(item)}
+            >
+              <strong>{item}</strong>
+              <span>{status === "provisional" ? "provisional" : "Final"}</span>
+            </button>
+          );
+        })}
       </div>
+      <p className="crop-year-attribution">{META.attribution}</p>
     </section>
   );
 }

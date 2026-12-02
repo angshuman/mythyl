@@ -141,6 +141,15 @@
   background: rgba(143, 181, 115, 0.1);
 }
 
+.crop-year-attribution {
+  margin: 0;
+  padding: 0 1.5rem 1.5rem;
+  max-width: 52rem;
+  color: var(--paper-dim);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
 @media (max-width: 800px) {
   .map-page[data-atlas="crops"] .map-shell.crop-shell-open {
     grid-template-columns: minmax(0, 1fr);

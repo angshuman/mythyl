@@ -8,7 +8,7 @@ import { CropsMark } from "@/components/CropsMark";
 import { GALLERY, type GalleryPiece } from "@/lib/gallery";
 import { allConflicts } from "@/lib/conflicts";
 import { allConflicts as allRaj, allIncidents as rajDays } from "@/lib/raj";
-import { CROPS, DISTRICTS, YEARS } from "@/lib/crops";
+import { AG_YEARS, CROPS, districtCount } from "@/lib/crops";
 import { STATES, EVENTS } from "@/lib/states";
 import { PROJECTS } from "@/lib/works";
 
@@ -66,8 +66,8 @@ export default async function Home() {
                       : piece.id === "crops"
                         ? [
                             { value: CROPS.length, label: "crops" },
-                            { value: DISTRICTS.length, label: "districts" },
-                            { value: YEARS.length, label: "ag years" },
+                            { value: districtCount(), label: "districts" },
+                            { value: AG_YEARS.length, label: "ag years" },
                           ]
                         : []
             }

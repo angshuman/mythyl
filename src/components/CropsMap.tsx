@@ -15,28 +15,32 @@ if (typeof window !== "undefined") {
 }
 
 import {
-  CROPS,
-  DISTRICTS,
+  AG_YEARS,
+  CROP_DEFS,
+  DEFAULT_YEAR,
   META,
   METRIC_LABEL,
-  YEAR_MAX,
-  YEAR_MIN,
-  YEARS,
+  SEASON_LABEL,
   colorForMetric,
   cropOf,
-  districtOf,
-  formatAgYear,
+  defaultSeason,
+  filterApy,
   formatMetric,
   metricValue,
   rowForDistrict,
+  seasonsFor,
   valueExtent,
-  type CropId,
+  yearStatus,
+  type AgYear,
   type CropMetric,
+  type CropSeason,
+  type CropSlug,
 } from "@/lib/crops";
 import {
   DISTRICT_LGD_PROP,
   INDIA_BOUNDS,
   INDIA_CENTER,
+  INDIA_DISTRICT_CENTROIDS_URL,
   INDIA_DISTRICTS_URL,
   INDIA_FIT_PADDING,
   INDIA_STATES_URL,
@@ -51,6 +55,13 @@ const JOINABLE_DISTRICT_FILTER: ExpressionSpecification = [
   ["!=", ["to-string", ["get", DISTRICT_LGD_PROP]], "0"],
 ];
 
+type FocusDistrict = {
+  dist_lgd: string;
+  dtname: string;
+  stname?: string;
+  state_id?: string;
+};
+
 function prefersQuietMotion(): boolean {
   return window.matchMedia("(max-width: 800px), (prefers-reduced-motion: reduce)").matches;
 }
@@ -62,40 +73,68 @@ function fitCountry(map: MapLibreMap) {
   });
 }
 
-function fillExpression(crop: CropId, year: number, metric: CropMetric): ExpressionSpecification {
-  const { min, max } = valueExtent(crop, year, metric);
+function fillExpression(
+  crop: CropSlug,
+  year: AgYear,
+  metric: CropMetric,
+  season: CropSeason,
+): ExpressionSpecification {
+  const { min, max } = valueExtent(crop, year, metric, season);
   const pairs: (string | string)[] = [];
-  for (const district of DISTRICTS) {
-    if (!isJoinableDistrictLgd(district.lgd_code)) continue;
-    const row = rowForDistrict(district.lgd_code, crop, year);
-    if (!row) continue;
+  for (const row of filterApy(year, { crop, season })) {
+    if (!isJoinableDistrictLgd(row.dist_lgd)) continue;
     const value = metricValue(row, metric);
-    if (value <= 0) continue;
-    pairs.push(district.lgd_code, colorForMetric(value, min, max));
+    if (value == null || value <= 0) continue;
+    pairs.push(row.dist_lgd, colorForMetric(value, min, max));
+  }
+  if (!pairs.length) {
+    return "#1c2418" as unknown as ExpressionSpecification;
   }
   return ["match", ["to-string", ["get", DISTRICT_LGD_PROP]], ...pairs, "#1c2418"] as unknown as ExpressionSpecification;
+}
+
+function featureFocus(feature: GeoJSON.Feature | undefined): FocusDistrict | null {
+  const props = feature?.properties;
+  if (!props) return null;
+  const code = props[DISTRICT_LGD_PROP] == null ? "" : String(props[DISTRICT_LGD_PROP]);
+  if (!isJoinableDistrictLgd(code)) return null;
+  return {
+    dist_lgd: code,
+    dtname: String(props.dtname ?? props.name ?? `LGD ${code}`),
+    stname: props.stname != null ? String(props.stname) : undefined,
+    state_id: props.state_id != null ? String(props.state_id) : undefined,
+  };
 }
 
 export function CropsMap() {
   const rootRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
-  const [crop, setCrop] = useState<CropId>("rice");
-  const [year, setYear] = useState<number>(YEAR_MAX);
+  const centersRef = useRef<Map<string, [number, number]>>(new Map());
+  const [crop, setCrop] = useState<CropSlug>("rice");
+  const [year, setYear] = useState<AgYear>(DEFAULT_YEAR);
+  const [season, setSeason] = useState<CropSeason>(() => defaultSeason("rice", DEFAULT_YEAR));
   const [metric, setMetric] = useState<CropMetric>("production");
-  const [hoveredLgd, setHoveredLgd] = useState<string | null>(null);
-  const [selectedLgd, setSelectedLgd] = useState<string | null>(null);
-  const selectedRef = useRef<string | null>(null);
-  selectedRef.current = selectedLgd;
+  const [hovered, setHovered] = useState<FocusDistrict | null>(null);
+  const [selected, setSelected] = useState<FocusDistrict | null>(null);
+  const selectedRef = useRef<FocusDistrict | null>(null);
+  selectedRef.current = selected;
   const [mapError, setMapError] = useState<string | null>(null);
+
+  const availableSeasons = useMemo(() => seasonsFor(crop, year), [crop, year]);
+
+  useEffect(() => {
+    const next = defaultSeason(crop, year);
+    setSeason((current) => (availableSeasons.includes(current) ? current : next));
+  }, [crop, year, availableSeasons]);
 
   const paintFill = useCallback(() => {
     const map = mapRef.current;
     if (!map?.getLayer("district-fill")) return;
-    map.setPaintProperty("district-fill", "fill-color", fillExpression(crop, year, metric));
-  }, [crop, year, metric]);
+    map.setPaintProperty("district-fill", "fill-color", fillExpression(crop, year, metric, season));
+  }, [crop, year, metric, season]);
 
   const showCountry = useCallback(() => {
-    setSelectedLgd(null);
+    setSelected(null);
     const map = mapRef.current;
     if (map) fitCountry(map);
   }, []);
@@ -107,6 +146,30 @@ export function CropsMap() {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [showCountry]);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(INDIA_DISTRICT_CENTROIDS_URL)
+      .then((response) => response.json())
+      .then((fc: GeoJSON.FeatureCollection) => {
+        if (cancelled) return;
+        const centers = new Map<string, [number, number]>();
+        for (const feature of fc.features) {
+          const code = feature.properties?.[DISTRICT_LGD_PROP];
+          if (!isJoinableDistrictLgd(code == null ? "" : String(code))) continue;
+          if (feature.geometry?.type !== "Point") continue;
+          const coords = feature.geometry.coordinates as [number, number];
+          centers.set(String(code), coords);
+        }
+        centersRef.current = centers;
+      })
+      .catch(() => {
+        /* centroids optional for fly-to */
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     if (!rootRef.current || mapRef.current) return;
@@ -149,7 +212,7 @@ export function CropsMap() {
             source: "districts",
             filter: JOINABLE_DISTRICT_FILTER,
             paint: {
-              "fill-color": fillExpression(crop, year, metric),
+              "fill-color": fillExpression(crop, year, metric, season),
               "fill-opacity": 0.92,
             },
           },
@@ -160,8 +223,8 @@ export function CropsMap() {
             filter: JOINABLE_DISTRICT_FILTER,
             paint: {
               "line-color": "#d8c9a8",
-              "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.5, 7, 1.2],
-              "line-opacity": 0.7,
+              "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.45, 7, 1.05],
+              "line-opacity": 0.55,
             },
           },
           {
@@ -171,7 +234,7 @@ export function CropsMap() {
             filter: ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], ""],
             paint: {
               "line-color": "#f2e6cc",
-              "line-width": ["interpolate", ["linear"], ["zoom"], 4, 1.5, 7, 2.8],
+              "line-width": ["interpolate", ["linear"], ["zoom"], 4, 1.4, 7, 2.6],
               "line-opacity": 1,
             },
           },
@@ -201,36 +264,34 @@ export function CropsMap() {
     });
 
     map.on("mousemove", "district-fill", (event) => {
-      const raw = event.features?.[0]?.properties?.[DISTRICT_LGD_PROP];
-      const code = raw == null ? "" : String(raw);
-      if (!isJoinableDistrictLgd(code)) return;
+      const focus = featureFocus(event.features?.[0] as GeoJSON.Feature | undefined);
+      if (!focus) return;
       map.getCanvas().style.cursor = "pointer";
-      setHoveredLgd(code);
+      setHovered(focus);
       if (map.getLayer("district-hot")) {
-        map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], code]);
+        map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], focus.dist_lgd]);
       }
     });
     map.on("mouseleave", "district-fill", () => {
       map.getCanvas().style.cursor = "";
-      setHoveredLgd(null);
+      setHovered(null);
       if (map.getLayer("district-hot") && !selectedRef.current) {
         map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], ""]);
       }
     });
     map.on("click", "district-fill", (event) => {
-      const raw = event.features?.[0]?.properties?.[DISTRICT_LGD_PROP];
-      const code = raw == null ? "" : String(raw);
-      if (!isJoinableDistrictLgd(code)) return;
-      if (selectedRef.current === code) {
-        setSelectedLgd(null);
+      const focus = featureFocus(event.features?.[0] as GeoJSON.Feature | undefined);
+      if (!focus) return;
+      if (selectedRef.current?.dist_lgd === focus.dist_lgd) {
+        setSelected(null);
         fitCountry(map);
         return;
       }
-      setSelectedLgd(code);
-      const district = districtOf(code);
-      if (district) {
+      setSelected(focus);
+      const center = centersRef.current.get(focus.dist_lgd) ?? (event.lngLat ? [event.lngLat.lng, event.lngLat.lat] : null);
+      if (center) {
         map.easeTo({
-          center: [district.center.longitude, district.center.latitude],
+          center,
           zoom: Math.max(map.getZoom(), prefersQuietMotion() ? 5 : 5.6),
           duration: prefersQuietMotion() ? 0 : 700,
         });
@@ -240,7 +301,7 @@ export function CropsMap() {
       const hits = map.queryRenderedFeatures(event.point, { layers: ["district-fill"] });
       if (hits.length) return;
       if (!selectedRef.current) return;
-      setSelectedLgd(null);
+      setSelected(null);
       fitCountry(map);
     });
 
@@ -270,18 +331,18 @@ export function CropsMap() {
   useEffect(() => {
     const map = mapRef.current;
     if (!map?.getLayer("district-hot")) return;
-    const code = selectedLgd ?? hoveredLgd ?? "";
+    const code = selected?.dist_lgd ?? hovered?.dist_lgd ?? "";
     map.setFilter("district-hot", ["==", ["to-string", ["get", DISTRICT_LGD_PROP]], code]);
-  }, [selectedLgd, hoveredLgd]);
+  }, [selected, hovered]);
 
-  const focusLgd = selectedLgd ?? hoveredLgd;
-  const focusDistrict = focusLgd ? districtOf(focusLgd) : undefined;
-  const focusRow = focusLgd ? rowForDistrict(focusLgd, crop, year) : undefined;
+  const focus = selected ?? hovered;
+  const focusRow = focus ? rowForDistrict(focus.dist_lgd, crop, year, season) : undefined;
   const cropDef = cropOf(crop);
-  const yearIndex = Math.max(0, YEARS.indexOf(year));
+  const yearIndex = Math.max(0, AG_YEARS.indexOf(year));
+  const status = yearStatus(year);
   const covered = useMemo(
-    () => DISTRICTS.filter((district) => rowForDistrict(district.lgd_code, crop, year)).length,
-    [crop, year],
+    () => filterApy(year, { crop, season }).filter((row) => isJoinableDistrictLgd(row.dist_lgd)).length,
+    [crop, year, season],
   );
 
   return (
@@ -290,19 +351,20 @@ export function CropsMap() {
         <header className="map-head">
           <div className="map-head-top">
             <p className="map-kicker">
-              Crops · {formatAgYear(YEAR_MIN)}–{formatAgYear(YEAR_MAX)}
-              {META.fixture ? " · fixture" : ""}
+              Crops · {AG_YEARS[0]}–{AG_YEARS[AG_YEARS.length - 1]}
+              {status === "provisional" ? " · provisional year" : ""}
             </p>
             <h1>Crop production in India</h1>
             <em className="map-tools-count">
-              {covered} districts · {cropDef?.label ?? crop} · {METRIC_LABEL[metric].toLowerCase()}
+              {covered} districts · {cropDef?.label ?? crop} · {SEASON_LABEL[season]} ·{" "}
+              {METRIC_LABEL[metric].toLowerCase()}
             </em>
           </div>
         </header>
         <div className="map-tools">
           <div className="map-tools-row">
             <div className="map-filters">
-              <button type="button" className={!selectedLgd ? "on" : ""} onClick={showCountry}>
+              <button type="button" className={!selected ? "on" : ""} onClick={showCountry}>
                 India
               </button>
               {(Object.keys(METRIC_LABEL) as CropMetric[]).map((item) => (
@@ -315,40 +377,51 @@ export function CropsMap() {
                   {METRIC_LABEL[item]}
                 </button>
               ))}
+              {availableSeasons.map((item) => (
+                <button
+                  key={item}
+                  type="button"
+                  className={season === item ? "on" : ""}
+                  title={item === defaultSeason(crop, year) ? "Default season for this crop" : undefined}
+                  onClick={() => setSeason(item)}
+                >
+                  {SEASON_LABEL[item]}
+                </button>
+              ))}
             </div>
             <div className="map-slider" aria-label="Agricultural year">
               <button
                 type="button"
                 disabled={yearIndex <= 0}
-                onClick={() => setYear(YEARS[Math.max(0, yearIndex - 1)])}
+                onClick={() => setYear(AG_YEARS[Math.max(0, yearIndex - 1)])}
               >
                 −
               </button>
               <label>
-                <span>{formatAgYear(year)}</span>
+                <span>{year}</span>
                 <input
                   type="range"
                   min={0}
-                  max={Math.max(0, YEARS.length - 1)}
+                  max={Math.max(0, AG_YEARS.length - 1)}
                   step={1}
                   value={yearIndex}
-                  onChange={(event) => setYear(YEARS[Number(event.target.value)] ?? YEAR_MAX)}
+                  onChange={(event) => setYear(AG_YEARS[Number(event.target.value)] ?? DEFAULT_YEAR)}
                 />
               </label>
               <button
                 type="button"
-                disabled={yearIndex >= YEARS.length - 1}
-                onClick={() => setYear(YEARS[Math.min(YEARS.length - 1, yearIndex + 1)])}
+                disabled={yearIndex >= AG_YEARS.length - 1}
+                onClick={() => setYear(AG_YEARS[Math.min(AG_YEARS.length - 1, yearIndex + 1)])}
               >
                 +
               </button>
-              <em>{YEARS.length} years</em>
+              <em>{status ?? "year"}</em>
             </div>
           </div>
           <div className="map-tools-row">
             <p className="map-tools-label">Crop</p>
             <div className="map-filters map-legend">
-              {CROPS.map((item) => (
+              {CROP_DEFS.map((item) => (
                 <button
                   key={item.id}
                   type="button"
@@ -362,7 +435,7 @@ export function CropsMap() {
             </div>
           </div>
         </div>
-        <div className={selectedLgd ? "map-shell crop-shell-open" : "map-shell"} id="map" data-atlas="crops">
+        <div className={selected ? "map-shell crop-shell-open" : "map-shell"} id="map" data-atlas="crops">
           <div className="map-canvas">
             <div
               ref={rootRef}
@@ -370,25 +443,29 @@ export function CropsMap() {
               style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
             />
             {mapError ? <p className="map-error">{mapError}</p> : null}
-            {focusDistrict && focusRow && !selectedLgd ? (
+            {focus && focusRow && !selected ? (
               <div className="map-tip state-hover">
-                <strong>{focusDistrict.name}</strong>
+                <strong>{focus.dtname}</strong>
                 <span>
-                  {formatAgYear(year)} · {cropDef?.label}
-                  {" · "}
-                  {formatMetric(metricValue(focusRow, "production"), "production")}
-                  {" · "}
-                  {formatMetric(metricValue(focusRow, "area"), "area")}
+                  {year} · {cropDef?.label} · {SEASON_LABEL[season]}
+                  {metricValue(focusRow, "production") != null
+                    ? ` · ${formatMetric(metricValue(focusRow, "production") as number, "production")}`
+                    : ""}
+                  {metricValue(focusRow, "area") != null
+                    ? ` · ${formatMetric(metricValue(focusRow, "area") as number, "area")}`
+                    : ""}
                 </span>
               </div>
             ) : null}
           </div>
-          {selectedLgd && focusDistrict ? (
+          {selected ? (
             <article className="state-panel crop-panel">
               <div className="state-panel-head">
                 <div>
-                  <p className="map-kicker">{focusDistrict.state_id.toUpperCase()} · LGD {focusDistrict.lgd_code}</p>
-                  <h2>{focusDistrict.name}</h2>
+                  <p className="map-kicker">
+                    {(selected.stname ?? selected.state_id ?? "India").toString()} · LGD {selected.dist_lgd}
+                  </p>
+                  <h2>{selected.dtname}</h2>
                 </div>
                 <button type="button" className="card-close" onClick={showCountry}>
                   India
@@ -398,26 +475,41 @@ export function CropsMap() {
                 <>
                   <div className="card-meta">
                     <span data-scale="union">{cropDef?.label}</span>
-                    <span data-scale="state">{focusRow.season}</span>
-                    <span>{formatAgYear(year)}</span>
+                    <span data-scale="state">{SEASON_LABEL[season]}</span>
+                    <span>
+                      {year}
+                      {status === "provisional" ? " · provisional" : ""}
+                    </span>
                   </div>
-                  <p className="spark-figure">{formatMetric(metricValue(focusRow, metric), metric)}</p>
+                  <p className="spark-figure">
+                    {metricValue(focusRow, metric) != null
+                      ? formatMetric(metricValue(focusRow, metric) as number, metric)
+                      : "No value"}
+                  </p>
                   <ul className="map-card-sources">
-                    <li className="map-card-source">
-                      Production · {formatMetric(focusRow.production_tonnes, "production")}
-                    </li>
-                    <li className="map-card-source">Area · {formatMetric(focusRow.area_ha, "area")}</li>
-                    <li className="map-card-source">Yield · {formatMetric(focusRow.yield, "yield")}</li>
+                    {metricValue(focusRow, "production") != null ? (
+                      <li className="map-card-source">
+                        Production · {formatMetric(metricValue(focusRow, "production") as number, "production")}
+                      </li>
+                    ) : null}
+                    {metricValue(focusRow, "area") != null ? (
+                      <li className="map-card-source">
+                        Area · {formatMetric(metricValue(focusRow, "area") as number, "area")}
+                      </li>
+                    ) : null}
+                    {metricValue(focusRow, "yield") != null ? (
+                      <li className="map-card-source">
+                        Yield · {formatMetric(metricValue(focusRow, "yield") as number, "yield")}
+                      </li>
+                    ) : null}
                   </ul>
                 </>
               ) : (
-                <p className="map-card-summary">No {cropDef?.label.toLowerCase()} row for {formatAgYear(year)}.</p>
-              )}
-              {META.fixture ? (
                 <p className="map-card-summary">
-                  Fixture values until the APY data PR lands. Geometry will swap to full LGD districts from the geo PR.
+                  No {cropDef?.label.toLowerCase()} · {SEASON_LABEL[season].toLowerCase()} row for {year}.
                 </p>
-              ) : null}
+              )}
+              <p className="map-card-summary">{META.comparability}</p>
             </article>
           ) : null}
         </div>

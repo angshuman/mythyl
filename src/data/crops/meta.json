@@ -1,30 +1,103 @@
 {
-  "span": "2019–20 to 2023–24",
-  "attribution": "Fixture APY for mythyl scaffolding. Production data will join MoA&FW DES / UPAg / data.gov.in district Area–Production–Yield tables (GODL-India). District polygons join on LGD codes from the open LGD district layer.",
-  "comparability": "Agricultural years are July–June (year N = N–(N+1)). Fixture rows use illustrative values for a small district sample so /crops runs before the APY and district-geo PRs merge. Prefer Final Estimates when swapping in live data; label any provisional year explicitly.",
-  "districtsGeoPath": "/geo/india-districts.geojson",
-  "lgdProperty": "dist_lgd",
-  "fixture": true,
+  "title": "India district crop APY (major crops)",
+  "grain": "district \u00d7 crop \u00d7 season \u00d7 agricultural year",
+  "join": {
+    "district": "dist_lgd",
+    "matches": "public/geo/india-districts.geojson properties.dist_lgd",
+    "exclude": "dist_lgd \"0\""
+  },
+  "fields": {
+    "dist_lgd": "LGD district code (string, no leading zeros)",
+    "state_lgd": "LGD state / UT code (string)",
+    "state_id": "Optional mythyl states.json id when crosswalk matches",
+    "crop": "Canonical crop slug",
+    "season": "kharif | rabi | summer (| autumn | winter | whole_year if present)",
+    "year": "Agricultural year short label (July\u2013June), e.g. 2022-23",
+    "area_ha": "Area in hectares",
+    "production_tonnes": "Production in tonnes (cotton as published by UPAg; treat as tonnes lint-equivalent as released)",
+    "yield": "Yield in kg per hectare (as published)"
+  },
+  "crops": [
+    "cotton",
+    "gram",
+    "maize",
+    "rapeseed_mustard",
+    "rice",
+    "soybean",
+    "sugarcane",
+    "tur",
+    "wheat"
+  ],
+  "years": [
+    {
+      "year": "2019-20",
+      "status": "final",
+      "file": "apy-2019-20.json",
+      "row_count": 5657
+    },
+    {
+      "year": "2020-21",
+      "status": "final",
+      "file": "apy-2020-21.json",
+      "row_count": 5648
+    },
+    {
+      "year": "2021-22",
+      "status": "final",
+      "file": "apy-2021-22.json",
+      "row_count": 5641
+    },
+    {
+      "year": "2022-23",
+      "status": "final",
+      "file": "apy-2022-23.json",
+      "row_count": 5912
+    },
+    {
+      "year": "2023-24",
+      "status": "final",
+      "file": "apy-2023-24.json",
+      "row_count": 5679
+    },
+    {
+      "year": "2024-25",
+      "status": "provisional",
+      "file": "apy-2024-25.json",
+      "row_count": 5781
+    }
+  ],
+  "units": {
+    "area_ha": "hectare",
+    "production_tonnes": "tonne",
+    "yield": "kg/ha"
+  },
+  "status_notes": {
+    "final": "Treated as Final district releases for map defaults (2019-20 through 2023-24).",
+    "provisional": "2024-25 is labelled provisional until Final Estimates settle; keep available but do not present as Final."
+  },
+  "attribution": "Ministry of Agriculture & Farmers Welfare / UPAg district APY, obtained via India Data Portal (CKAN package area-production-yield-apy), Open Data Commons Attribution License (ODC-BY). Underlying statistics: Directorate of Economics & Statistics (DES), MoA&FW.",
   "sources": [
     {
-      "title": "DES crops APY report",
-      "url": "https://data.desagri.gov.in/website/crops-apy-report-web",
-      "year": 2025
+      "title": "India Data Portal \u2014 Area, Production, Yield (APY)",
+      "url": "https://ckandev.indiadataportal.com/dataset/area-production-yield-apy",
+      "license": "ODC-BY"
     },
     {
-      "title": "UPAg districtwise APY API",
-      "url": "https://data.upag.gov.in/redoc",
-      "year": 2025
+      "title": "UPAg \u2014 Unified Portal for Agricultural Statistics",
+      "url": "https://upag.gov.in/"
     },
     {
-      "title": "data.gov.in crop production statistics",
-      "url": "https://www.data.gov.in/dataset-group-name/crop-production-statistics",
-      "year": 2024
+      "title": "DES APY reports",
+      "url": "https://data.desagri.gov.in/website/crops-apy-report-web"
     },
     {
-      "title": "GODL-India open data license",
-      "url": "https://data.gov.in/government-open-data-license-india",
-      "year": 2012
+      "title": "CKAN package_show (resource URL resolver)",
+      "url": "https://ckandev.indiadataportal.com/api/3/action/package_show?id=area-production-yield-apy"
+    },
+    {
+      "title": "Ingest resolved UPAg CSV URL at build time",
+      "url": "/tmp/apy-raw/idp-upag-apy.csv"
     }
-  ]
+  ],
+  "comparability": "Rows are seasonal (Kharif / Rabi / Summer). Do not invent an annual total by summing seasons without care for Whole Year crops; sugarcane is typically one seasonal row. District splits/merges across LGD snapshots can leave orphans vs 2024 district polygons \u2014 join on dist_lgd and drop unmatched. Cotton units follow UPAg publication (area ha, production tonnes, yield kg/ha)."
 }
