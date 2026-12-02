@@ -150,6 +150,117 @@
   line-height: 1.45;
 }
 
+.map-page[data-atlas="crops"] .crop-notes,
+.map-page[data-atlas="crops"] .crop-trends {
+  max-width: 72rem;
+}
+
+.crop-notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem 1.8rem;
+  margin-top: 0.4rem;
+}
+
+.crop-notes-grid article {
+  padding-top: 0.35rem;
+  border-top: 1px solid rgba(143, 181, 115, 0.22);
+}
+
+.crop-notes-grid h3 {
+  margin: 0.55rem 0 0.35rem;
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--paper);
+}
+
+.crop-notes-grid p,
+.crop-notes-grid li {
+  color: var(--paper-dim);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.crop-notes-grid ul {
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.crop-notes-grid li b {
+  color: var(--paper);
+  font-weight: 500;
+}
+
+.crop-trends-lede {
+  max-width: 42rem;
+  margin: 0 0 1.2rem;
+  color: var(--paper-dim);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.crop-trend-india {
+  margin: 0 0 1rem;
+  max-width: 22rem;
+}
+
+.crop-trend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14.5rem, 1fr));
+  gap: 0.75rem 0.9rem;
+}
+
+.crop-trend-card {
+  margin: 0;
+  padding: 0.55rem 0.65rem 0.35rem;
+  border: 1px solid rgba(231, 220, 200, 0.14);
+  background: rgba(7, 8, 6, 0.28);
+}
+
+.crop-trend-card figcaption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.15rem;
+}
+
+.crop-trend-card figcaption strong {
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--paper);
+}
+
+.crop-trend-card figcaption span {
+  color: var(--paper-dim);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.crop-trend-card svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.crop-trend-tick {
+  fill: rgba(231, 220, 200, 0.45);
+  font-size: 9px;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (max-width: 900px) {
+  .crop-notes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 800px) {
   .map-page[data-atlas="crops"] .map-shell.crop-shell-open {
     grid-template-columns: minmax(0, 1fr);

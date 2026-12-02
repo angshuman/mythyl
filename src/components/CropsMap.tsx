@@ -46,6 +46,8 @@ import {
   INDIA_STATES_URL,
   isJoinableDistrictLgd,
 } from "@/lib/geo";
+import { CropsNotes } from "./CropsNotes";
+import { CropsTrends } from "./CropsTrends";
 import { CropsYears } from "./CropsYears";
 
 /** Keep non-joinable polygons (e.g. dist_lgd "0") out of APY fill/hit layers. */
@@ -514,6 +516,8 @@ export function CropsMap() {
           ) : null}
         </div>
       </div>
+      <CropsNotes />
+      <CropsTrends crop={crop} season={season} year={year} />
       <CropsYears year={year} onSelectYear={setYear} />
     </>
   );

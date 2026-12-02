@@ -192,3 +192,116 @@ export function colorForMetric(value: number, min: number, max: number): string 
 export function districtCount(year: AgYear = DEFAULT_YEAR): number {
   return new Set(filterApy(year).map((row) => row.dist_lgd)).size;
 }
+
+/** Calendar start of an ag-year label (`2019-20` → 2019). */
+export function yearStart(year: AgYear): number {
+  const match = /^(\d{4})/.exec(year);
+  return match ? Number(match[1]) : Number.NaN;
+}
+
+const EXTRA_STATE_LABELS: Record<string, string> = {
+  "36": "Telangana",
+  "38": "Dadra & Nagar Haveli and Daman & Diu",
+};
+
+function titleFromStateId(id: string): string {
+  return id
+    .split("-")
+    .map((part) => (part === "and" ? "and" : part.charAt(0).toUpperCase() + part.slice(1)))
+    .join(" ");
+}
+
+/** Stable state key for district→state rollups (`state_id`, else `state_lgd`). */
+export function stateKeyOf(row: CropApyRow): string {
+  if (row.state_id) return row.state_id;
+  if (row.state_lgd) return `lgd:${row.state_lgd}`;
+  return "unknown";
+}
+
+export function stateLabelOf(row: CropApyRow): string {
+  if (row.state_id) return titleFromStateId(row.state_id);
+  if (row.state_lgd && EXTRA_STATE_LABELS[row.state_lgd]) return EXTRA_STATE_LABELS[row.state_lgd];
+  if (row.state_lgd) return `State LGD ${row.state_lgd}`;
+  return "Unknown";
+}
+
+export type StateYearValue = {
+  key: string;
+  label: string;
+  /** Ag-year → production tonnes (sum of districts). */
+  byYear: Record<AgYear, number>;
+};
+
+/**
+ * District APY → state production series for one crop×season across all shipped years.
+ * Skips non-joinable `dist_lgd` and null production.
+ */
+export function stateProductionSeries(crop: CropSlug, season: CropSeason): StateYearValue[] {
+  const byState = new Map<string, StateYearValue>();
+  for (const year of AG_YEARS) {
+    for (const row of filterApy(year, { crop, season })) {
+      if (!row.dist_lgd || row.dist_lgd === "0") continue;
+      const value = row.production_tonnes;
+      if (value == null || !(value > 0)) continue;
+      const key = stateKeyOf(row);
+      const current = byState.get(key) ?? { key, label: stateLabelOf(row), byYear: {} };
+      current.byYear[year] = (current.byYear[year] ?? 0) + value;
+      if (!current.label || current.label === "Unknown") current.label = stateLabelOf(row);
+      byState.set(key, current);
+    }
+  }
+  return Array.from(byState.values());
+}
+
+export type TrendFacet = {
+  key: string;
+  label: string;
+  points: { year: number; agYear: AgYear; value: number }[];
+};
+
+/**
+ * Top N states by production in `rankYear` (default latest Final), plus Rest and optional India total.
+ */
+export function productionTrendFacets(
+  crop: CropSlug,
+  season: CropSeason,
+  opts: { topN?: number; rankYear?: AgYear; includeIndia?: boolean } = {},
+): { facets: TrendFacet[]; india: TrendFacet | null; rankYear: AgYear } {
+  const topN = opts.topN ?? 8;
+  const rankYear = opts.rankYear ?? DEFAULT_YEAR;
+  const series = stateProductionSeries(crop, season);
+  const ranked = [...series].sort((a, b) => (b.byYear[rankYear] ?? 0) - (a.byYear[rankYear] ?? 0));
+  const top = ranked.filter((row) => (row.byYear[rankYear] ?? 0) > 0).slice(0, topN);
+  const topKeys = new Set(top.map((row) => row.key));
+  const restByYear: Record<AgYear, number> = {};
+  const indiaByYear: Record<AgYear, number> = {};
+  for (const row of series) {
+    for (const year of AG_YEARS) {
+      const value = row.byYear[year] ?? 0;
+      if (!value) continue;
+      indiaByYear[year] = (indiaByYear[year] ?? 0) + value;
+      if (!topKeys.has(row.key)) restByYear[year] = (restByYear[year] ?? 0) + value;
+    }
+  }
+
+  const toPoints = (byYear: Record<AgYear, number>) =>
+    AG_YEARS.map((agYear) => ({
+      year: yearStart(agYear),
+      agYear,
+      value: byYear[agYear] ?? 0,
+    })).filter((point) => Number.isFinite(point.year));
+
+  const facets: TrendFacet[] = top.map((row) => ({
+    key: row.key,
+    label: row.label,
+    points: toPoints(row.byYear),
+  }));
+  if (Object.values(restByYear).some((value) => value > 0)) {
+    facets.push({ key: "rest", label: "Rest of India", points: toPoints(restByYear) });
+  }
+  const india =
+    opts.includeIndia === false
+      ? null
+      : { key: "india", label: "All India", points: toPoints(indiaByYear) };
+  return { facets, india, rankYear };
+}
