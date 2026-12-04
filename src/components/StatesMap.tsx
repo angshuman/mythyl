@@ -857,8 +857,8 @@ export function StatesMap() {
                   compare={indiaMode ? undefined : ALL_INDIA_CPI_COMBINED}
                   compareLabel={indiaMode ? undefined : "All-India CPI"}
                   highlightYear={cpiHighlightYear}
-                  fromYear={CPI_YEARS[0]}
-                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  fromYear={CHART_YEAR_MIN}
+                  toYear={CHART_YEAR_MAX}
                   fromZero={false}
                   color="#d4a574"
                   yFormat={formatAxisCpi}
@@ -873,8 +873,8 @@ export function StatesMap() {
                   compare={indiaMode ? undefined : ALL_INDIA_CPI_FOOD}
                   compareLabel={indiaMode ? undefined : "All-India food CPI"}
                   highlightYear={cpiHighlightYear}
-                  fromYear={CPI_YEARS[0]}
-                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  fromYear={CHART_YEAR_MIN}
+                  toYear={CHART_YEAR_MAX}
                   fromZero={false}
                   color="#c9a227"
                   yFormat={formatAxisCpi}

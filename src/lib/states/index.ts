@@ -44,6 +44,7 @@ export const CHART_YEAR_MIN = Math.min(SERIES_YEARS[0] ?? 1971, ...ALL_INDIA_IMR
 export const CHART_YEAR_MAX = Math.max(
   SERIES_YEARS[SERIES_YEARS.length - 1] ?? 2023,
   ...ALL_INDIA_NNI.map((row) => row.year),
+  ...(CPI.years ?? []),
 );
 
 export const STATE_BY_ID = new Map(STATES.map((state) => [state.id, state]));
