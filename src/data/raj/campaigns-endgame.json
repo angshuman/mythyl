@@ -956,8 +956,8 @@
         "name": "Amritsar",
         "kind": "point",
         "precision": "city",
-        "longitude": 74.86,
-        "latitude": 31.6205,
+        "longitude": 74.873,
+        "latitude": 31.634,
         "admin": {
           "country": "India",
           "state": "Punjab"
@@ -977,8 +977,8 @@
       }
     ],
     "primaryPoint": {
-      "longitude": 74.86,
-      "latitude": 31.6205,
+      "longitude": 75.86,
+      "latitude": 30.91,
       "precision": "theater"
     },
     "parties": [
