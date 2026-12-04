@@ -118,6 +118,23 @@ export type StateEssay = {
   paragraphs: [string, string];
 };
 
+export type CpiPoint = {
+  year: number;
+  cpiCombined?: number;
+  cpiFood?: number;
+  cpiSource?: string;
+};
+
+export type CpiBundle = {
+  base: string;
+  sector: string;
+  comparability: string;
+  sources: SourceRef[];
+  years: number[];
+  states: Record<string, CpiPoint[]>;
+  allIndia?: CpiPoint[];
+};
+
 export type StatesMeta = {
   span: string;
   attribution: string;

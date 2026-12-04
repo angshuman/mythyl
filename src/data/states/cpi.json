@@ -1,0 +1,1183 @@
+{
+  "base": "2012=100",
+  "sector": "combined",
+  "comparability": "State CPI from MOSPI\u2019s 2012-base monthly series (Combined sector). cpiCombined is the General (all-items) index; cpiFood is the Food and Beverages group. Each point is the calendar-year average of published monthly indices where at least six months exist. Do not splice to the discontinued 2010=100 state tables. State indices use state-specific weights \u2014 cross-state levels are indicative, not one national basket. Jammu and Kashmir from October 2019 follows the combined UT series; Ladakh has no separate CPI. Telangana is separate from Andhra Pradesh from 2014. Arunachal Pradesh is often missing when MOSPI price-reporting coverage is thin.",
+  "sources": [
+    {
+      "title": "MOSPI: State/UT wise Group CPI (monthly, base 2012=100)",
+      "url": "https://mospi.gov.in/web/mospi/consumer-price-index",
+      "year": 2025
+    },
+    {
+      "title": "MOSPI CPI open API (getCPIIndex)",
+      "url": "https://api.mospi.gov.in/",
+      "year": 2025
+    },
+    {
+      "title": "RBI Handbook Table 108\u2013109: state average CPI inflation (cross-check)",
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23557",
+      "year": 2025
+    }
+  ],
+  "years": [
+    2016,
+    2019,
+    2021,
+    2023,
+    2024
+  ],
+  "states": {
+    "andaman": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.9,
+        "cpiFood": 140.8
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 152.2,
+        "cpiFood": 166.1
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 169.7,
+        "cpiFood": 180.1
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 188.6,
+        "cpiFood": 197.9
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 192.9,
+        "cpiFood": 208.4
+      }
+    ],
+    "andhra-pradesh": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 133.6,
+        "cpiFood": 142.7
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 143.6,
+        "cpiFood": 147.4
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 164.7,
+        "cpiFood": 168.8
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 187.1,
+        "cpiFood": 193.5
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 196.4,
+        "cpiFood": 206.4
+      }
+    ],
+    "assam": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 126.9,
+        "cpiFood": 130.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 146.9,
+        "cpiFood": 145.6
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 164.5,
+        "cpiFood": 164.5
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 183.5,
+        "cpiFood": 180.7
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 193.6,
+        "cpiFood": 193.9
+      }
+    ],
+    "bihar": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 131.9,
+        "cpiFood": 135.6
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 142.9,
+        "cpiFood": 141.7
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 158.8,
+        "cpiFood": 160.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 178.3,
+        "cpiFood": 180.8
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 189.5,
+        "cpiFood": 198.5
+      }
+    ],
+    "chandigarh": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 124.3,
+        "cpiFood": 131.8
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 139.5,
+        "cpiFood": 143.3
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 153.4,
+        "cpiFood": 158.2
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 170.1,
+        "cpiFood": 181.9
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 177.3,
+        "cpiFood": 193.6
+      }
+    ],
+    "chhattisgarh": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 133.3,
+        "cpiFood": 138.2
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 142.2,
+        "cpiFood": 139.1
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 159.5,
+        "cpiFood": 156.5
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 173.3,
+        "cpiFood": 172.8
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 183.3,
+        "cpiFood": 190.7
+      }
+    ],
+    "dadra-and-nagar-haveli": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 127.0,
+        "cpiFood": 134.8
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 138.4,
+        "cpiFood": 138.3
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 153.3,
+        "cpiFood": 152.8
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 174.5,
+        "cpiFood": 174.9
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 183.9,
+        "cpiFood": 188.3
+      }
+    ],
+    "daman-and-diu": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 137.6,
+        "cpiFood": 145.3
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 144.1,
+        "cpiFood": 140.5
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 163.8,
+        "cpiFood": 159.0
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 182.0,
+        "cpiFood": 177.3
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 190.8,
+        "cpiFood": 190.5
+      }
+    ],
+    "delhi": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.0,
+        "cpiFood": 131.3
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 143.6,
+        "cpiFood": 143.7
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 155.6,
+        "cpiFood": 160.6
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 167.3,
+        "cpiFood": 180.6
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 171.6,
+        "cpiFood": 192.3
+      }
+    ],
+    "goa": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 131.1,
+        "cpiFood": 142.2
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 143.9,
+        "cpiFood": 149.6
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 162.0,
+        "cpiFood": 173.0
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 172.7,
+        "cpiFood": 184.0
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 177.8,
+        "cpiFood": 192.9
+      }
+    ],
+    "gujarat": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.2,
+        "cpiFood": 138.1
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 139.3,
+        "cpiFood": 143.9
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 154.2,
+        "cpiFood": 160.3
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 174.8,
+        "cpiFood": 187.3
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 183.5,
+        "cpiFood": 200.6
+      }
+    ],
+    "haryana": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 125.5,
+        "cpiFood": 132.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 139.2,
+        "cpiFood": 141.9
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 155.6,
+        "cpiFood": 158.0
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 178.8,
+        "cpiFood": 183.7
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 188.9,
+        "cpiFood": 197.4
+      }
+    ],
+    "himachal-pradesh": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.7,
+        "cpiFood": 137.1
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 139.9,
+        "cpiFood": 142.5
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 156.0,
+        "cpiFood": 158.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 172.0,
+        "cpiFood": 176.7
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 179.4,
+        "cpiFood": 187.0
+      }
+    ],
+    "jammu-and-kashmir": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.1,
+        "cpiFood": 132.8
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 150.9,
+        "cpiFood": 149.8
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 170.3,
+        "cpiFood": 167.5
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 189.8,
+        "cpiFood": 184.5
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 198.3,
+        "cpiFood": 195.7
+      }
+    ],
+    "jharkhand": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 130.6,
+        "cpiFood": 136.5
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 145.6,
+        "cpiFood": 144.1
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 159.8,
+        "cpiFood": 160.2
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 180.0,
+        "cpiFood": 182.8
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 188.1,
+        "cpiFood": 196.5
+      }
+    ],
+    "karnataka": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 133.9,
+        "cpiFood": 140.5
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 149.5,
+        "cpiFood": 151.5
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 167.0,
+        "cpiFood": 169.3
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 186.4,
+        "cpiFood": 193.4
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 196.0,
+        "cpiFood": 207.3
+      }
+    ],
+    "kerala": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 129.7,
+        "cpiFood": 141.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 152.5,
+        "cpiFood": 165.2
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 168.8,
+        "cpiFood": 178.2
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 187.4,
+        "cpiFood": 194.3
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 197.3,
+        "cpiFood": 209.9
+      }
+    ],
+    "lakshadweep": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 123.1,
+        "cpiFood": 129.9
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 143.9,
+        "cpiFood": 145.2
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 166.9,
+        "cpiFood": 180.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 185.3,
+        "cpiFood": 199.2
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 189.5,
+        "cpiFood": 199.8
+      }
+    ],
+    "madhya-pradesh": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 127.7,
+        "cpiFood": 132.9
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 141.6,
+        "cpiFood": 142.6
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 161.2,
+        "cpiFood": 160.7
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 182.0,
+        "cpiFood": 187.3
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 191.0,
+        "cpiFood": 202.3
+      }
+    ],
+    "maharashtra": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 126.2,
+        "cpiFood": 136.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 140.8,
+        "cpiFood": 147.2
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 157.8,
+        "cpiFood": 164.3
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 179.0,
+        "cpiFood": 188.4
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 186.8,
+        "cpiFood": 202.6
+      }
+    ],
+    "manipur": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 123.3,
+        "cpiFood": 130.2
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 165.6,
+        "cpiFood": 174.7
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 181.4,
+        "cpiFood": 186.6
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 197.6,
+        "cpiFood": 208.2
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 213.1,
+        "cpiFood": 232.1
+      }
+    ],
+    "meghalaya": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 132.8,
+        "cpiFood": 133.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 139.2,
+        "cpiFood": 136.9
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 157.2,
+        "cpiFood": 153.5
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 170.1,
+        "cpiFood": 169.0
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 177.3,
+        "cpiFood": 179.9
+      }
+    ],
+    "mizoram": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 127.6,
+        "cpiFood": 133.7
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 137.7,
+        "cpiFood": 143.0
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 160.6,
+        "cpiFood": 168.9
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 182.6,
+        "cpiFood": 188.8
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 188.6,
+        "cpiFood": 197.5
+      }
+    ],
+    "nagaland": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 134.3,
+        "cpiFood": 137.5
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 153.3,
+        "cpiFood": 154.6
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 167.4,
+        "cpiFood": 168.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 184.3,
+        "cpiFood": 185.2
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 191.0,
+        "cpiFood": 197.8
+      }
+    ],
+    "orissa": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 133.8,
+        "cpiFood": 141.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 144.5,
+        "cpiFood": 148.8
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 161.6,
+        "cpiFood": 164.1
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 181.8,
+        "cpiFood": 189.0
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 194.1,
+        "cpiFood": 207.4
+      }
+    ],
+    "puducherry": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 131.1,
+        "cpiFood": 141.8
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 146.6,
+        "cpiFood": 149.6
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 167.6,
+        "cpiFood": 175.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 187.1,
+        "cpiFood": 195.7
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 196.4,
+        "cpiFood": 208.9
+      }
+    ],
+    "punjab": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 125.5,
+        "cpiFood": 131.6
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 141.0,
+        "cpiFood": 145.3
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 156.2,
+        "cpiFood": 160.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 174.5,
+        "cpiFood": 181.6
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 182.3,
+        "cpiFood": 193.8
+      }
+    ],
+    "rajasthan": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 131.1,
+        "cpiFood": 135.9
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 144.9,
+        "cpiFood": 146.8
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 157.8,
+        "cpiFood": 158.4
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 180.0,
+        "cpiFood": 187.4
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 188.8,
+        "cpiFood": 199.0
+      }
+    ],
+    "sikkim": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 135.8,
+        "cpiFood": 140.6
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 150.7,
+        "cpiFood": 145.8
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 171.4,
+        "cpiFood": 172.5
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 191.7,
+        "cpiFood": 189.7
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 196.4,
+        "cpiFood": 199.6
+      }
+    ],
+    "tamil-nadu": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 129.9,
+        "cpiFood": 137.6
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 147.9,
+        "cpiFood": 153.5
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 168.5,
+        "cpiFood": 173.6
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 188.3,
+        "cpiFood": 195.6
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 197.1,
+        "cpiFood": 209.4
+      }
+    ],
+    "telangana": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 129.8,
+        "cpiFood": 139.1
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 143.3,
+        "cpiFood": 149.5
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 166.6,
+        "cpiFood": 173.6
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 192.8,
+        "cpiFood": 202.5
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 202.0,
+        "cpiFood": 215.3
+      }
+    ],
+    "tripura": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 135.3,
+        "cpiFood": 130.6
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 154.0,
+        "cpiFood": 148.8
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 174.9,
+        "cpiFood": 171.6
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 198.2,
+        "cpiFood": 190.0
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 208.4,
+        "cpiFood": 200.4
+      }
+    ],
+    "uttar-pradesh": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.5,
+        "cpiFood": 135.3
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 142.5,
+        "cpiFood": 144.7
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 159.4,
+        "cpiFood": 162.2
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 181.3,
+        "cpiFood": 188.3
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 191.6,
+        "cpiFood": 205.3
+      }
+    ],
+    "uttaranchal": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 123.3,
+        "cpiFood": 132.0
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 139.8,
+        "cpiFood": 145.4
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 159.1,
+        "cpiFood": 165.5
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 180.0,
+        "cpiFood": 189.4
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 187.4,
+        "cpiFood": 199.0
+      }
+    ],
+    "west-bengal": [
+      {
+        "year": 2016,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 128.8,
+        "cpiFood": 134.3
+      },
+      {
+        "year": 2019,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 145.1,
+        "cpiFood": 147.5
+      },
+      {
+        "year": 2021,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 165.7,
+        "cpiFood": 170.9
+      },
+      {
+        "year": 2023,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 187.0,
+        "cpiFood": 195.6
+      },
+      {
+        "year": 2024,
+        "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        "cpiCombined": 194.7,
+        "cpiFood": 208.6
+      }
+    ]
+  },
+  "allIndia": [
+    {
+      "year": 2016,
+      "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+      "cpiCombined": 129.2,
+      "cpiFood": 136.3
+    },
+    {
+      "year": 2019,
+      "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+      "cpiCombined": 143.9,
+      "cpiFood": 147.2
+    },
+    {
+      "year": 2021,
+      "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+      "cpiCombined": 161.3,
+      "cpiFood": 165.1
+    },
+    {
+      "year": 2023,
+      "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+      "cpiCombined": 181.9,
+      "cpiFood": 189.0
+    },
+    {
+      "year": 2024,
+      "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+      "cpiCombined": 190.9,
+      "cpiFood": 203.3
+    }
+  ]
+}

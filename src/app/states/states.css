@@ -470,6 +470,10 @@
   background: linear-gradient(90deg, #e6d3a4, #c47a3a, #7f4540);
 }
 
+.state-legend-bar.state-legend-cpi {
+  background: linear-gradient(90deg, #243028, #6a8a72, #d4a574);
+}
+
 .state-source-kicker {
   margin: 0.55rem 0 0;
   font-size: 0.52rem;

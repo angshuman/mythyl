@@ -1,12 +1,15 @@
 import essayRows from "@/data/states/essays.json";
 import eventRows from "@/data/states/events.json";
 import metaRow from "@/data/states/meta.json";
+import cpiRow from "@/data/states/cpi.json";
 import povertyRow from "@/data/states/poverty.json";
 import stateRows from "@/data/states/states.json";
 import unionRows from "@/data/states/union.json";
 import type {
   IndianState,
   PartyFamily,
+  CpiBundle,
+  CpiPoint,
   PovertyBundle,
   PovertyPoint,
   SeriesPoint,
@@ -25,6 +28,7 @@ export const UNION = unionRows as UnionTerm[];
 export const ESSAYS = essayRows as StateEssay[];
 export const META = metaRow as StatesMeta;
 export const POVERTY = povertyRow as PovertyBundle;
+export const CPI = cpiRow as CpiBundle;
 
 export const YEAR_MIN = 1947;
 export const YEAR_MAX = 2025;
@@ -45,8 +49,9 @@ export const CHART_YEAR_MAX = Math.max(
 export const STATE_BY_ID = new Map(STATES.map((state) => [state.id, state]));
 export const STATE_BY_GEO = new Map(STATES.map((state) => [state.geoName, state]));
 
-export type Metric = "income" | "survival" | "extreme" | "lmi";
+export type Metric = "income" | "survival" | "prices" | "foodPrices" | "extreme" | "lmi";
 export type PovertyKind = "extreme" | "lmi";
+export type CpiKind = "prices" | "foodPrices";
 
 export type StateEra = {
   id: string;
@@ -83,12 +88,30 @@ export const POVERTY_ERAS: StateEra[] = [
   })),
 ];
 
+export const CPI_YEARS = (CPI.years?.length ? CPI.years : [2016, 2019, 2021, 2023, 2024]) as number[];
+
+export const CPI_ERAS: StateEra[] = [
+  { id: "all", label: "All years", year: null, hint: "Every political event on the map" },
+  ...CPI_YEARS.map((year) => ({
+    id: `cpi-${year}`,
+    label: String(year),
+    year,
+    hint: `Combined CPI (2012=100), calendar-year average, ${year}`,
+  })),
+];
+
 export function erasFor(metric: Metric): StateEra[] {
-  return metric === "extreme" || metric === "lmi" ? POVERTY_ERAS : ERAS;
+  if (metric === "extreme" || metric === "lmi") return POVERTY_ERAS;
+  if (metric === "prices" || metric === "foodPrices") return CPI_ERAS;
+  return ERAS;
 }
 
 export function isPovertyMetric(metric: Metric): metric is PovertyKind {
   return metric === "extreme" || metric === "lmi";
+}
+
+export function isCpiMetric(metric: Metric): metric is CpiKind {
+  return metric === "prices" || metric === "foodPrices";
 }
 
 export function snapEra(metric: Metric, current: StateEra): StateEra {
@@ -391,6 +414,106 @@ export function formatAxisPeople(mn: number): string {
 
 export function formatPct(value: number): string {
   return `${value.toLocaleString("en-IN", { maximumFractionDigits: 1 })}%`;
+}
+
+function cpiPointAt(state: IndianState, year: number): CpiPoint | null {
+  const rows = CPI.states[state.id] ?? [];
+  let best: CpiPoint | null = null;
+  let dist = Infinity;
+  for (const row of rows) {
+    const gap = Math.abs(row.year - year);
+    if (gap < dist) {
+      best = row;
+      dist = gap;
+    }
+  }
+  if (!best || dist > 1) return null;
+  return best;
+}
+
+export function cpiCombinedOf(state: IndianState, year: number): number | null {
+  return cpiPointAt(state, year)?.cpiCombined ?? null;
+}
+
+export function cpiFoodOf(state: IndianState, year: number): number | null {
+  return cpiPointAt(state, year)?.cpiFood ?? null;
+}
+
+export function cpiValueOf(state: IndianState, year: number, metric: CpiKind): number | null {
+  return metric === "prices" ? cpiCombinedOf(state, year) : cpiFoodOf(state, year);
+}
+
+export function indiaCpiCombinedOf(year: number): number | null {
+  const rows = CPI.allIndia ?? [];
+  let best: CpiPoint | null = null;
+  let dist = Infinity;
+  for (const row of rows) {
+    if (row.cpiCombined == null) continue;
+    const gap = Math.abs(row.year - year);
+    if (gap < dist) {
+      best = row;
+      dist = gap;
+    }
+  }
+  if (!best || dist > 1) return null;
+  return best.cpiCombined ?? null;
+}
+
+export function indiaCpiFoodOf(year: number): number | null {
+  const rows = CPI.allIndia ?? [];
+  let best: CpiPoint | null = null;
+  let dist = Infinity;
+  for (const row of rows) {
+    if (row.cpiFood == null) continue;
+    const gap = Math.abs(row.year - year);
+    if (gap < dist) {
+      best = row;
+      dist = gap;
+    }
+  }
+  if (!best || dist > 1) return null;
+  return best.cpiFood ?? null;
+}
+
+export function sparkCpiCombined(state: IndianState): { year: number; value: number }[] {
+  return (CPI.states[state.id] ?? [])
+    .filter((row) => row.cpiCombined != null)
+    .map((row) => ({ year: row.year, value: row.cpiCombined as number }));
+}
+
+export function sparkCpiFood(state: IndianState): { year: number; value: number }[] {
+  return (CPI.states[state.id] ?? [])
+    .filter((row) => row.cpiFood != null)
+    .map((row) => ({ year: row.year, value: row.cpiFood as number }));
+}
+
+export const ALL_INDIA_CPI_COMBINED = (CPI.allIndia ?? [])
+  .filter((row) => row.cpiCombined != null)
+  .map((row) => ({ year: row.year, value: row.cpiCombined as number }));
+
+export const ALL_INDIA_CPI_FOOD = (CPI.allIndia ?? [])
+  .filter((row) => row.cpiFood != null)
+  .map((row) => ({ year: row.year, value: row.cpiFood as number }));
+
+export function cpiExtent(year: number, metric: CpiKind): { min: number; max: number } {
+  const values = STATES.map((state) => cpiValueOf(state, year, metric)).filter((value): value is number => value != null);
+  if (!values.length) return { min: 100, max: 100 };
+  return { min: Math.min(...values), max: Math.max(...values) };
+}
+
+/** Higher index = higher nominal cost of basket. */
+export function colorForCpi(value: number, min: number, max: number): string {
+  const t = max === min ? 0.5 : Math.max(0, Math.min(1, (value - min) / (max - min)));
+  if (t < 0.5) return lerpColor("#243028", "#6a8a72", t * 2);
+  return lerpColor("#6a8a72", "#d4a574", (t - 0.5) * 2);
+}
+
+export function formatCpiIndex(value: number): string {
+  return value.toLocaleString("en-IN", { maximumFractionDigits: 1 });
+}
+
+export function formatAxisCpi(value: number): string {
+  return Math.round(value).toLocaleString("en-IN");
 }
 
 export function partyBands(state: IndianState, fromYear: number, toYear: number) {

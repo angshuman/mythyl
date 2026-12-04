@@ -16,6 +16,8 @@ if (typeof window !== "undefined") {
 }
 
 import {
+  ALL_INDIA_CPI_COMBINED,
+  ALL_INDIA_CPI_FOOD,
   ALL_INDIA_EXTREME,
   ALL_INDIA_EXTREME_PCT,
   ALL_INDIA_IMR,
@@ -24,6 +26,8 @@ import {
   ALL_INDIA_TENDULKAR_PCT,
   CHART_YEAR_MAX,
   CHART_YEAR_MIN,
+  CPI,
+  CPI_YEARS,
   ERAS,
   EVENTS,
   META,
@@ -37,24 +41,32 @@ import {
   YEAR_MIN,
   allEvents,
   cmAt,
+  colorForCpi,
   colorForImr,
   colorForIncome,
   colorForPoorCount,
+  cpiExtent,
+  cpiValueOf,
   erasFor,
   eventInEra,
   eventsForState,
+  formatAxisCpi,
   formatAxisPeople,
   formatAxisRupees,
+  formatCpiIndex,
   formatImr,
   formatPeople,
   formatPct,
   formatRupees,
   imrExtent,
   imrOf,
+  indiaCpiCombinedOf,
+  indiaCpiFoodOf,
   indiaImrOf,
   incomeExtent,
   incomeOf,
   incomePrice,
+  isCpiMetric,
   isPovertyMetric,
   nniOf,
   partyYears,
@@ -62,6 +74,8 @@ import {
   poorCountOf,
   poorPctOf,
   snapEra,
+  sparkCpiCombined,
+  sparkCpiFood,
   sparkImr,
   sparkIncome,
   sparkPoor,
@@ -106,7 +120,9 @@ function flyToState(map: MapLibreMap, state: IndianState) {
 
 function seriesYear(era: StateEra, metric: Metric): number {
   if (era.year != null) return era.year;
-  return isPovertyMetric(metric) ? 2011 : SERIES_YEARS[SERIES_YEARS.length - 1];
+  if (isPovertyMetric(metric)) return 2011;
+  if (isCpiMetric(metric)) return CPI_YEARS[CPI_YEARS.length - 1];
+  return SERIES_YEARS[SERIES_YEARS.length - 1];
 }
 
 function fillExpression(metric: Metric, era: StateEra): ExpressionSpecification {
@@ -125,6 +141,12 @@ function fillExpression(metric: Metric, era: StateEra): ExpressionSpecification 
       const value = imrOf(state, year);
       if (value == null) continue;
       pairs.push(state.geoName, colorForImr(value, min, max));
+    }
+  } else if (isCpiMetric(metric)) {
+    const { min, max } = cpiExtent(year, metric);
+    for (const state of STATES) {
+      const value = cpiValueOf(state, year, metric);
+      pairs.push(state.geoName, value == null ? "#1c2018" : colorForCpi(value, min, max));
     }
   } else if (year <= 2012) {
     const { min, max } = poorCountExtent(year);
@@ -479,9 +501,11 @@ export function StatesMap() {
   const indiaMode = focus == null;
   const year = chartYear ?? seriesYear(era, metric);
   const povertyOn = isPovertyMetric(metric);
+  const cpiOn = isCpiMetric(metric);
   const eras = erasFor(metric);
   const hoverImr = hovered ? imrOf(hovered, year) : null;
   const hoverIncome = hovered ? incomeOf(hovered, year) : null;
+  const hoverCpi = hovered && cpiOn ? cpiValueOf(hovered, year, metric) : null;
   const hoverPoorCount = hovered ? poorCountOf(hovered, year) : null;
   const hoverPoorPct = hovered ? poorPctOf(hovered, year) : null;
   const hoverCm = hovered ? cmAt(hovered, year) : undefined;
@@ -490,9 +514,13 @@ export function StatesMap() {
       ? sparkPoor(hovered).length
         ? sparkPoor(hovered)
         : sparkPoorPct(hovered)
-      : metric === "income"
-        ? sparkIncome(hovered)
-        : sparkImr(hovered)
+      : cpiOn
+        ? metric === "prices"
+          ? sparkCpiCombined(hovered)
+          : sparkCpiFood(hovered)
+        : metric === "income"
+          ? sparkIncome(hovered)
+          : sparkImr(hovered)
     : [];
   const indiaTendulkar = tendulkarIndiaOf(year);
   const imr = focus ? imrOf(focus, year) : indiaImrOf(year);
@@ -528,14 +556,34 @@ export function StatesMap() {
     summary: event.summary,
     color: "#c9a227",
   }));
-  const hoverColor = povertyOn ? "#c47a3a" : metric === "income" ? "#e6d3a4" : "#e6c3b0";
+  const hoverColor = povertyOn ? "#c47a3a" : cpiOn ? "#d4a574" : metric === "income" ? "#e6d3a4" : "#e6c3b0";
   const hoverLabel = povertyOn
     ? metric === "lmi"
       ? "Lower-middle-income poverty"
       : "Extreme poverty"
-    : metric === "income"
-      ? "Per-capita NSDP"
-      : "Infant mortality";
+    : cpiOn
+      ? metric === "prices"
+        ? "Consumer prices"
+        : "Food prices"
+      : metric === "income"
+        ? "Per-capita NSDP"
+        : "Infant mortality";
+  const cpiSpark = focus
+    ? metric === "foodPrices"
+      ? sparkCpiFood(focus)
+      : sparkCpiCombined(focus)
+    : metric === "foodPrices"
+      ? ALL_INDIA_CPI_FOOD
+      : ALL_INDIA_CPI_COMBINED;
+  const cpiValue = focus
+    ? cpiOn
+      ? cpiValueOf(focus, year, metric)
+      : null
+    : cpiOn
+      ? metric === "foodPrices"
+        ? indiaCpiFoodOf(year)
+        : indiaCpiCombinedOf(year)
+      : null;
   const partyCells = focus ? partyYears(focus) : unionYears();
 
   return (
@@ -573,6 +621,24 @@ export function StatesMap() {
                 onClick={() => chooseMetric("survival")}
               >
                 Survival
+              </button>
+              <button
+                type="button"
+                className={metric === "prices" ? "on" : ""}
+                data-metric="prices"
+                title="Combined consumer price index (2012=100)"
+                onClick={() => chooseMetric("prices")}
+              >
+                Prices
+              </button>
+              <button
+                type="button"
+                className={metric === "foodPrices" ? "on" : ""}
+                data-metric="foodPrices"
+                title="Food and beverages CPI (2012=100)"
+                onClick={() => chooseMetric("foodPrices")}
+              >
+                Food prices
               </button>
               <button
                 type="button"
@@ -619,6 +685,20 @@ export function StatesMap() {
               style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
             />
             {mapError ? <p className="map-error">{mapError}</p> : null}
+            {cpiOn ? (
+              <>
+                <p className="state-poverty-note">
+                  Fill is MOSPI combined CPI ({CPI.base}), calendar-year average, {year}. Higher index = higher
+                  nominal cost of the state basket; not the same as inflation in that year. Outline hidden — political
+                  time is not prices.
+                </p>
+                <div className="state-legend" aria-hidden="true">
+                  <span>lower index</span>
+                  <i className="state-legend-bar state-legend-cpi" />
+                  <span>higher index</span>
+                </div>
+              </>
+            ) : null}
             {povertyOn ? (
               <>
                 <p className="state-poverty-note">{povertyNote(metric, year)}</p>
@@ -645,7 +725,9 @@ export function StatesMap() {
                         .filter(Boolean)
                         .map((part) => ` · ${part}`)
                         .join("")
-                    : `${hoverIncome != null ? ` · ${formatRupees(hoverIncome)}` : ""}${hoverImr != null ? ` · IMR ${hoverImr}` : ""}`}
+                    : cpiOn
+                      ? `${hoverCpi != null ? ` · CPI ${formatCpiIndex(hoverCpi)}` : " · no CPI"}`
+                      : `${hoverIncome != null ? ` · ${formatRupees(hoverIncome)}` : ""}${hoverImr != null ? ` · IMR ${hoverImr}` : ""}`}
                 </span>
                 {hoverSpark.length > 0 ? (
                   <Sparkline
@@ -680,7 +762,14 @@ export function StatesMap() {
                     {price === "2011-12" ? " · 2011–12 prices" : ""}
                   </span>
                 ) : null}
-                {imr != null ? <span>IMR {formatImr(imr)} · {year}</span> : null}
+                {imr != null && !cpiOn ? <span>IMR {formatImr(imr)} · {year}</span> : null}
+                {cpiOn && cpiValue != null ? (
+                  <span>
+                    CPI {formatCpiIndex(cpiValue)} · {year} · {CPI.base}
+                  </span>
+                ) : cpiOn ? (
+                  <span>No combined CPI · {year}</span>
+                ) : null}
                 {poorCount != null ? (
                   <span>
                     {formatPeople(poorCount)} {year > 2012 ? "below $3.00" : "below Tendulkar"} · {year}
@@ -689,7 +778,26 @@ export function StatesMap() {
                   <span>no state poverty table · {year}</span>
                 ) : null}
               </div>
-              {incomeSpark.length > 0 ? (
+              {cpiOn && cpiSpark.length > 0 ? (
+                <SeriesChart
+                  points={cpiSpark}
+                  compare={indiaMode ? undefined : metric === "foodPrices" ? ALL_INDIA_CPI_FOOD : ALL_INDIA_CPI_COMBINED}
+                  compareLabel={indiaMode ? undefined : "All-India CPI"}
+                  highlightYear={year}
+                  fromYear={CPI_YEARS[0]}
+                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  color="#d4a574"
+                  yFormat={formatAxisCpi}
+                  readoutFormat={formatCpiIndex}
+                  yLabel={
+                    metric === "foodPrices"
+                      ? `Food CPI · ${CPI.base} · combined sector`
+                      : `All-items CPI · ${CPI.base} · combined sector`
+                  }
+                  height={compactUi ? 80 : 118}
+                />
+              ) : null}
+              {!cpiOn && incomeSpark.length > 0 ? (
                 <SeriesChart
                   points={incomeSpark}
                   compare={indiaMode ? undefined : splitSpark.length > 1 ? splitSpark : ALL_INDIA_NNI}
@@ -711,10 +819,10 @@ export function StatesMap() {
                   yLabel={indiaMode ? "NNI / head · 2011–12 prices" : "NSDP / head · 2011–12 prices"}
                   height={compactUi ? 80 : 118}
                 />
-              ) : (
+              ) : !cpiOn ? (
                 <p className="spark-figure">{income != null ? formatRupees(income) : "No constant-price series"}</p>
-              )}
-              {spark.length > 0 ? (
+              ) : null}
+              {!cpiOn && spark.length > 0 ? (
                 <SeriesChart
                   points={spark}
                   highlightYear={year}
@@ -727,7 +835,7 @@ export function StatesMap() {
                   height={compactUi ? 68 : 86}
                 />
               ) : null}
-              {poorSpark.length > 0 ? (
+              {!cpiOn && poorSpark.length > 0 ? (
                 <SeriesChart
                   points={poorSpark}
                   compare={indiaMode ? ALL_INDIA_EXTREME : undefined}
@@ -741,14 +849,14 @@ export function StatesMap() {
                   yLabel={indiaMode ? "People below the line · Tendulkar vs $3.00" : "People below the Tendulkar line"}
                   height={compactUi ? 68 : 86}
                 />
-              ) : (
+              ) : !cpiOn ? (
                 <p className="spark-figure">
                   {focus?.id === "ladakh"
                     ? "No consumption-poverty series"
                     : "No Tendulkar headcount for this unit"}
                 </p>
-              )}
-              {poorPctSpark.length > 0 ? (
+              ) : null}
+              {!cpiOn && poorPctSpark.length > 0 ? (
                 <SeriesChart
                   points={poorPctSpark}
                   compare={ALL_INDIA_EXTREME_PCT}
@@ -763,7 +871,21 @@ export function StatesMap() {
                   height={compactUi ? 68 : 86}
                 />
               ) : null}
-              {wbNational ? (
+              {cpiOn ? (
+                <>
+                  <p className="map-card-summary">{CPI.comparability}</p>
+                  <p className="state-source-kicker">Consumer prices · MOSPI</p>
+                  <ul className="map-card-sources">
+                    {CPI.sources.map((source) => (
+                      <li key={source.url} className="map-card-source">
+                        <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
+                          {source.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : wbNational ? (
                 <p className="map-card-summary">
                   All-India extreme poverty at $3.00 a day (2021 PPP) in {wbNational.year}: {formatPct(wbNational.pct)},{" "}
                   {formatPeople(wbNational.mn)}. Two series, not spliced — Tendulkar is the last official Indian
@@ -776,26 +898,30 @@ export function StatesMap() {
                   the World Bank $3.00 national series.
                 </p>
               )}
-              <p className="state-source-kicker">Older · Tendulkar</p>
-              <ul className="map-card-sources">
-                {POVERTY_OLDER.map((source) => (
-                  <li key={source.url} className="map-card-source">
-                    <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
-                      {source.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-              <p className="state-source-kicker">Newer · World Bank</p>
-              <ul className="map-card-sources">
-                {POVERTY_NEWER.map((source) => (
-                  <li key={source.url} className="map-card-source">
-                    <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
-                      {source.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              {!cpiOn ? <p className="state-source-kicker">Older · Tendulkar</p> : null}
+              {!cpiOn ? (
+                <ul className="map-card-sources">
+                  {POVERTY_OLDER.map((source) => (
+                    <li key={source.url} className="map-card-source">
+                      <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
+                        {source.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              {!cpiOn ? <p className="state-source-kicker">Newer · World Bank</p> : null}
+              {!cpiOn ? (
+                <ul className="map-card-sources">
+                  {POVERTY_NEWER.map((source) => (
+                    <li key={source.url} className="map-card-source">
+                      <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
+                        {source.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
               {focus?.note ? <p className="map-card-summary">{focus.note}</p> : null}
               {earlierEvents.length > 0 ? (
                 <ul className="map-card-sources">
