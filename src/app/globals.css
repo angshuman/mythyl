@@ -841,6 +841,17 @@ a {
   box-shadow: 0 0 0 1.5px rgba(18, 14, 9, 0.92);
 }
 
+.map-shell[data-atlas="raj"] .conflict-dot[data-named="true"] {
+  background: color-mix(in srgb, var(--dot) 78%, transparent);
+  box-shadow:
+    0 0 0 1.5px rgba(18, 14, 9, 0.92),
+    0 0 0 3px color-mix(in srgb, var(--dot) 35%, transparent);
+}
+
+.map-shell[data-atlas="raj"] .maplibregl-marker {
+  overflow: visible;
+}
+
 .map-shell[data-atlas="raj"] .conflict-dot[data-on="true"] {
   background: color-mix(in srgb, var(--dot) 84%, transparent);
   box-shadow: 0 0 0 1.5px rgba(18, 14, 9, 0.92), 0 0 0 4px color-mix(in srgb, var(--dot) 40%, transparent);
@@ -1487,10 +1498,39 @@ a {
   border: 1.5px solid var(--dot);
   border-radius: 999px;
   padding: 0;
+  overflow: visible;
   background: color-mix(in srgb, var(--dot) 18%, transparent);
   box-shadow: 0 0 0 1px rgba(7, 8, 6, 0.55);
   cursor: pointer;
   transform: translateZ(0);
+}
+
+.conflict-dot-name {
+  position: absolute;
+  left: calc(100% + 7px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: max-content;
+  max-width: 9.6rem;
+  padding: 0.05rem 0.12rem;
+  color: #f4ead4;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+  text-align: left;
+  text-shadow:
+    0 0 4px #120e09,
+    0 1px 2px #120e09,
+    0 0 12px #120e09;
+  pointer-events: none;
+  white-space: normal;
+}
+
+.conflict-dot[data-label="left"] .conflict-dot-name {
+  left: auto;
+  right: calc(100% + 7px);
+  text-align: right;
 }
 
 .conflict-dot::after {
@@ -2250,6 +2290,11 @@ a {
 }
 
 @media (max-width: 800px) {
+  .conflict-dot[data-named="true"][data-scale="small"] .conflict-dot-name,
+  .conflict-dot[data-named="true"][data-scale="medium"] .conflict-dot-name {
+    display: none;
+  }
+
   .essay-grid,
   .ne-grid {
     grid-template-columns: 1fr;

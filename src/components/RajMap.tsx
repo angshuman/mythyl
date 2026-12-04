@@ -26,8 +26,13 @@ import {
   incidentInEra,
   isolateFamilies,
   membersOfGroup,
+  isNamedConflict,
   isWeightyConflict,
   isWeightyIncident,
+  labelSide,
+  markStack,
+  spreadConflicts,
+  DAY_ZOOM,
   SCALE_RADIUS,
   YEAR_MAX,
   type ConflictFamily,
@@ -116,6 +121,7 @@ export function RajMap() {
   const [yearsSelected, setYearsSelected] = useState<MapFocus | null>(null);
   const [hovered, setHovered] = useState<MapFocus | null>(null);
   const [mapError, setMapError] = useState<string | null>(null);
+  const [far, setFar] = useState(true);
 
   const hoverAt = useCallback((focus: SetStateAction<MapFocus | null>) => {
     setHovered(focus);
@@ -152,10 +158,11 @@ export function RajMap() {
       if (!enabledFamilies[campaign.family]) return false;
       if (lens === "company" && campaign.rule !== "company") return false;
       if (lens === "crown" && campaign.rule !== "crown") return false;
+      if (far) return false;
       if (focusedConflictId && incident.conflictId === focusedConflictId) return true;
       return incidentInEra(incident, era);
     });
-  }, [era, enabledScales, enabledFamilies, lens, focusedConflictId]);
+  }, [era, enabledScales, enabledFamilies, lens, focusedConflictId, far]);
 
   const scored = useMemo(() => {
     return allConflicts().filter((conflict) => {
@@ -308,12 +315,15 @@ export function RajMap() {
       const message = event.error?.message ?? "Map failed to load";
       setMapError(message);
     });
+    const syncFar = () => setFar(map.getZoom() < DAY_ZOOM);
     map.on("load", () => {
       setMapError(null);
       map.getContainer().querySelector(".maplibregl-ctrl-bottom-left")?.remove();
       map.resize();
       map.fitBounds(RAJ_BOUNDS, { padding: RAJ_FIT_PADDING, duration: 0 });
+      syncFar();
     });
+    map.on("zoomend", syncFar);
     const resize = () => map.resize();
     window.addEventListener("resize", resize);
     const observer = new ResizeObserver(resize);
@@ -336,7 +346,10 @@ export function RajMap() {
     for (const marker of markersRef.current) marker.remove();
     markersRef.current = [];
 
-    for (const conflict of visible) {
+    const positions = spreadConflicts(visible, far);
+    const drawn = [...visible].sort((a, b) => markStack(a) - markStack(b));
+    const namedRows = drawn.filter(isNamedConflict);
+    for (const conflict of drawn) {
       const el = document.createElement("button");
       el.type = "button";
       el.className = "conflict-dot";
@@ -344,14 +357,27 @@ export function RajMap() {
       el.dataset.scale = conflict.scale;
       el.dataset.family = conflict.family;
       const famine = conflict.family === "famine";
+      const named = isNamedConflict(conflict);
       const weighty = isWeightyConflict(conflict) || Boolean(conflict.visualization?.pulse);
       if (weighty && !famine) el.dataset.pulse = "true";
       if (famine) el.dataset.ring = "hollow";
-      const radius = famine ? SCALE_RADIUS[conflict.scale] + 5 : SCALE_RADIUS[conflict.scale];
+      if (named) el.dataset.named = "true";
+      const radius = famine
+        ? SCALE_RADIUS[conflict.scale] + 5
+        : SCALE_RADIUS[conflict.scale] + (named && conflict.scale === "large" ? 2 : 0);
       el.style.width = `${radius * 2}px`;
       el.style.height = `${radius * 2}px`;
+      el.style.zIndex = String(markStack(conflict));
       el.style.setProperty("--dot", familyColor(conflict));
       el.setAttribute("aria-label", conflict.name);
+      el.title = conflict.name;
+      if (named) {
+        const name = document.createElement("span");
+        name.className = "conflict-dot-name";
+        name.textContent = conflict.name;
+        el.dataset.label = labelSide(conflict, namedRows);
+        el.append(name);
+      }
 
       el.addEventListener("mouseenter", () => hoverAt({ type: "conflict", conflict }));
       el.addEventListener("mouseleave", () =>
@@ -369,12 +395,14 @@ export function RajMap() {
         });
       });
 
-      const marker = new Marker({ element: el, anchor: "center" })
-        .setLngLat([conflict.primaryPoint.longitude, conflict.primaryPoint.latitude])
-        .addTo(map);
+      const point = positions.get(conflict.id) ?? [
+        conflict.primaryPoint.longitude,
+        conflict.primaryPoint.latitude,
+      ];
+      const marker = new Marker({ element: el, anchor: "center" }).setLngLat(point).addTo(map);
       markersRef.current.push(marker);
     }
-  }, [visible, hoverAt]);
+  }, [visible, far, hoverAt]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -445,8 +473,11 @@ export function RajMap() {
     for (const marker of markersRef.current) {
       const el = marker.getElement();
       const id = el.dataset.id ?? "";
+      const conflict = visible.find((row) => row.id === id);
       el.dataset.on = id === selectedConflictId ? "true" : "false";
       el.dataset.hot = id === hoverConflictId ? "true" : "false";
+      const stack = conflict ? markStack(conflict) : 3;
+      el.style.zIndex = String(id === hoverConflictId || id === selectedConflictId ? 40 : stack);
     }
     for (const marker of incidentMarkersRef.current) {
       const el = marker.getElement();

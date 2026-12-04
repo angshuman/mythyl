@@ -67,6 +67,9 @@ export const SCALE_RADIUS: Record<Scale, number> = {
   large: 13,
 };
 
+/** Days wait until the map is in a region; campaigns stay on the country view. */
+export const DAY_ZOOM = 5.5;
+
 export function allConflicts(): Conflict[] {
   return conflicts;
 }

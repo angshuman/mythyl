@@ -318,9 +318,12 @@ export function RajTimeline({
                       const start = spanStart(campaign.time);
                       const end = spanEnd(campaign.time);
                       const left = yearToPct(start);
-                      const width = Math.max(yearToPct(end) - left, 0.85);
+                      const width = Math.max(
+                        yearToPct(end) - left,
+                        campaign.family === "massacre" ? 1.8 : 0.85,
+                      );
                       const daysHere = incidents.filter((incident) => incident.conflictId === campaign.id);
-                      const short = width < 2.6 && daysHere.length > 0;
+                      const short = width < 2.6 && daysHere.length > 0 && campaign.family !== "massacre";
                       if (short) return null;
                       const track = packed.get(campaign.id) ?? 0;
                       const top = LANE_PAD + track * (BAR_H + TRACK_GAP);
