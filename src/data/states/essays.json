@@ -20,6 +20,16 @@
     ]
   },
   {
+    "id": "poverty",
+    "title": "Two poverty series, not one line",
+    "kicker": "Poverty",
+    "color": "#c47a3a",
+    "paragraphs": [
+      "The older official Indian series is the Planning Commission’s Tendulkar line, from NSS consumption rounds. Combined state headcounts — people, and the ratio — are published for 2004–05, 2009–10 and 2011–12. Those tables are the fill on Extreme and LMI for those years. 1993–94 is a Tendulkar-method rate only; this atlas does not reconstruct a 1993 headcount. Tendulkar in 2011 put 21.9 per cent of Indians, 269 million people, below the official line. That was the last official Indian state table. There is no successor Planning Commission or NITI state headcount on this map.",
+      "The newer series is the World Bank’s international lines in 2021 PPP: $3.00 a day for extreme poverty and $4.20 a day for lower-middle-income poverty, from the Poverty and Inequality Platform on CES 2011–12, HCES 2022–23 and HCES 2023–24. Those Bank figures are national. Extreme poverty on that line falls from 27.1 per cent (344 million) in 2011 to 5.2 per cent (75 million) in 2022 and 2.6 per cent (37 million) in 2023; the lower-middle-income line falls from 57.7 per cent to 16.1 per cent. The dashed chart is that national series. It is not a state count. A slope that crosses 2011 is a change of line. Band colour behind the chart, and the outline on the map, is the chief minister’s party family — political time, not a cause."
+    ]
+  },
+  {
     "id": "reorganisation",
     "title": "The map keeps moving",
     "kicker": "Borders",
@@ -36,7 +46,7 @@
     "color": "#6b8cce",
     "paragraphs": [
       "The Union strip is the prime ministers from Nehru to Modi, including the two short acting spells of Gulzarilal Nanda in 1964 and 1966. State cards carry a shorter chief-minister list: enough to see Congress dominance, the 1967 coalition break, the Emergency and 1977, the coalition years after 1989, and the post-2014 BJP wave, plus the Dravidian, Left and other regional exceptions. Assembly elections in 2026 changed the last row in Kerala, Tamil Nadu, West Bengal, Karnataka and Bihar; those rows follow official gazettes, The Hindu’s election pages, and party lists, and they will move again.",
-      "Party colour on the strip is a family, not a verdict: congress, janata, nda, upa, left, regional, other. A chief-minister spell is not a cause of infant mortality. It is the political time against which the numbers sit."
+      "Party colour on the strip is a family, not a verdict: congress, janata, nda, upa, left, regional, other. On Extreme and LMI the same family colours the chart bands and the state outline for the selected year. A chief-minister spell is not a cause of infant mortality or of a poverty headcount. It is the political time against which the numbers sit."
     ]
   },
   {
@@ -45,8 +55,8 @@
     "kicker": "Method",
     "color": "#9a937e",
     "paragraphs": [
-      "Income is the default choropleth: per-capita NSDP at 2011–12 prices. Survival — infant mortality — is the second layer. Pick a year on the reading grid: 1971 (IMR only), 1981, 1991, 2001 (current-price income), then 2011, 2016, 2019, 2021 and 2023 on the constant 2011–12 series. Click a state for the year-scaled charts; India, Escape, a second click on the same state, or a click on the sea returns the whole country. Diamonds on the income chart are events that fall in those years. Hover or tap a diamond, or a row in the list under the chart, for the name and a short note. Union, state and local mark the political scale of the fact, not a death count.",
-      "A rank in 2023 without a slope is a postcard; the right-hand chart is the slope. On a phone the numbers and the plot sit in a sheet, with India always on the toolbar. Sources sit on every series point. Where a number is missing, the field is omitted. This page does not invent a death toll for communal riots, for Bhopal, or for Covid-19."
+      "Income is the default choropleth: per-capita NSDP at 2011–12 prices. Survival — infant mortality — is the second layer. Extreme and LMI are poverty: Tendulkar people on the map for 2004, 2009 and 2011; 2022 and 2023 are grey because there is no published state table at the World Bank lines. Pick a year on the reading grid. Click a state for the year-scaled charts; India, Escape, a second click on the same state, or a click on the sea returns the whole country. Diamonds on the chart are events that fall in those years. Hover or tap a diamond, or a row in the list under the chart, for the name and a short note. Union, state and local mark the political scale of the fact, not a death count.",
+      "A rank in 2023 without a slope is a postcard; the right-hand chart is the slope. On a phone the numbers and the plot sit in a sheet, with India always on the toolbar. Sources sit on every series point, and on poverty the older Tendulkar sources and the newer World Bank sources are listed separately. Where a number is missing, the field is omitted. This page does not invent a death toll for communal riots, for Bhopal, or for Covid-19, and it does not invent a 2022 state poverty table."
     ]
   }
 ]

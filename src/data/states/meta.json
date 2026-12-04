@@ -1,7 +1,7 @@
 {
   "span": "1971–2024",
-  "attribution": "GSDP/NSDP: MOSPI / NSO, compiled in RBI Handbook of Statistics on Indian States (Tables 10 and 22, 2011–12 constant prices; Table 8 historical current prices). Child mortality: SRS via RBI Table 4 and SRS Statistical Reports 2021 and 2023; MOSPI Table 2.11 for 1971–2001. Politics: ECI / PRS / official CM lists / Britannica.",
-  "comparability": "The 2011–2024 income points are annual per-capita NSDP at constant 2011–12 prices (market prices), MOSPI via RBI Handbook Table 10 (29 Aug 2025). 2024–25 is plotted only where that table publishes a figure. The 1981, 1991 and 2001 income points are older current-price factor-cost series and are not spliced to the 2011–12 constant series. IMR is the SRS annual series compiled in RBI Table 4 (11 Dec 2025) for 2004–2023, with 1971–2001 from MOSPI Table 2.11. Under-five mortality is added only for 2021 and 2023, and only for bigger states in the SRS Statistical Reports. State reorganisation in 1956, 2000, 2014 and 2019 breaks longer series: parent-state figures before a split include the child territory; MOSPI’s 2011–12 tables backcast Andhra Pradesh and Telangana separately but do not unsplice 2000. Jammu and Kashmir GSDP from 2019–20 excludes Ladakh. The All-India comparison line is per-capita NNI at 2011–12 prices from the same table, not state NSDP. Where a figure is missing it is omitted.",
+  "attribution": "GSDP/NSDP: MOSPI / NSO, compiled in RBI Handbook of Statistics on Indian States (Tables 10 and 22, 2011–12 constant prices; Table 8 historical current prices). Child mortality: SRS via RBI Table 4 and SRS Statistical Reports 2021 and 2023; MOSPI Table 2.11 for 1971–2001. Poverty: Planning Commission Tendulkar state tables 2004–05, 2009–10 and 2011–12; World Bank PIP $3.00 and $4.20 (2021 PPP) national series. Politics: ECI / PRS / official CM lists / Britannica.",
+  "comparability": "The 2011–2024 income points are annual per-capita NSDP at constant 2011–12 prices (market prices), MOSPI via RBI Handbook Table 10 (29 Aug 2025). 2024–25 is plotted only where that table publishes a figure. The 1981, 1991 and 2001 income points are older current-price factor-cost series and are not spliced to the 2011–12 constant series. IMR is the SRS annual series compiled in RBI Table 4 (11 Dec 2025) for 2004–2023, with 1971–2001 from MOSPI Table 2.11. Under-five mortality is added only for 2021 and 2023, and only for bigger states in the SRS Statistical Reports. Poverty is two series and they are not spliced: the older official Indian series is the Planning Commission Tendulkar combined headcount for 2004–05, 2009–10 and 2011–12; the newer series is the World Bank $3.00 (extreme) and $4.20 (lower-middle-income) lines in 2021 PPP, national, from PIP on CES/HCES. There is no published state table at the Bank lines; 2022 and 2023 are therefore unfilled on the map. State reorganisation in 1956, 2000, 2014 and 2019 breaks longer series: parent-state figures before a split include the child territory; MOSPI’s 2011–12 tables backcast Andhra Pradesh and Telangana separately but do not unsplice 2000. 2011 Andhra Pradesh poverty is the undivided state. Jammu and Kashmir GSDP from 2019–20 excludes Ladakh. Ladakh has no consumption-poverty series. The All-India comparison line on income is per-capita NNI at 2011–12 prices from the same table, not state NSDP. Where a figure is missing it is omitted.",
   "years": [
     1971,
     1981,
@@ -53,6 +53,31 @@
       "title": "Know India: Prime Ministers of India",
       "url": "https://knowindia.india.gov.in/general-information/prime-ministers-of-india.php",
       "year": 2024
+    },
+    {
+      "title": "Planning Commission: Press Note on Poverty Estimates, 2011–12",
+      "url": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf",
+      "year": 2013
+    },
+    {
+      "title": "NIRD Rural Development Statistics 2017–18, Tables 2.43–2.44 (Tendulkar 2004–05 and 2011–12)",
+      "url": "https://nirdpr.org.in/nird_docs/RDS/RDS2017-18/data/section-2.pdf",
+      "year": 2018
+    },
+    {
+      "title": "MOSPI Compendium Table 7.1.4(c): Tendulkar combined poverty ratios, 1973–74 to 2011–12",
+      "url": "https://mospi.gov.in/sites/default/files/reports_and_publication/cso_social_statices_division/comp_SECTION_7_13feb14.pdf",
+      "year": 2014
+    },
+    {
+      "title": "World Bank Poverty and Inequality Platform (India, $3.00 and $4.20, 2021 PPP)",
+      "url": "https://pip.worldbank.org/",
+      "year": 2026
+    },
+    {
+      "title": "World Bank: India — Trends in Poverty from 2011–12 to 2022–23",
+      "url": "https://hdl.handle.net/10986/43442",
+      "year": 2025
     }
   ],
   "allIndiaNni": [
@@ -140,5 +165,31 @@
       "price": "2011-12",
       "incomeSource": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23184"
     }
+  ],
+  "allIndiaImr": [
+    { "year": 1971, "imr": 129, "mortalitySource": "https://mospi.gov.in/sites/default/files/reports_and_publication/cso_research_and_publication_unit/COSIOIESIOTSDVOL-2/health-2-10.pdf" },
+    { "year": 1981, "imr": 110, "mortalitySource": "https://mospi.gov.in/sites/default/files/reports_and_publication/cso_research_and_publication_unit/COSIOIESIOTSDVOL-2/health-2-10.pdf" },
+    { "year": 1991, "imr": 80, "mortalitySource": "https://mospi.gov.in/sites/default/files/reports_and_publication/cso_research_and_publication_unit/COSIOIESIOTSDVOL-2/health-2-10.pdf" },
+    { "year": 2001, "imr": 66, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2004, "imr": 58, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2005, "imr": 58, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2006, "imr": 57, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2007, "imr": 55, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2008, "imr": 53, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2009, "imr": 50, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2010, "imr": 47, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2011, "imr": 44, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2012, "imr": 42, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2013, "imr": 40, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2014, "imr": 39, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2015, "imr": 37, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2016, "imr": 34, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2017, "imr": 33, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2018, "imr": 32, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2019, "imr": 30, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2020, "imr": 28, "mortalitySource": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/09/71b3a3f9d9c4fe04d23feca52a6fbbaa.pdf" },
+    { "year": 2021, "imr": 27, "mortalitySource": "https://censusindia.gov.in/nada/index.php/catalog/45562/download/49759/SRS_Bulletin_2021_Vol_56_No_1.pdf" },
+    { "year": 2022, "imr": 26, "mortalitySource": "https://censusindia.gov.in/nada/index.php/catalog/45567/download/49764/SRS_Bulletin_2022_Vol_57_No_1.pdf" },
+    { "year": 2023, "imr": 25, "mortalitySource": "https://censusindia.gov.in/nada/index.php/catalog/46172/download/50420/SRS_STAT_2023.pdf" }
   ]
 }

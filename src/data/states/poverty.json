@@ -1,0 +1,908 @@
+{
+  "comparability": "Two series sit on this map and are not spliced. The older official Indian series is the Planning Commission\u2019s Tendulkar line (NSS 50th, 61st, 66th and 68th rounds). Combined headcounts are in millions of persons; 2004\u201305 and 2011\u201312 are the published state tables; 2009\u201310 percentages are MOSPI\u2019s compilation of the March 2012 press note, with headcounts from that table and a Rajya Sabha reply where the table\u2019s lakhs were published. 1993\u201394 is a Tendulkar-method rate only \u2014 the Commission published comparable ratios for successor-state boundaries but this compilation does not reconstruct a 1993 headcount. The newer series is the World Bank\u2019s international lines in 2021 PPP: $3.00 a day for extreme poverty and $4.20 a day for lower-middle-income poverty, from the Poverty and Inequality Platform using CES 2011\u201312, HCES 2022\u201323 and HCES 2023\u201324. Those Bank figures are national (and rural/urban), not a published state table; five populous states are cited in the 2025 Poverty & Equity Brief as holding most of the remaining extreme poor. Tendulkar in 2011 (21.9%, 270 million) is a different basket from $3.00 in 2011 (27.1%, 344 million). A slope that crosses 2011 is a change of line, not a policy result. Telangana is not separated; 2011 Andhra Pradesh is the undivided state. Ladakh has no consumption-poverty series.",
+  "sources": [
+    {
+      "title": "Planning Commission: Press Note on Poverty Estimates, 2011\u201312",
+      "url": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf",
+      "year": 2013,
+      "series": "older"
+    },
+    {
+      "title": "Rajya Sabha: state-wise Tendulkar poor, 2011\u201312 (AU 1435)",
+      "url": "https://sansad.in/getFile/annex/256/AU1435.pdf?source=pqars",
+      "year": 2022,
+      "series": "older"
+    },
+    {
+      "title": "NIRD Rural Development Statistics 2017\u201318, Tables 2.43\u20132.44 (Tendulkar 2004\u201305 and 2011\u201312)",
+      "url": "https://nirdpr.org.in/nird_docs/RDS/RDS2017-18/data/section-2.pdf",
+      "year": 2018,
+      "series": "older"
+    },
+    {
+      "title": "MOSPI Compendium Table 7.1.4(c): Tendulkar combined poverty ratios, 1973\u201374 to 2011\u201312",
+      "url": "https://mospi.gov.in/sites/default/files/reports_and_publication/cso_social_statices_division/comp_SECTION_7_13feb14.pdf",
+      "year": 2014,
+      "series": "older"
+    },
+    {
+      "title": "World Bank Poverty and Inequality Platform (India, $3.00 and $4.20, 2021 PPP)",
+      "url": "https://pip.worldbank.org/",
+      "year": 2026,
+      "series": "newer"
+    },
+    {
+      "title": "World Bank: India \u2014 Trends in Poverty from 2011\u201312 to 2022\u201323",
+      "url": "https://hdl.handle.net/10986/43442",
+      "year": 2025,
+      "series": "newer"
+    },
+    {
+      "title": "World Bank: India\u2019s Long-Term Poverty Trend, 2011\u201312 to 2023\u201324",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099042126035038379",
+      "year": 2026,
+      "series": "newer"
+    }
+  ],
+  "allIndia": {
+    "tendulkar": [
+      {
+        "year": 1993,
+        "pct": 45.3,
+        "mn": 403.7
+      },
+      {
+        "year": 2004,
+        "pct": 37.2,
+        "mn": 407.1
+      },
+      {
+        "year": 2009,
+        "pct": 29.8,
+        "mn": 354.7
+      },
+      {
+        "year": 2011,
+        "pct": 21.9,
+        "mn": 269.3
+      }
+    ],
+    "wbExtreme": [
+      {
+        "year": 1977,
+        "pct": 59.7,
+        "mn": 386.9,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 1983,
+        "pct": 50.9,
+        "mn": 375.0,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 1987,
+        "pct": 51.8,
+        "mn": 423.6,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 1993,
+        "pct": 47.5,
+        "mn": 442.3,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 2004,
+        "pct": 46.4,
+        "mn": 531.7,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 2009,
+        "pct": 34.6,
+        "mn": 426.9,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 2011,
+        "pct": 27.1,
+        "mn": 344.4,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 2022,
+        "pct": 5.2,
+        "mn": 75.2,
+        "line": 3.0,
+        "ppp": 2021
+      },
+      {
+        "year": 2023,
+        "pct": 2.6,
+        "mn": 37.2,
+        "line": 3.0,
+        "ppp": 2021
+      }
+    ],
+    "wbLmi": [
+      {
+        "year": 1977,
+        "pct": 82.8,
+        "mn": 537.1,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 1983,
+        "pct": 78.0,
+        "mn": 574.9,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 1987,
+        "pct": 78.7,
+        "mn": 644.1,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 1993,
+        "pct": 76.2,
+        "mn": 709.9,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 2004,
+        "pct": 74.5,
+        "mn": 853.4,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 2009,
+        "pct": 66.1,
+        "mn": 815.5,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 2011,
+        "pct": 57.7,
+        "mn": 732.5,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 2022,
+        "pct": 23.9,
+        "mn": 342.3,
+        "line": 4.2,
+        "ppp": 2021
+      },
+      {
+        "year": 2023,
+        "pct": 16.1,
+        "mn": 233.0,
+        "line": 4.2,
+        "ppp": 2021
+      }
+    ]
+  },
+  "states": {
+    "andaman": [
+      {
+        "year": 2004,
+        "tendulkarPct": 3.0,
+        "tendulkarMn": 0.011
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 0.4
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 1.0,
+        "tendulkarMn": 0.004
+      }
+    ],
+    "andhra-pradesh": [
+      {
+        "year": 1993,
+        "tendulkarPct": 44.6
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 29.6,
+        "tendulkarMn": 23.51
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 21.1,
+        "tendulkarMn": 17.66
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 9.2,
+        "tendulkarMn": 7.878
+      }
+    ],
+    "arunachal-pradesh": [
+      {
+        "year": 1993,
+        "tendulkarPct": 54.5
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 31.4,
+        "tendulkarMn": 0.38
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 25.9,
+        "tendulkarMn": 0.35
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 34.67,
+        "tendulkarMn": 0.491
+      }
+    ],
+    "assam": [
+      {
+        "year": 1993,
+        "tendulkarPct": 51.8
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 34.4,
+        "tendulkarMn": 9.77
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 37.9,
+        "tendulkarMn": 11.64
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 31.98,
+        "tendulkarMn": 10.127
+      }
+    ],
+    "bihar": [
+      {
+        "year": 1993,
+        "tendulkarPct": 60.5
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 54.4,
+        "tendulkarMn": 49.38
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 53.5,
+        "tendulkarMn": 54.35
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 33.74,
+        "tendulkarMn": 35.815
+      }
+    ],
+    "chandigarh": [
+      {
+        "year": 2004,
+        "tendulkarPct": 11.6,
+        "tendulkarMn": 0.11
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 9.2,
+        "tendulkarMn": 0.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 21.81,
+        "tendulkarMn": 0.235
+      }
+    ],
+    "chhattisgarh": [
+      {
+        "year": 1993,
+        "tendulkarPct": 50.9
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 49.4,
+        "tendulkarMn": 11.15
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 48.7,
+        "tendulkarMn": 12.19
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 39.93,
+        "tendulkarMn": 10.411
+      }
+    ],
+    "dadra-and-nagar-haveli": [
+      {
+        "year": 2004,
+        "tendulkarPct": 49.3,
+        "tendulkarMn": 0.126
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 39.1,
+        "tendulkarMn": 0.13
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 39.31,
+        "tendulkarMn": 0.143
+      }
+    ],
+    "daman-and-diu": [
+      {
+        "year": 2004,
+        "tendulkarPct": 8.8,
+        "tendulkarMn": 0.015
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 33.3,
+        "tendulkarMn": 0.08
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 9.86,
+        "tendulkarMn": 0.026
+      }
+    ],
+    "delhi": [
+      {
+        "year": 1993,
+        "tendulkarPct": 15.7
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 13.0,
+        "tendulkarMn": 1.93
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 14.2,
+        "tendulkarMn": 2.33
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 9.91,
+        "tendulkarMn": 1.696
+      }
+    ],
+    "goa": [
+      {
+        "year": 1993,
+        "tendulkarPct": 20.8
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 24.9,
+        "tendulkarMn": 0.34
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 8.7,
+        "tendulkarMn": 0.13
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 5.09,
+        "tendulkarMn": 0.075
+      }
+    ],
+    "gujarat": [
+      {
+        "year": 1993,
+        "tendulkarPct": 37.8
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 31.6,
+        "tendulkarMn": 17.14
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 23.0,
+        "tendulkarMn": 13.62
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 16.63,
+        "tendulkarMn": 10.223
+      }
+    ],
+    "haryana": [
+      {
+        "year": 1993,
+        "tendulkarPct": 35.9
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 24.1,
+        "tendulkarMn": 5.46
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 20.1,
+        "tendulkarMn": 5.0
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 11.16,
+        "tendulkarMn": 2.883
+      }
+    ],
+    "himachal-pradesh": [
+      {
+        "year": 1993,
+        "tendulkarPct": 34.6
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 22.9,
+        "tendulkarMn": 1.46
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 9.5,
+        "tendulkarMn": 0.64
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 8.06,
+        "tendulkarMn": 0.559
+      }
+    ],
+    "jammu-and-kashmir": [
+      {
+        "year": 1993,
+        "tendulkarPct": 26.3
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 13.1,
+        "tendulkarMn": 1.45
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 9.4,
+        "tendulkarMn": 1.15
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 10.35,
+        "tendulkarMn": 1.327
+      }
+    ],
+    "jharkhand": [
+      {
+        "year": 1993,
+        "tendulkarPct": 60.7
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 45.3,
+        "tendulkarMn": 13.21
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 39.1,
+        "tendulkarMn": 12.62
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 36.96,
+        "tendulkarMn": 12.433
+      }
+    ],
+    "karnataka": [
+      {
+        "year": 1993,
+        "tendulkarPct": 49.5
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 33.3,
+        "tendulkarMn": 18.65
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 23.6,
+        "tendulkarMn": 14.23
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 20.91,
+        "tendulkarMn": 12.976
+      }
+    ],
+    "kerala": [
+      {
+        "year": 1993,
+        "tendulkarPct": 31.3
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 19.6,
+        "tendulkarMn": 6.2
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 12.0,
+        "tendulkarMn": 3.96
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 7.05,
+        "tendulkarMn": 2.395
+      }
+    ],
+    "lakshadweep": [
+      {
+        "year": 2004,
+        "tendulkarPct": 6.4,
+        "tendulkarMn": 0.004
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 6.8
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 2.77,
+        "tendulkarMn": 0.002
+      }
+    ],
+    "madhya-pradesh": [
+      {
+        "year": 1993,
+        "tendulkarPct": 44.6
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 48.6,
+        "tendulkarMn": 31.57
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 36.7,
+        "tendulkarMn": 26.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 31.65,
+        "tendulkarMn": 23.406
+      }
+    ],
+    "maharashtra": [
+      {
+        "year": 1993,
+        "tendulkarPct": 47.8
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 38.2,
+        "tendulkarMn": 39.24
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 24.5,
+        "tendulkarMn": 27.0
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 17.35,
+        "tendulkarMn": 19.792
+      }
+    ],
+    "manipur": [
+      {
+        "year": 1993,
+        "tendulkarPct": 65.1
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 37.9,
+        "tendulkarMn": 0.9
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 47.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 36.89,
+        "tendulkarMn": 1.022
+      }
+    ],
+    "meghalaya": [
+      {
+        "year": 1993,
+        "tendulkarPct": 35.2
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 16.1,
+        "tendulkarMn": 0.41
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 17.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 11.87,
+        "tendulkarMn": 0.361
+      }
+    ],
+    "mizoram": [
+      {
+        "year": 1993,
+        "tendulkarPct": 11.8
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 15.4,
+        "tendulkarMn": 0.15
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 21.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 20.4,
+        "tendulkarMn": 0.227
+      }
+    ],
+    "nagaland": [
+      {
+        "year": 1993,
+        "tendulkarPct": 20.4
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 8.8,
+        "tendulkarMn": 0.17
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 20.9
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 18.88,
+        "tendulkarMn": 0.376
+      }
+    ],
+    "orissa": [
+      {
+        "year": 1993,
+        "tendulkarPct": 59.1
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 57.2,
+        "tendulkarMn": 22.16
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 37.0,
+        "tendulkarMn": 15.3
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 32.59,
+        "tendulkarMn": 13.853
+      }
+    ],
+    "puducherry": [
+      {
+        "year": 1993,
+        "tendulkarPct": 30.9
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 14.2,
+        "tendulkarMn": 0.15
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 1.2
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 9.69,
+        "tendulkarMn": 0.124
+      }
+    ],
+    "punjab": [
+      {
+        "year": 1993,
+        "tendulkarPct": 22.4
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 20.9,
+        "tendulkarMn": 5.36
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 15.9
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 8.26,
+        "tendulkarMn": 2.318
+      }
+    ],
+    "rajasthan": [
+      {
+        "year": 1993,
+        "tendulkarPct": 38.3
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 34.4,
+        "tendulkarMn": 20.98
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 24.8,
+        "tendulkarMn": 16.7
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 14.71,
+        "tendulkarMn": 10.292
+      }
+    ],
+    "sikkim": [
+      {
+        "year": 1993,
+        "tendulkarPct": 31.8
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 30.9,
+        "tendulkarMn": 0.17
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 13.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 8.19,
+        "tendulkarMn": 0.051
+      }
+    ],
+    "tamil-nadu": [
+      {
+        "year": 1993,
+        "tendulkarPct": 44.6
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 29.4,
+        "tendulkarMn": 19.41
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 17.1,
+        "tendulkarMn": 12.1
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 11.28,
+        "tendulkarMn": 8.263
+      }
+    ],
+    "tripura": [
+      {
+        "year": 1993,
+        "tendulkarPct": 32.9
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 40.0,
+        "tendulkarMn": 1.34
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 17.4
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 14.05,
+        "tendulkarMn": 0.524
+      }
+    ],
+    "uttar-pradesh": [
+      {
+        "year": 1993,
+        "tendulkarPct": 48.4
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 40.9,
+        "tendulkarMn": 73.07
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 37.7,
+        "tendulkarMn": 73.7
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 29.43,
+        "tendulkarMn": 59.819
+      }
+    ],
+    "uttaranchal": [
+      {
+        "year": 1993,
+        "tendulkarPct": 32.0
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 32.7,
+        "tendulkarMn": 2.97
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 18.0,
+        "tendulkarMn": 1.79
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 11.26,
+        "tendulkarMn": 1.16
+      }
+    ],
+    "west-bengal": [
+      {
+        "year": 1993,
+        "tendulkarPct": 39.4
+      },
+      {
+        "year": 2004,
+        "tendulkarPct": 34.2,
+        "tendulkarMn": 28.83
+      },
+      {
+        "year": 2009,
+        "tendulkarPct": 26.7,
+        "tendulkarMn": 24.03
+      },
+      {
+        "year": 2011,
+        "tendulkarPct": 19.98,
+        "tendulkarMn": 18.498
+      }
+    ]
+  }
+}

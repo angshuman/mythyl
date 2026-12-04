@@ -2,6 +2,7 @@ import Link from "next/link";
 import { WorksEssays } from "@/components/WorksEssays";
 import { WorksMapLoader } from "@/components/WorksMapLoader";
 import { ViewSwitch } from "@/components/ViewSwitch";
+import "../states/states.css";
 import "./works.css";
 
 export const metadata = {
@@ -21,10 +22,6 @@ export default function WorksPage() {
       </div>
       <WorksMapLoader />
       <WorksEssays />
-
-      <footer className="site-footer">
-        mythyl · public works in india · 1947 to now
-      </footer>
     </main>
   );
 }

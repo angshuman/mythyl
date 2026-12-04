@@ -21,10 +21,6 @@ export default function CropsPage() {
       </div>
       <CropsMapLoader />
       <CropsEssays />
-
-      <footer className="site-footer">
-        mythyl · crop production in india · district apy
-      </footer>
     </main>
   );
 }

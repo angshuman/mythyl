@@ -1,0 +1,98 @@
+{
+  "contact": "mythyl.art@outlook.com",
+  "data": [
+    "mythyl compiles published statistics, official papers, commissions, newspapers, and secondary histories. It is not an official publication of the Government of India or of any agency named here.",
+    "Figures, dates, and coordinates can be wrong, incomplete, or incomparable. Statistical series are not spliced across a change of method. Boundary changes, missing years, and contested counts are left as gaps or ranges. Death, displacement, and poverty numbers are as the cited source published them; competing counts are not averaged.",
+    "Map outlines are GADM-derived community polygons; points are representative, not a cadastral survey or a statement of borders. Nothing on this site is legal, financial, medical, or policy advice. Check the linked source before you rely on a figure."
+  ],
+  "ai": [
+    "Research, compilation, copy, and software for mythyl were made with AI assistance, including xAI Grok. Models can invent, misread, or omit. A mapped number is supposed to rest on a cited source; treat an unsourced claim as a defect.",
+    "AI output is not a substitute for the primary document. If a page is wrong, write to the address above."
+  ],
+  "sourceNote": "Each map card cites the page used for that record. The list below is the principal published material the atlases rest on, not a complete bibliography.",
+  "groups": [
+    {
+      "id": "raj",
+      "title": "Colonial violence",
+      "href": "/raj",
+      "items": [
+        { "title": "Encyclopaedia Britannica", "url": "https://www.britannica.com/" },
+        { "title": "National Army Museum", "url": "https://www.nam.ac.uk/" },
+        { "title": "British Library", "url": "https://www.bl.uk/" },
+        { "title": "UK Parliament Hansard", "url": "https://hansard.parliament.uk/" },
+        { "title": "Internet Archive", "url": "https://archive.org/" }
+      ]
+    },
+    {
+      "id": "conflicts",
+      "title": "Armed conflict",
+      "href": "/conflicts",
+      "items": [
+        { "title": "Uppsala Conflict Data Program", "url": "https://ucdp.uu.se/" },
+        { "title": "ACLED", "url": "https://acleddata.com/" },
+        { "title": "South Asia Terrorism Portal", "url": "https://www.satp.org/" },
+        { "title": "Press Information Bureau", "url": "https://www.pib.gov.in/" }
+      ]
+    },
+    {
+      "id": "states",
+      "title": "Income, survival, poverty, and power",
+      "href": "/states",
+      "items": [
+        { "title": "RBI Handbook: per capita NSDP, constant prices", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23184" },
+        { "title": "RBI Handbook: state-wise infant mortality", "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23453" },
+        { "title": "MOSPI Table 2.11: birth, death and infant mortality rates", "url": "https://mospi.gov.in/sites/default/files/reports_and_publication/cso_research_and_publication_unit/COSIOIESIOTSDVOL-2/health-2-11.pdf" },
+        { "title": "SRS Statistical Report 2023", "url": "https://censusindia.gov.in/nada/index.php/catalog/46172/download/50420/SRS_STAT_2023.pdf" },
+        { "title": "Planning Commission: poverty estimates, 2011–12", "url": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf" },
+        { "title": "World Bank Poverty and Inequality Platform", "url": "https://pip.worldbank.org/" },
+        { "title": "Know India: Prime Ministers of India", "url": "https://knowindia.india.gov.in/general-information/prime-ministers-of-india.php" }
+      ]
+    },
+    {
+      "id": "works",
+      "title": "Public works",
+      "href": "/works",
+      "items": [
+        { "title": "NPCIL — plants under operation", "url": "https://www.npcil.nic.in/content/302_1_AllPlants.aspx" },
+        { "title": "PIB — Bharatmala Pariyojana Phase I", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1513060" },
+        { "title": "SAIL — background history of the steel plants", "url": "https://sail.co.in/en/company/background-history" },
+        { "title": "ISRO — Satish Dhawan Space Centre", "url": "https://www.isro.gov.in/SDSC.html" },
+        { "title": "Department of Water Resources", "url": "https://jalshakti-dowr.gov.in/" },
+        { "title": "MoRTH — Basic Road Statistics of India", "url": "https://morth.gov.in/backend/documents/uploaded/1781850176_EDsilQvsKL.pdf" },
+        { "title": "RBI Handbook: state-wise railway route", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23594" },
+        { "title": "RBI Handbook: state-wise length of roads", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23595" },
+        { "title": "Indian Railways Year Book", "url": "https://indianrailways.gov.in/public/cms/viewFolderContents?documentMasterId=331" },
+        { "title": "AAI aircraft movements (Rajya Sabha annex)", "url": "https://sansad.in/getFile/annex/256/AU2740.pdf?source=pqars" },
+        { "title": "AAI Annual Report 2023-24", "url": "https://www.aai.aero/sites/default/files/AAI%20AR_2024_ENG_05.12.2024.pdf" },
+        { "title": "RBI Handbook: manufacturing GSVA, constant prices", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23483" },
+        { "title": "RBI Handbook: state-wise installed capacity of power", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23589" },
+        { "title": "RBI Handbook: components of GVA at basic prices (manufacturing)", "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23177" },
+        { "title": "MOSPI press note on National Accounts, 28 February 2023", "url": "https://www.mospi.gov.in/sites/default/files/press_release/PressNoteNAD_28feb23final.pdf" },
+        { "title": "CEA — Growth of Electricity Sector in India from 1947-2025", "url": "https://cea.nic.in/whats-new/file?path=/home/cea_website/reports/general/en/Growth_Book_2025_1788430103505.pdf&mode=view" },
+        { "title": "Lok Sabha AU3433 — crude steel production (JPC)", "url": "https://sansad.in/getFile/loksabhaquestions/annex/178/AU3433.pdf?source=pqals" },
+        { "title": "Ministry of Steel — An Overview of Steel Sector", "url": "https://steel.gov.in/sites/default/files/2026-10/An%20Overview%20of%20Steel%20Sector%20%28Sep.%202026%29.pdf" },
+        { "title": "GCCA India / NCB — cement production, Annexure I", "url": "https://gccassociation.org/wp-content/uploads/2025/12/Study-of-Carbon-Uptake-by-Concrete-in-India.pdf" },
+        { "title": "SIAM — automobile production trends", "url": "https://www.siam.in/knowledge/industry-data/industry-trends" }
+      ]
+    },
+    {
+      "id": "crops",
+      "title": "Crop production",
+      "href": "/crops",
+      "items": [
+        { "title": "India Data Portal — Area, Production, Yield (APY)", "url": "https://ckandev.indiadataportal.com/dataset/area-production-yield-apy" },
+        { "title": "UPAg — Unified Portal for Agricultural Statistics", "url": "https://upag.gov.in/" },
+        { "title": "DES APY reports", "url": "https://data.desagri.gov.in/website/crops-apy-report-web" }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Maps and software",
+      "items": [
+        { "title": "GADM", "url": "https://gadm.org/" },
+        { "title": "Local Government Directory (LGD)", "url": "https://lgdirectory.gov.in/" },
+        { "title": "MapLibre GL", "url": "https://maplibre.org/" }
+      ]
+    }
+  ]
+}

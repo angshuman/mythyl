@@ -57,8 +57,15 @@
   min-height: 0;
 }
 
-.map-shell[data-atlas="states"] .maplibregl-ctrl-bottom-left {
-  display: none;
+.map-shell[data-atlas="states"] .maplibregl-ctrl-bottom-left,
+.map-page[data-atlas="states"] .maplibregl-ctrl-bottom-left,
+.map-page[data-atlas="states"] .maplibregl-ctrl-logo,
+.map-page[data-atlas="states"] a.maplibregl-ctrl-logo {
+  display: none !important;
+  visibility: hidden !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
 }
 
 .state-event {
@@ -66,25 +73,9 @@
   height: 9px;
   padding: 0;
   border: 1.2px solid #efe4cc;
-  background: transparent;
+  background: #c9a227;
   transform: rotate(45deg);
   cursor: pointer;
-}
-
-.state-event[data-scale="union"] {
-  background: #6b8cce;
-  width: 10px;
-  height: 10px;
-}
-
-.state-event[data-scale="state"] {
-  background: #c9a227;
-}
-
-.state-event[data-scale="local"] {
-  background: #7eb8a0;
-  width: 7px;
-  height: 7px;
 }
 
 .state-hover {
@@ -131,14 +122,23 @@
 .state-panel {
   display: none;
   flex-direction: column;
-  gap: 0.28rem;
+  gap: 0.16rem;
   min-width: 0;
   height: 100%;
-  overflow: auto;
-  padding: 0.65rem 0.85rem 0.8rem;
+  overflow: hidden;
+  padding: 0.55rem 0.85rem 0.55rem;
   border-left: 1px solid var(--rule);
-  background: rgba(9, 13, 12, 0.97);
+  background: #0b100f;
   z-index: 4;
+}
+
+.state-panel-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
   scrollbar-width: thin;
   scrollbar-color: rgba(231, 220, 200, 0.34) #0b100f;
 }
@@ -167,11 +167,11 @@
 }
 
 .state-chart {
-  margin: 0.15rem 0 0.1rem;
+  margin: 0;
 }
 
 .state-chart-label {
-  margin: 0 0 0.15rem;
+  margin: 0 0 0.08rem;
   font-size: 0.52rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -190,13 +190,11 @@
 }
 
 .state-chart-readout {
-  margin: 0.12rem 0 0;
-  min-height: 1.15rem;
-  font-size: 0.72rem;
+  margin: 0.04rem 0 0;
+  min-height: 1rem;
+  font-size: 0.68rem;
   color: var(--paper-dim);
-  white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .state-chart-readout b {
@@ -297,6 +295,100 @@
   height: 100%;
 }
 
+.party-line {
+  flex: 0 0 auto;
+  margin: 0.2rem 0 0;
+  padding-top: 0.32rem;
+  border-top: 1px solid var(--rule);
+  background: #0b100f;
+}
+
+.party-line-track {
+  position: relative;
+  height: 12px;
+  margin-top: 0.18rem;
+  cursor: pointer;
+}
+
+.party-line-cells {
+  display: flex;
+  height: 100%;
+  border-radius: 3px;
+  overflow: hidden;
+  background: rgba(231, 220, 200, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(231, 220, 200, 0.12);
+}
+
+.party-line-track i {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+}
+
+.party-line-track i[data-shift="true"] {
+  box-shadow: inset 1.5px 0 0 #0b100f;
+}
+
+.party-line-track i[data-empty="true"] {
+  background-color: rgba(231, 220, 200, 0.16);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 2px,
+    rgba(11, 16, 15, 0.4) 2px,
+    rgba(11, 16, 15, 0.4) 3px
+  );
+}
+
+.party-line-track i[data-on="true"] {
+  box-shadow: inset 0 0 0 1px #f2e6cc;
+  position: relative;
+  z-index: 1;
+}
+
+.party-line-track i[data-shift="true"][data-on="true"] {
+  box-shadow: inset 1.5px 0 0 #0b100f, inset 0 0 0 1px #f2e6cc;
+}
+
+.party-line-pip {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: calc(100% + 6px);
+  margin-left: -1px;
+  background: #f2e6cc;
+  pointer-events: none;
+}
+
+.party-line-ticks {
+  position: relative;
+  height: 0.95rem;
+  margin-top: 0.12rem;
+}
+
+.party-line-ticks span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  font-size: 0.5rem;
+  letter-spacing: 0.04em;
+  color: var(--paper-dim);
+}
+
+.party-line-readout {
+  margin: 0.12rem 0 0;
+  min-height: 1.15rem;
+  font-size: 0.72rem;
+  color: var(--paper-dim);
+}
+
+.party-line-readout b {
+  color: var(--paper);
+  font-weight: 500;
+  margin-right: 0.35rem;
+}
+
 .years-lede {
   margin: 0;
   color: var(--paper-dim);
@@ -315,19 +407,7 @@
 
 .state-years .years-day {
   top: 0.48rem;
-  background: #e7dcc8;
-}
-
-.state-years .years-day[data-scale="union"] {
-  background: #6b8cce;
-}
-
-.state-years .years-day[data-scale="state"] {
   background: #c9a227;
-}
-
-.state-years .years-day[data-scale="local"] {
-  background: #7eb8a0;
 }
 
 .state-years .years-tick {
@@ -346,16 +426,62 @@
   background: color-mix(in srgb, #c9a227 35%, transparent);
 }
 
-.map-filters button[data-scale="union"] .map-key-ring {
-  background: #6b8cce;
+.map-key-ring[data-metric="extreme"],
+.map-key-ring[data-metric="lmi"] {
+  border-color: #c47a3a;
+  background: color-mix(in srgb, #c47a3a 35%, transparent);
 }
 
-.map-filters button[data-scale="state"] .map-key-ring {
-  background: #c9a227;
+.state-poverty-note {
+  position: absolute;
+  left: 0.85rem;
+  right: 0.85rem;
+  top: 0.7rem;
+  z-index: 2;
+  margin: 0;
+  max-width: 26rem;
+  font-size: 0.68rem;
+  line-height: 1.4;
+  color: var(--paper-dim);
+  pointer-events: none;
+  text-shadow: 0 1px 8px #0b100f;
 }
 
-.map-filters button[data-scale="local"] .map-key-ring {
-  background: #7eb8a0;
+.state-legend {
+  position: absolute;
+  left: 3.2rem;
+  bottom: 0.85rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--paper-dim);
+  pointer-events: none;
+}
+
+.state-legend-bar {
+  display: block;
+  width: 4.6rem;
+  height: 6px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #e6d3a4, #c47a3a, #7f4540);
+}
+
+.state-source-kicker {
+  margin: 0.55rem 0 0;
+  font-size: 0.52rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--paper-dim);
+}
+
+.state-panel .state-source-kicker + .map-card-sources {
+  margin-top: 0.18rem;
+  padding-top: 0;
+  border-top: 0;
 }
 
 @media (max-width: 800px) {
@@ -386,17 +512,17 @@
     justify-self: stretch;
     align-self: end;
     height: auto;
-    max-height: min(46svh, 24rem);
+    max-height: min(70svh, 40rem);
     border-left: 0;
     border-top: 1px solid var(--rule);
-    z-index: 6;
+    z-index: 20;
   }
 
   .state-panel-head {
     position: sticky;
     top: 0;
     z-index: 1;
-    background: rgba(9, 13, 12, 0.97);
+    background: #0b100f;
     padding-bottom: 0.2rem;
   }
 
@@ -405,18 +531,12 @@
     font-size: 0.8rem;
   }
 
+  .party-line-track {
+    height: 16px;
+  }
+
   .state-event {
     width: 12px;
     height: 12px;
-  }
-
-  .state-event[data-scale="union"] {
-    width: 13px;
-    height: 13px;
-  }
-
-  .state-event[data-scale="local"] {
-    width: 10px;
-    height: 10px;
   }
 }

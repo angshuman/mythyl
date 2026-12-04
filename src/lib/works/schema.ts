@@ -14,7 +14,10 @@ export type WorkKind =
   | "bridge"
   | "airport"
   | "city"
-  | "water";
+  | "water"
+  | "manufacturing"
+  | "cement"
+  | "auto";
 
 export type WorkScale = "landmark" | "trunk" | "civic";
 
@@ -73,4 +76,46 @@ export type WorksMeta = {
   attribution: string;
   comparability: string;
   sources: SourceRef[];
+};
+
+export type InfraPoint = {
+  year: number;
+  value: number;
+};
+
+export type InfraStateSeries = {
+  roadKm?: InfraPoint[];
+  railKm?: InfraPoint[];
+  aircraftMovements?: InfraPoint[];
+};
+
+export type WorksInfrastructure = {
+  comparability: string;
+  notes?: string;
+  sources: SourceRef[];
+  allIndia: {
+    roadKm: InfraPoint[];
+    railKm: InfraPoint[];
+    aircraftMovements: InfraPoint[];
+  };
+  states: Record<string, InfraStateSeries>;
+};
+
+export type IndustryStateSeries = {
+  manufacturingGvaCrore?: InfraPoint[];
+  powerMw?: InfraPoint[];
+};
+
+export type WorksIndustry = {
+  comparability: string;
+  notes?: string;
+  sources: SourceRef[];
+  allIndia: {
+    manufacturingGvaCrore: InfraPoint[];
+    steelMt: InfraPoint[];
+    powerMw: InfraPoint[];
+    cementMt: InfraPoint[];
+    autoUnits: InfraPoint[];
+  };
+  states: Record<string, IndustryStateSeries>;
 };

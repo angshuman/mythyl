@@ -5,9 +5,9 @@ import { ViewSwitch } from "@/components/ViewSwitch";
 import "./states.css";
 
 export const metadata = {
-  title: "Income, survival, and power",
+  title: "Income, survival, poverty, and power",
   description:
-    "Per-capita NSDP and infant mortality of Indian states, with Union and state political timelines and sourced events.",
+    "Per-capita NSDP, infant mortality, and poverty of Indian states, with Union and state political timelines and sourced events.",
 };
 
 export default function StatesPage() {
@@ -21,10 +21,6 @@ export default function StatesPage() {
       </div>
       <StatesMapLoader />
       <StatesEssays />
-
-      <footer className="site-footer">
-        mythyl · income, survival, and power · indian states
-      </footer>
     </main>
   );
 }

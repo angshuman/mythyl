@@ -20,10 +20,6 @@ export default function ConflictsPage() {
       </div>
       <ConflictMapLoader />
       <ConflictEssays />
-
-      <footer className="site-footer">
-        mythyl · armed conflict in india · 1947 to now
-      </footer>
     </main>
   );
 }

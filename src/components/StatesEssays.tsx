@@ -1,4 +1,4 @@
-import { ESSAYS, EVENTS, STATES } from "@/lib/states";
+import { ESSAYS, EVENTS, STATES, formatPeople, poorCountOf } from "@/lib/states";
 
 export function StatesEssays() {
   return (
@@ -9,6 +9,11 @@ export function StatesEssays() {
             ? [...STATES].filter((s) => s.series.some((p) => p.perCapitaRs != null)).sort((a, b) => (b.series.find((p) => p.perCapitaRs)?.perCapitaRs ?? 0) - (a.series.find((p) => p.perCapitaRs)?.perCapitaRs ?? 0)).slice(0, 8)
             : essay.id === "survival"
               ? [...STATES].filter((s) => s.series.some((p) => p.imr != null)).sort((a, b) => (b.series.find((p) => p.year === 2020 && p.imr != null)?.imr ?? 0) - (a.series.find((p) => p.year === 2020 && p.imr != null)?.imr ?? 0)).slice(0, 8)
+              : essay.id === "poverty"
+                ? [...STATES]
+                    .filter((s) => poorCountOf(s, 2011) != null)
+                    .sort((a, b) => (poorCountOf(b, 2011) ?? 0) - (poorCountOf(a, 2011) ?? 0))
+                    .slice(0, 8)
               : EVENTS.filter((event) =>
                   essay.id === "reorganisation"
                     ? event.kind === "demographic" || event.id.includes("reorgan") || event.id.includes("telangana") || event.id.includes("jk")
@@ -44,7 +49,11 @@ export function StatesEssays() {
                   "geoName" in row ? (
                     <li key={row.id}>
                       <b>{row.name}</b>
-                      <span>{row.formed ?? ""}</span>
+                      <span>
+                        {essay.id === "poverty" && poorCountOf(row, 2011) != null
+                          ? formatPeople(poorCountOf(row, 2011) as number)
+                          : (row.formed ?? "")}
+                      </span>
                     </li>
                   ) : (
                     <li key={row.id}>

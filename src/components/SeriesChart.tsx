@@ -10,6 +10,13 @@ export type ChartMark = {
   summary?: string;
   scale?: string;
 };
+export type ChartBand = {
+  start: number;
+  end: number;
+  color: string;
+  label?: string;
+  party?: string;
+};
 
 type PlacedMark = ChartMark & { x: number; y: number };
 
@@ -35,12 +42,31 @@ function markKey(mark: ChartMark): string {
   return `${mark.year}-${mark.label}`;
 }
 
+function yearTicks(minYear: number, maxYear: number): number[] {
+  const span = maxYear - minYear;
+  const step = span > 20 ? 10 : span > 10 ? 5 : span > 6 ? 2 : 1;
+  const start = Math.ceil(minYear / step) * step;
+  const ticks: number[] = [];
+  if (start !== minYear) ticks.push(minYear);
+  for (let year = start; year <= maxYear; year += step) {
+    const prev = ticks[ticks.length - 1];
+    if (prev != null && year - prev < step * 0.5) continue;
+    ticks.push(year);
+  }
+  const last = ticks[ticks.length - 1];
+  if (last !== maxYear && last != null && maxYear - last >= 4) ticks.push(maxYear);
+  return ticks;
+}
+
 export function SeriesChart({
   points,
   compare,
   compareLabel,
   marks = [],
+  bands = [],
   highlightYear,
+  fromYear,
+  toYear,
   fromZero = true,
   color = "#e6d3a4",
   compareColor = "#7eb8a0",
@@ -48,12 +74,16 @@ export function SeriesChart({
   readoutFormat,
   yLabel,
   height = 176,
+  listEvents = true,
 }: {
   points: ChartPoint[];
   compare?: ChartPoint[];
   compareLabel?: string;
   marks?: ChartMark[];
+  bands?: ChartBand[];
   highlightYear?: number | null;
+  fromYear?: number;
+  toYear?: number;
   fromZero?: boolean;
   color?: string;
   compareColor?: string;
@@ -61,6 +91,7 @@ export function SeriesChart({
   readoutFormat?: (value: number) => string;
   yLabel?: string;
   height?: number;
+  listEvents?: boolean;
 }) {
   const [hot, setHot] = useState<ChartPoint | null>(null);
   const [hotMark, setHotMark] = useState<ChartMark | null>(null);
@@ -68,14 +99,16 @@ export function SeriesChart({
   const width = 420;
   const padLeft = 44;
   const padRight = 14;
-  const padTop = 12;
-  const padBottom = marks.length ? 42 : 24;
+  const padTop = 8;
+  const padBottom = marks.length ? 30 : 18;
 
   const geometry = useMemo(() => {
     const years = points.map((p) => p.year);
     const compareYears = compare?.map((p) => p.year) ?? [];
-    const minYear = Math.min(...years, ...compareYears);
-    const maxYear = Math.max(...years, ...compareYears);
+    const dataMin = Math.min(...years, ...compareYears);
+    const dataMax = Math.max(...years, ...compareYears);
+    const minYear = fromYear ?? dataMin;
+    const maxYear = toYear ?? dataMax;
     const values = points.map((p) => p.value);
     const compareValues = compare?.map((p) => p.value) ?? [];
     const lo = fromZero ? 0 : Math.min(...values, ...compareValues);
@@ -86,16 +119,9 @@ export function SeriesChart({
     const xOf = (year: number) => padLeft + ((year - minYear) / span) * innerW;
     const yOf = (value: number) => padTop + (1 - (value - lo) / (hi - lo || 1)) * innerH;
     const yTicks = [0, 0.25, 0.5, 0.75, 1].map((t) => lo + (hi - lo) * t);
-    const yearSpan = maxYear - minYear;
-    const step = yearSpan > 20 ? 10 : yearSpan > 10 ? 3 : yearSpan > 6 ? 2 : 1;
-    const xTicks: number[] = [];
-    for (let year = minYear; year <= maxYear; year += step) xTicks.push(year);
-    if (xTicks[xTicks.length - 1] !== maxYear) {
-      if (maxYear - xTicks[xTicks.length - 1] >= step * 0.6) xTicks.push(maxYear);
-      else xTicks[xTicks.length - 1] = maxYear;
-    }
+    const xTicks = yearTicks(minYear, maxYear);
     return { minYear, maxYear, lo, hi, innerW, innerH, xOf, yOf, yTicks, xTicks };
-  }, [points, compare, fromZero, height, padLeft, padRight, padTop, padBottom]);
+  }, [points, compare, fromYear, toYear, fromZero, height, padLeft, padRight, padTop, padBottom]);
 
   const placedMarks = useMemo(() => {
     const inRange = marks.filter(
@@ -122,23 +148,32 @@ export function SeriesChart({
 
   if (points.length === 0) return null;
 
-  const { xOf, yOf, yTicks, xTicks, innerH } = geometry;
+  const { xOf, yOf, yTicks, xTicks, innerH, minYear, maxYear } = geometry;
   const line = pathOf(points, xOf, yOf);
   const last = points[points.length - 1];
   const first = points[0];
   const area = `${line} L${xOf(last.year).toFixed(1)} ${(padTop + innerH).toFixed(1)} L${xOf(first.year).toFixed(1)} ${(padTop + innerH).toFixed(1)} Z`;
   const compareLine = compare && compare.length > 1 ? pathOf(compare, xOf, yOf) : null;
+  const visibleBands = bands
+    .map((band) => {
+      const start = Math.max(band.start, minYear);
+      const end = Math.min(band.end, maxYear);
+      if (end <= start) return null;
+      return { ...band, start, end };
+    })
+    .filter((band): band is ChartBand => band != null);
+  const nearestPoint = (year: number) =>
+    points.reduce(
+      (best, point) =>
+        Math.abs(point.year - year) < Math.abs(best.year - year) ? point : best,
+      points[0],
+    );
   const focusMark = hotMark ?? pinnedMark;
-  const shown = focusMark
-    ? points.reduce(
-        (best, point) =>
-          Math.abs(point.year - focusMark.year) < Math.abs(best.year - focusMark.year) ? point : best,
-        points[0],
-      )
-    : (hot ?? last);
+  const highlightPoint = highlightYear != null ? nearestPoint(highlightYear) : last;
+  const shown = focusMark ? nearestPoint(focusMark.year) : (hot ?? highlightPoint);
   const activeMark =
     focusMark ?? (hot ? placedMarks.find((mark) => mark.year === shown.year) ?? null : null);
-  const guideYear = activeMark?.year ?? highlightYear ?? null;
+  const guideYear = activeMark?.year ?? hot?.year ?? highlightYear ?? null;
 
   const nearest = (clientX: number, clientY: number, target: SVGSVGElement) => {
     const box = target.getBoundingClientRect();
@@ -198,6 +233,17 @@ export function SeriesChart({
           );
         }}
       >
+        {visibleBands.map((band) => (
+          <rect
+            key={`${band.start}-${band.end}-${band.color}`}
+            x={xOf(band.start)}
+            y={padTop}
+            width={Math.max(1.2, xOf(band.end) - xOf(band.start))}
+            height={innerH}
+            fill={band.color}
+            opacity="0.22"
+          />
+        ))}
         {yTicks.map((tick) => (
           <g key={tick}>
             <line
@@ -214,7 +260,14 @@ export function SeriesChart({
           </g>
         ))}
         {xTicks.map((year) => (
-          <text key={year} x={xOf(year)} y={height - 5} textAnchor="middle" className="state-chart-tick">
+          <text
+            key={year}
+            x={xOf(year)}
+            y={height - 5}
+            textAnchor="middle"
+            className="state-chart-tick"
+            fill={year === guideYear ? "#f2e6cc" : undefined}
+          >
             {year}
           </text>
         ))}
@@ -277,8 +330,18 @@ export function SeriesChart({
       <p className="state-chart-readout">
         <b>{shown.year}</b> {(readoutFormat ?? yFormat)(shown.value)}
         {compareLabel && compareLine ? <span> · dashed {compareLabel}</span> : null}
+        {(() => {
+          const band = visibleBands.find((item) => item.start <= shown.year && item.end >= shown.year);
+          return band?.label ? <span> · {band.label}</span> : null;
+        })()}
+        {!listEvents && activeMark ? (
+          <span>
+            {" "}
+            · {activeMark.label}
+          </span>
+        ) : null}
       </p>
-      {placedMarks.length > 0 ? (
+      {placedMarks.length > 0 && listEvents ? (
         <>
           <ul className="state-chart-events" aria-label="Events on this series">
             {placedMarks.map((mark) => {

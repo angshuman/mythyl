@@ -20,10 +20,6 @@ export default function RajPage() {
       </div>
       <RajMapLoader />
       <RajEssays />
-
-      <footer className="site-footer">
-        mythyl · colonial violence in india · 1757 to 1947
-      </footer>
     </main>
   );
 }

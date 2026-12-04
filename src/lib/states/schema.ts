@@ -45,6 +45,31 @@ export type SeriesPoint = {
   mortalitySource?: string;
 };
 
+export type PovertyPoint = {
+  year: number;
+  tendulkarPct?: number;
+  tendulkarMn?: number;
+};
+
+export type WbPovertyPoint = {
+  year: number;
+  pct: number;
+  mn: number;
+  line: number;
+  ppp: number;
+};
+
+export type PovertyBundle = {
+  comparability: string;
+  sources: (SourceRef & { series?: "older" | "newer" })[];
+  allIndia: {
+    tendulkar: { year: number; pct: number; mn: number }[];
+    wbExtreme: WbPovertyPoint[];
+    wbLmi: WbPovertyPoint[];
+  };
+  states: Record<string, PovertyPoint[]>;
+};
+
 export type CmSpell = {
   start: number;
   end?: number | null;
@@ -100,4 +125,5 @@ export type StatesMeta = {
   years: number[];
   sources: SourceRef[];
   allIndiaNni?: SeriesPoint[];
+  allIndiaImr?: SeriesPoint[];
 };

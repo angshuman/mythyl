@@ -16,46 +16,70 @@ if (typeof window !== "undefined") {
 }
 
 import {
+  ALL_INDIA_EXTREME,
+  ALL_INDIA_EXTREME_PCT,
+  ALL_INDIA_IMR,
+  ALL_INDIA_NNI,
+  ALL_INDIA_TENDULKAR,
+  ALL_INDIA_TENDULKAR_PCT,
+  CHART_YEAR_MAX,
+  CHART_YEAR_MIN,
   ERAS,
   EVENTS,
   META,
   PARTY_COLOR,
-  SCALE_LABEL,
+  POVERTY_NEWER,
+  POVERTY_OLDER,
+  SERIES_YEARS,
   STATES,
   UNION,
   YEAR_MAX,
   YEAR_MIN,
   allEvents,
   cmAt,
-  SERIES_YEARS,
   colorForImr,
   colorForIncome,
+  colorForPoorCount,
+  erasFor,
   eventInEra,
   eventsForState,
-  ALL_INDIA_NNI,
+  formatAxisPeople,
   formatAxisRupees,
   formatImr,
+  formatPeople,
+  formatPct,
   formatRupees,
   imrExtent,
   imrOf,
+  indiaImrOf,
   incomeExtent,
   incomeOf,
   incomePrice,
+  isPovertyMetric,
+  nniOf,
+  partyYears,
+  poorCountExtent,
+  poorCountOf,
+  poorPctOf,
+  snapEra,
   sparkImr,
   sparkIncome,
+  sparkPoor,
+  sparkPoorPct,
   stateByGeo,
-  type EventScale,
+  tendulkarIndiaOf,
+  unionYears,
+  wbAt,
   type IndianState,
   type Metric,
   type StateEra,
   type StateEvent,
 } from "@/lib/states";
 import { INDIA_BOUNDS, INDIA_CENTER, INDIA_FIT_PADDING } from "@/lib/geo";
+import { PartyLine } from "./PartyLine";
 import { SeriesChart } from "./SeriesChart";
 import { Sparkline } from "./Sparkline";
 import { StatesTimeline } from "./StatesTimeline";
-
-const SCALES: EventScale[] = ["union", "state", "local"];
 
 function prefersQuietMotion(): boolean {
   return window.matchMedia("(max-width: 800px), (prefers-reduced-motion: reduce)").matches;
@@ -80,13 +104,14 @@ function flyToState(map: MapLibreMap, state: IndianState) {
   });
 }
 
-function seriesYear(era: StateEra): number {
-  return era.year ?? SERIES_YEARS[SERIES_YEARS.length - 1];
+function seriesYear(era: StateEra, metric: Metric): number {
+  if (era.year != null) return era.year;
+  return isPovertyMetric(metric) ? 2011 : SERIES_YEARS[SERIES_YEARS.length - 1];
 }
 
 function fillExpression(metric: Metric, era: StateEra): ExpressionSpecification {
-  const pairs: (string | string)[] = [];
-  const year = seriesYear(era);
+  const pairs: string[] = [];
+  const year = seriesYear(era, metric);
   if (metric === "income") {
     const { min, max } = incomeExtent(year);
     for (const state of STATES) {
@@ -94,15 +119,48 @@ function fillExpression(metric: Metric, era: StateEra): ExpressionSpecification 
       if (value == null) continue;
       pairs.push(state.geoName, colorForIncome(value, min, max));
     }
-  } else {
+  } else if (metric === "survival") {
     const { min, max } = imrExtent(year);
     for (const state of STATES) {
       const value = imrOf(state, year);
       if (value == null) continue;
       pairs.push(state.geoName, colorForImr(value, min, max));
     }
+  } else if (year <= 2012) {
+    const { min, max } = poorCountExtent(year);
+    for (const state of STATES) {
+      const value = poorCountOf(state, year);
+      pairs.push(state.geoName, value == null ? "#1c2018" : colorForPoorCount(value, min, max));
+    }
+  } else {
+    for (const state of STATES) {
+      pairs.push(state.geoName, "#1c2018");
+    }
   }
   return ["match", ["get", "NAME_1"], ...pairs, "#1c2018"] as unknown as ExpressionSpecification;
+}
+
+function partyExpression(year: number): ExpressionSpecification {
+  const pairs: string[] = [];
+  for (const state of STATES) {
+    const spell = cmAt(state, year);
+    if (!spell) continue;
+    pairs.push(state.geoName, PARTY_COLOR[spell.partyFamily]);
+  }
+  return ["match", ["get", "NAME_1"], ...pairs, "#4a453c"] as unknown as ExpressionSpecification;
+}
+
+function povertyLineLabel(metric: Metric): string {
+  return metric === "lmi" ? "$4.20 a day (2021 PPP)" : "$3.00 a day (2021 PPP)";
+}
+
+function povertyNote(metric: Metric, year: number): string {
+  const line = povertyLineLabel(metric);
+  const wb = isPovertyMetric(metric) ? wbAt(year, metric) : null;
+  if (year > 2012) {
+    return `No published state table after 2011–12. All-India ${line}${wb ? `: ${formatPct(wb.pct)}, ${formatPeople(wb.mn)}` : ""}. Outline is the chief minister’s party.`;
+  }
+  return `Fill is Tendulkar people below the official Indian line, ${year}. The dashed chart is all-India ${line}. Outline is the chief minister’s party — political time, not a cause.`;
 }
 
 function eventPoint(event: StateEvent): { longitude: number; latitude: number } | null {
@@ -119,11 +177,6 @@ export function StatesMap() {
   const markersRef = useRef<Marker[]>([]);
   const [metric, setMetric] = useState<Metric>("income");
   const [era, setEra] = useState<StateEra>(ERAS[ERAS.length - 1]);
-  const [enabledScales, setEnabledScales] = useState<Record<EventScale, boolean>>({
-    union: true,
-    state: true,
-    local: true,
-  });
   const [selected, setSelected] = useState<IndianState | null>(null);
   const selectedRef = useRef<IndianState | null>(null);
   selectedRef.current = selected;
@@ -131,16 +184,39 @@ export function StatesMap() {
   const [yearsSelected, setYearsSelected] = useState<StateEvent | null>(null);
   const [mapError, setMapError] = useState<string | null>(null);
   const [compactUi, setCompactUi] = useState(false);
+  const [chartYear, setChartYear] = useState<number | null>(null);
 
   const visibleEvents = useMemo(() => {
-    return allEvents().filter((event) => enabledScales[event.scale] && eventInEra(event, era));
-  }, [enabledScales, era]);
+    return allEvents().filter((event) => eventInEra(event, era));
+  }, [era]);
 
   const paintFill = useCallback(() => {
     const map = mapRef.current;
     if (!map?.getLayer("india-fill")) return;
     map.setPaintProperty("india-fill", "fill-color", fillExpression(metric, era));
   }, [metric, era]);
+
+  const paintParty = useCallback(() => {
+    const map = mapRef.current;
+    if (!map?.getLayer("india-party")) return;
+    const year = seriesYear(era, metric);
+    map.setPaintProperty("india-party", "line-color", partyExpression(year));
+    map.setPaintProperty("india-party", "line-opacity", isPovertyMetric(metric) ? 0.92 : 0);
+  }, [metric, era]);
+
+  const chooseMetric = (next: Metric) => {
+    setMetric(next);
+    setEra((current) => snapEra(next, current));
+  };
+
+  const chooseEra = (item: StateEra) => {
+    setEra(item);
+    setChartYear(item.year);
+  };
+
+  const pickPartyYear = (nextYear: number) => {
+    setChartYear(nextYear);
+  };
 
   const showCountry = useCallback(() => {
     setSelected(null);
@@ -169,6 +245,7 @@ export function StatesMap() {
     const map = new MapLibreMap({
       container: rootRef.current,
       cooperativeGestures: true,
+      maplibreLogo: false,
       locale: {
         "CooperativeGesturesHandler.WindowsHelpText": "Ctrl + scroll to zoom · otherwise the page moves",
         "CooperativeGesturesHandler.MacHelpText": "⌘ + scroll to zoom · otherwise the page moves",
@@ -210,6 +287,16 @@ export function StatesMap() {
               "line-color": "#d8c9a8",
               "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.45, 6, 1.05],
               "line-opacity": 0.55,
+            },
+          },
+          {
+            id: "india-party",
+            type: "line",
+            source: "india",
+            paint: {
+              "line-color": partyExpression(seriesYear(era, metric)),
+              "line-width": ["interpolate", ["linear"], ["zoom"], 4, 1.15, 6, 2.35],
+              "line-opacity": isPovertyMetric(metric) ? 0.92 : 0,
             },
           },
           {
@@ -262,12 +349,18 @@ export function StatesMap() {
     );
 
     map.on("error", (event) => setMapError(event.error?.message ?? "Map failed to load"));
+    const hideLogo = () => {
+      map.getContainer()
+        .querySelectorAll(".maplibregl-ctrl-logo, .maplibregl-ctrl-bottom-left")
+        .forEach((node) => node.remove());
+    };
     map.on("load", () => {
       setMapError(null);
-      map.getContainer().querySelector(".maplibregl-ctrl-bottom-left")?.remove();
+      hideLogo();
       map.resize();
       map.fitBounds(INDIA_BOUNDS, { padding: INDIA_FIT_PADDING, duration: 0 });
     });
+    map.once("idle", hideLogo);
 
     map.on("mousemove", "india-fill", (event) => {
       const name = event.features?.[0]?.properties?.NAME_1 as string | undefined;
@@ -324,10 +417,20 @@ export function StatesMap() {
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
-    const apply = () => paintFill();
-    if (map.loaded()) apply();
-    else map.once("load", apply);
-  }, [paintFill]);
+    let cancelled = false;
+    const apply = () => {
+      if (cancelled) return;
+      if (!map.getLayer("india-fill")) return;
+      paintFill();
+      paintParty();
+    };
+    apply();
+    map.once("idle", apply);
+    return () => {
+      cancelled = true;
+      map.off("idle", apply);
+    };
+  }, [paintFill, paintParty]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -353,7 +456,6 @@ export function StatesMap() {
       const el = document.createElement("button");
       el.type = "button";
       el.className = "state-event";
-      el.dataset.scale = event.scale;
       el.dataset.kind = event.kind;
       el.title = `${event.name} · ${event.year}`;
       el.addEventListener("click", (click) => {
@@ -373,36 +475,68 @@ export function StatesMap() {
     }
   }, [visibleEvents]);
 
-  const focus = selected ?? hovered;
-  const year = seriesYear(era);
-  const imr = focus ? imrOf(focus, year) : null;
-  const income = focus ? incomeOf(focus, year) : null;
-  const spark = focus ? sparkImr(focus) : [];
-  const incomeSpark = focus ? sparkIncome(focus) : [];
-  const price = focus ? incomePrice(focus, year) : null;
-  const politicsYear = year;
-  const cm = focus ? cmAt(focus, politicsYear) : undefined;
-  const focusEvents = focus ? eventsForState(focus) : [];
-  const splitSpark = selected?.split?.[0]
-    ? selected.split[0].series
+  const focus = selected;
+  const indiaMode = focus == null;
+  const year = chartYear ?? seriesYear(era, metric);
+  const povertyOn = isPovertyMetric(metric);
+  const eras = erasFor(metric);
+  const hoverImr = hovered ? imrOf(hovered, year) : null;
+  const hoverIncome = hovered ? incomeOf(hovered, year) : null;
+  const hoverPoorCount = hovered ? poorCountOf(hovered, year) : null;
+  const hoverPoorPct = hovered ? poorPctOf(hovered, year) : null;
+  const hoverCm = hovered ? cmAt(hovered, year) : undefined;
+  const hoverSpark = hovered
+    ? povertyOn
+      ? sparkPoor(hovered).length
+        ? sparkPoor(hovered)
+        : sparkPoorPct(hovered)
+      : metric === "income"
+        ? sparkIncome(hovered)
+        : sparkImr(hovered)
+    : [];
+  const indiaTendulkar = tendulkarIndiaOf(year);
+  const imr = focus ? imrOf(focus, year) : indiaImrOf(year);
+  const income = focus ? incomeOf(focus, year) : nniOf(year);
+  const poorCount = focus
+    ? poorCountOf(focus, year)
+    : year > 2012
+      ? wbAt(year, "extreme")?.mn ?? null
+      : indiaTendulkar?.mn ?? null;
+  const spark = focus ? sparkImr(focus) : ALL_INDIA_IMR;
+  const incomeSpark = focus ? sparkIncome(focus) : ALL_INDIA_NNI;
+  const poorSpark = focus ? sparkPoor(focus) : ALL_INDIA_TENDULKAR;
+  const poorPctSpark = focus ? sparkPoorPct(focus) : ALL_INDIA_TENDULKAR_PCT;
+  const price = focus ? incomePrice(focus, year) : "2011-12";
+  const focusEvents = focus
+    ? eventsForState(focus)
+    : EVENTS.filter((event) => event.states.includes("*"));
+  const splitSpark = focus?.split?.[0]
+    ? focus.split[0].series
         .filter((row) => row.perCapitaRs != null && row.price === "2011-12")
         .map((row) => ({ year: row.year, value: row.perCapitaRs as number }))
     : [];
-  const chartMin = incomeSpark[0]?.year;
-  const chartMax = incomeSpark[incomeSpark.length - 1]?.year;
+  const wbNational = wbAt(year, "extreme");
   const chartEvents = focusEvents.filter(
-    (event) => chartMin != null && chartMax != null && event.year >= chartMin && event.year <= chartMax,
+    (event) => event.year >= CHART_YEAR_MIN && event.year <= CHART_YEAR_MAX,
   );
   const earlierEvents = focusEvents.filter(
-    (event) => chartMin == null || event.year < chartMin || event.year > chartMax,
+    (event) => event.year < CHART_YEAR_MIN || event.year > CHART_YEAR_MAX,
   );
   const chartMarks = chartEvents.map((event) => ({
     year: event.year,
     label: event.name,
     summary: event.summary,
-    scale: event.scale,
-    color: event.scale === "union" ? "#6b8cce" : event.scale === "state" ? "#c9a227" : "#7eb8a0",
+    color: "#c9a227",
   }));
+  const hoverColor = povertyOn ? "#c47a3a" : metric === "income" ? "#e6d3a4" : "#e6c3b0";
+  const hoverLabel = povertyOn
+    ? metric === "lmi"
+      ? "Lower-middle-income poverty"
+      : "Extreme poverty"
+    : metric === "income"
+      ? "Per-capita NSDP"
+      : "Infant mortality";
+  const partyCells = focus ? partyYears(focus) : unionYears();
 
   return (
     <>
@@ -410,7 +544,7 @@ export function StatesMap() {
         <header className="map-head">
           <div className="map-head-top">
             <p className="map-kicker">States · {YEAR_MIN}–{YEAR_MAX}</p>
-            <h1>Income, survival, and power</h1>
+            <h1>Income, survival, poverty, and power</h1>
             <em className="map-tools-count">
               {STATES.length} units · {visibleEvents.length} events
             </em>
@@ -425,51 +559,59 @@ export function StatesMap() {
               <button
                 type="button"
                 className={metric === "income" ? "on" : ""}
+                data-metric="income"
                 title="Per-capita NSDP"
-                onClick={() => setMetric("income")}
+                onClick={() => chooseMetric("income")}
               >
                 Income
               </button>
               <button
                 type="button"
                 className={metric === "survival" ? "on" : ""}
+                data-metric="survival"
                 title="Infant mortality"
-                onClick={() => setMetric("survival")}
+                onClick={() => chooseMetric("survival")}
               >
                 Survival
               </button>
-              {ERAS.map((item) => (
+              <button
+                type="button"
+                className={metric === "extreme" ? "on" : ""}
+                data-metric="extreme"
+                title="People below the Tendulkar line, and the World Bank $3.00 extreme line"
+                onClick={() => chooseMetric("extreme")}
+              >
+                Extreme
+              </button>
+              <button
+                type="button"
+                className={metric === "lmi" ? "on" : ""}
+                data-metric="lmi"
+                title="People below the Tendulkar line, and the World Bank $4.20 lower-middle-income line"
+                onClick={() => chooseMetric("lmi")}
+              >
+                LMI
+              </button>
+            </div>
+          </div>
+          <div className="map-tools-row">
+            <p className="map-tools-label">Year</p>
+            <div className="map-filters">
+              {eras.map((item) => (
                 <button
                   key={item.id}
                   type="button"
                   className={era.id === item.id ? "on" : ""}
                   title={item.hint}
-                  onClick={() => setEra(item)}
+                  onClick={() => chooseEra(item)}
                 >
                   {item.label}
                 </button>
               ))}
             </div>
           </div>
-          <div className="map-tools-row">
-            <p className="map-tools-label">Scale</p>
-            <div className="map-filters">
-              {SCALES.map((scale) => (
-                <button
-                  key={scale}
-                  type="button"
-                  className={enabledScales[scale] ? "on" : ""}
-                  data-scale={scale}
-                  onClick={() => setEnabledScales((current) => ({ ...current, [scale]: !current[scale] }))}
-                >
-                  <i className="map-key-ring" data-scale={scale} />
-                  {SCALE_LABEL[scale]}
-                </button>
-              ))}
-            </div>
-          </div>
         </div>
-        <div className={selected ? "map-shell state-shell-open" : "map-shell"} id="map" data-atlas="states">
+        <div className="map-shell state-shell-open" id="map" data-atlas="states">
           <div className="map-canvas">
             <div
               ref={rootRef}
@@ -477,57 +619,97 @@ export function StatesMap() {
               style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
             />
             {mapError ? <p className="map-error">{mapError}</p> : null}
-            {focus && !selected ? (
+            {povertyOn ? (
+              <>
+                <p className="state-poverty-note">{povertyNote(metric, year)}</p>
+                {year <= 2012 ? (
+                  <div className="state-legend" aria-hidden="true">
+                    <span>few poor</span>
+                    <i className="state-legend-bar" />
+                    <span>many poor</span>
+                  </div>
+                ) : null}
+              </>
+            ) : null}
+            {hovered && hovered.id !== selected?.id ? (
               <div className="map-tip state-hover">
-                <strong>{focus.name}</strong>
+                <strong>{hovered.name}</strong>
                 <span>
                   {year}
-                  {income != null ? ` · ${formatRupees(income)}` : ""}
-                  {imr != null ? ` · IMR ${imr}` : ""}
+                  {povertyOn
+                    ? [
+                        hoverPoorCount != null ? formatPeople(hoverPoorCount) : year > 2012 ? "no state table" : null,
+                        hoverPoorPct != null ? formatPct(hoverPoorPct) : null,
+                        hoverCm ? hoverCm.party : null,
+                      ]
+                        .filter(Boolean)
+                        .map((part) => ` · ${part}`)
+                        .join("")
+                    : `${hoverIncome != null ? ` · ${formatRupees(hoverIncome)}` : ""}${hoverImr != null ? ` · IMR ${hoverImr}` : ""}`}
                 </span>
-                <Sparkline
-                  points={metric === "income" ? incomeSpark : spark}
-                  color={metric === "income" ? "#e6d3a4" : "#e6c3b0"}
-                  width={148}
-                  height={46}
-                  label={metric === "income" ? "Per-capita NSDP" : "Infant mortality"}
-                />
+                {hoverSpark.length > 0 ? (
+                  <Sparkline
+                    points={hoverSpark}
+                    color={hoverColor}
+                    width={148}
+                    height={46}
+                    label={hoverLabel}
+                  />
+                ) : null}
               </div>
             ) : null}
           </div>
-          {selected ? (
-            <article className="state-panel">
+          <article className="state-panel">
               <div className="state-panel-head">
                 <div>
-                  <p className="map-kicker">{selected.region.replace("-", " ")}</p>
-                  <h2>{selected.name}</h2>
+                  <p className="map-kicker">{focus ? focus.region.replace("-", " ") : "Republic"}</p>
+                  <h2>{focus ? focus.name : "India"}</h2>
                 </div>
-                <button type="button" className="card-close" onClick={showCountry}>
-                  India
-                </button>
+                {focus ? (
+                  <button type="button" className="card-close" onClick={showCountry}>
+                    India
+                  </button>
+                ) : null}
               </div>
+              <div className="state-panel-body">
               <div className="card-meta">
-                {selected.formed ? <span>formed {selected.formed}</span> : null}
+                {focus?.formed ? <span>formed {focus.formed}</span> : null}
                 {income != null ? (
-                  <span data-scale="union">
+                  <span>
                     {formatRupees(income)} / head · {year}
                     {price === "2011-12" ? " · 2011–12 prices" : ""}
                   </span>
                 ) : null}
-                {imr != null ? <span data-scale="state">IMR {formatImr(imr)} · {year}</span> : null}
+                {imr != null ? <span>IMR {formatImr(imr)} · {year}</span> : null}
+                {poorCount != null ? (
+                  <span>
+                    {formatPeople(poorCount)} {year > 2012 ? "below $3.00" : "below Tendulkar"} · {year}
+                  </span>
+                ) : focus && year > 2012 ? (
+                  <span>no state poverty table · {year}</span>
+                ) : null}
               </div>
               {incomeSpark.length > 0 ? (
                 <SeriesChart
                   points={incomeSpark}
-                  compare={splitSpark.length > 1 ? splitSpark : ALL_INDIA_NNI}
-                  compareLabel={splitSpark.length > 1 ? selected.split?.[0]?.label ?? "Telangana" : "all-India NNI"}
+                  compare={indiaMode ? undefined : splitSpark.length > 1 ? splitSpark : ALL_INDIA_NNI}
+                  compareLabel={
+                    indiaMode
+                      ? undefined
+                      : splitSpark.length > 1
+                        ? focus?.split?.[0]?.label ?? "Telangana"
+                        : "all-India NNI"
+                  }
                   marks={chartMarks}
+                  listEvents={false}
                   highlightYear={year}
+                  fromYear={CHART_YEAR_MIN}
+                  toYear={CHART_YEAR_MAX}
                   color="#e6d3a4"
                   yFormat={formatAxisRupees}
                   readoutFormat={formatRupees}
-                  yLabel="NSDP / head · 2011–12 prices"
-                  height={compactUi ? 118 : 176}
+                  yLabel={indiaMode ? "NNI / head · 2011–12 prices" : "NSDP / head · 2011–12 prices"}
+                  height={compactUi ? 80 : 118}
                 />
               ) : (
                 <p className="spark-figure">{income != null ? formatRupees(income) : "No constant-price series"}</p>
@@ -536,35 +718,85 @@ export function StatesMap() {
                 <SeriesChart
                   points={spark}
                   highlightYear={year}
+                  fromYear={CHART_YEAR_MIN}
+                  toYear={CHART_YEAR_MAX}
                   color="#e6c3b0"
                   yFormat={(value) => `${Math.round(value)}`}
                   readoutFormat={(value) => `${Math.round(value)} / 1,000`}
                   yLabel="Infant deaths / 1,000 live births"
-                  height={compactUi ? 100 : 132}
+                  height={compactUi ? 68 : 86}
                 />
               ) : null}
-              {selected.politics.length > 0 ? (
-                <div className="party-strip" aria-label="Chief ministers">
-                  {selected.politics.map((spell) => {
-                    const end = spell.end ?? YEAR_MAX;
-                    const width = Math.max(4, ((end - spell.start) / (YEAR_MAX - YEAR_MIN)) * 100);
-                    return (
-                      <i
-                        key={`${spell.cm}-${spell.start}`}
-                        title={`${spell.cm} · ${spell.party} · ${spell.start}${spell.end ? `–${spell.end}` : "–"}`}
-                        style={{ width: `${width}%`, background: PARTY_COLOR[spell.partyFamily] }}
-                      />
-                    );
-                  })}
-                </div>
-              ) : null}
-              {cm ? (
-                <p className="card-years">
-                  {cm.cm} · {cm.party}
-                  {politicsYear ? ` · ${politicsYear}` : ""}
+              {poorSpark.length > 0 ? (
+                <SeriesChart
+                  points={poorSpark}
+                  compare={indiaMode ? ALL_INDIA_EXTREME : undefined}
+                  compareLabel={indiaMode ? "World Bank $3.00" : undefined}
+                  highlightYear={year}
+                  fromYear={CHART_YEAR_MIN}
+                  toYear={CHART_YEAR_MAX}
+                  color="#c47a3a"
+                  yFormat={formatAxisPeople}
+                  readoutFormat={formatPeople}
+                  yLabel={indiaMode ? "People below the line · Tendulkar vs $3.00" : "People below the Tendulkar line"}
+                  height={compactUi ? 68 : 86}
+                />
+              ) : (
+                <p className="spark-figure">
+                  {focus?.id === "ladakh"
+                    ? "No consumption-poverty series"
+                    : "No Tendulkar headcount for this unit"}
                 </p>
+              )}
+              {poorPctSpark.length > 0 ? (
+                <SeriesChart
+                  points={poorPctSpark}
+                  compare={ALL_INDIA_EXTREME_PCT}
+                  compareLabel="World Bank $3.00"
+                  highlightYear={year}
+                  fromYear={CHART_YEAR_MIN}
+                  toYear={CHART_YEAR_MAX}
+                  color="#e6d3a4"
+                  yFormat={(value) => formatPct(value)}
+                  readoutFormat={(value) => formatPct(value)}
+                  yLabel="Extreme poverty rate · Tendulkar vs World Bank $3.00"
+                  height={compactUi ? 68 : 86}
+                />
               ) : null}
-              {selected.note ? <p className="map-card-summary">{selected.note}</p> : null}
+              {wbNational ? (
+                <p className="map-card-summary">
+                  All-India extreme poverty at $3.00 a day (2021 PPP) in {wbNational.year}: {formatPct(wbNational.pct)},{" "}
+                  {formatPeople(wbNational.mn)}. Two series, not spliced — Tendulkar is the last official Indian
+                  {indiaMode ? " national table" : " state table"} (2011–12); the dashed line is the World Bank $3.00
+                  series.
+                </p>
+              ) : (
+                <p className="map-card-summary">
+                  Two series, not spliced. Solid counts are the Planning Commission Tendulkar line. The dashed line is
+                  the World Bank $3.00 national series.
+                </p>
+              )}
+              <p className="state-source-kicker">Older · Tendulkar</p>
+              <ul className="map-card-sources">
+                {POVERTY_OLDER.map((source) => (
+                  <li key={source.url} className="map-card-source">
+                    <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
+                      {source.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <p className="state-source-kicker">Newer · World Bank</p>
+              <ul className="map-card-sources">
+                {POVERTY_NEWER.map((source) => (
+                  <li key={source.url} className="map-card-source">
+                    <a href={source.url} className="map-card-source-link" target="_blank" rel="noreferrer">
+                      {source.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              {focus?.note ? <p className="map-card-summary">{focus.note}</p> : null}
               {earlierEvents.length > 0 ? (
                 <ul className="map-card-sources">
                   {earlierEvents.map((event) => (
@@ -574,8 +806,14 @@ export function StatesMap() {
                   ))}
                 </ul>
               ) : null}
+              </div>
+              <PartyLine
+                cells={partyCells}
+                highlightYear={year}
+                label={indiaMode ? "Prime minister · one cell a year" : "Chief minister · one cell a year"}
+                onPickYear={pickPartyYear}
+              />
             </article>
-          ) : null}
         </div>
       </div>
       <StatesTimeline

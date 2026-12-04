@@ -29,7 +29,7 @@ export function StatesTimeline({
       <div className="years-head">
         <p className="years-kicker">Years</p>
         <p className="years-lede">
-          Union cabinets, and the events that sit on the income and survival series
+          Union cabinets, and the events that sit on the income, survival, and poverty series
           {state ? ` · ${state.name}` : ""}.
         </p>
       </div>
@@ -103,8 +103,7 @@ export function StatesTimeline({
                   type="button"
                   className="years-day"
                   data-hot={on ? "true" : "false"}
-                  data-scale={event.scale}
-                  title={`${event.name} · ${event.year} · ${event.scale}`}
+                  title={`${event.name} · ${event.year}`}
                   style={{
                     left: `${pct(event.year)}%`,
                     opacity: dim ? 0.35 : 1,
@@ -120,7 +119,7 @@ export function StatesTimeline({
         <div className="years-drawer" data-open="true">
           <div className="years-drawer-inner">
             <p className="map-kicker">
-              {selected.scale} · {selected.kind} · {selected.year}
+              {selected.kind} · {selected.year}
             </p>
             <h3>{selected.name}</h3>
             <p>{selected.summary}</p>

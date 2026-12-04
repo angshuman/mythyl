@@ -539,6 +539,24 @@
     ]
   },
   {
+    "id": "tendulkar-2009",
+    "name": "Tendulkar poverty line adopted",
+    "year": 2009,
+    "scale": "union",
+    "kind": "policy",
+    "states": [
+      "*"
+    ],
+    "summary": "The Expert Group chaired by Suresh Tendulkar submitted its report to the Planning Commission in 2009. Official poverty estimation moved off a calorie-anchored Lakdawala line onto a broader consumption basket (MRP). Later official state headcounts for 2009–10 and 2011–12 use this method. This map’s older poverty series is that line.",
+    "sources": [
+      {
+        "title": "Planning Commission: Press Note on Poverty Estimates, 2011–12 (Tendulkar method)",
+        "url": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf",
+        "year": 2013
+      }
+    ]
+  },
+  {
     "id": "hp-hydro",
     "name": "Himachal Pradesh hydropower",
     "year": 2010,
@@ -624,6 +642,24 @@
       {
         "title": "The Hindu: Uttarakhand floods 2013",
         "url": "https://www.thehindu.com/news/national/other-states/uttarakhand-floods/article4817585.ece",
+        "year": 2013
+      }
+    ]
+  },
+  {
+    "id": "poverty-press-2013",
+    "name": "Planning Commission poverty estimates, 2011–12",
+    "year": 2013,
+    "scale": "union",
+    "kind": "demographic",
+    "states": [
+      "*"
+    ],
+    "summary": "On 22 July 2013 the Planning Commission released Tendulkar-method estimates for 2011–12: 21.9 per cent of Indians, 269.3 million people. The state tables in that press note are the last official Indian state headcounts on this map. No official successor state table has been published.",
+    "sources": [
+      {
+        "title": "Planning Commission: Press Note on Poverty Estimates, 2011–12",
+        "url": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf",
         "year": 2013
       }
     ]
@@ -774,6 +810,29 @@
         "title": "RBI Table 10 and Table 4",
         "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23184",
         "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "hces-2023",
+    "name": "Household Consumption Expenditure Survey, 2022–23",
+    "year": 2023,
+    "scale": "union",
+    "kind": "demographic",
+    "states": [
+      "*"
+    ],
+    "summary": "MoSPI’s Household Consumption Expenditure Survey 2022–23, and the 2023–24 round, are the consumption surveys the World Bank uses for India’s international poverty lines after 2011–12. The Bank’s $3.00 and $4.20 (2021 PPP) figures on this map are national; there is no published state table at those lines.",
+    "sources": [
+      {
+        "title": "World Bank: India — Trends in Poverty from 2011–12 to 2022–23",
+        "url": "https://hdl.handle.net/10986/43442",
+        "year": 2025
+      },
+      {
+        "title": "World Bank Poverty and Inequality Platform",
+        "url": "https://pip.worldbank.org/",
+        "year": 2026
       }
     ]
   }

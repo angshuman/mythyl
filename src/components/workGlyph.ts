@@ -20,6 +20,20 @@ function glyph(kind: WorkKind, c: string): string {
       return `<rect x="4" y="10" width="16" height="8" fill="none" stroke="${c}" stroke-width="1.6" />
         <path d="M7 10 V5 M12 10 V3 M17 10 V6" stroke="${c}" stroke-width="1.6" />
         <path d="M6 5 H8 M11 3 H13 M16 6 H18" stroke="${c}" stroke-width="1.4" />`;
+    case "manufacturing":
+      return `<rect x="3" y="11" width="8" height="8" fill="none" stroke="${c}" stroke-width="1.5" />
+        <rect x="11" y="8" width="10" height="11" fill="none" stroke="${c}" stroke-width="1.5" />
+        <path d="M5 11 V7 H9 V11" fill="none" stroke="${c}" stroke-width="1.3" />
+        <circle cx="16" cy="13.5" r="1.7" fill="none" stroke="${c}" stroke-width="1.2" />`;
+    case "cement":
+      return `<path d="M6 20 V9 H10 V20 M14 20 V6 H18 V20" fill="none" stroke="${c}" stroke-width="1.5" />
+        <path d="M5 9 H11 M13 6 H19" stroke="${c}" stroke-width="1.4" />
+        <path d="M8 5 Q12 2 16 5" fill="none" stroke="${c}" stroke-width="1.2" />`;
+    case "auto":
+      return `<path d="M5 15 L7 11 H17 L19 15" fill="none" stroke="${c}" stroke-width="1.5" stroke-linejoin="round" />
+        <path d="M4 15 H20" stroke="${c}" stroke-width="1.5" />
+        <circle cx="8" cy="17" r="1.7" fill="none" stroke="${c}" stroke-width="1.4" />
+        <circle cx="16" cy="17" r="1.7" fill="none" stroke="${c}" stroke-width="1.4" />`;
     case "plant":
       return `<rect x="4" y="9" width="12" height="9" fill="none" stroke="${c}" stroke-width="1.6" />
         <path d="M16 14 H20 V18 H16" fill="none" stroke="${c}" stroke-width="1.5" />
