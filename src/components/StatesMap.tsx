@@ -46,7 +46,9 @@ import {
   colorForImr,
   colorForIncome,
   colorForPoorCount,
+  cpiCombinedOf,
   cpiExtent,
+  cpiFoodOf,
   cpiValueOf,
   erasFor,
   eventInEra,
@@ -599,6 +601,16 @@ export function StatesMap() {
     : metric === "foodPrices"
       ? ALL_INDIA_CPI_FOOD
       : ALL_INDIA_CPI_COMBINED;
+  const stateCpiAllSpark = focus ? sparkCpiCombined(focus) : ALL_INDIA_CPI_COMBINED;
+  const stateCpiFoodSpark = focus ? sparkCpiFood(focus) : ALL_INDIA_CPI_FOOD;
+  const cpiHighlightYear = CPI_YEARS.includes(year)
+    ? year
+    : CPI_YEARS.reduce((best, item) =>
+        Math.abs(item - year) < Math.abs(best - year) ? item : best,
+      );
+  const showStackedCpi = !cpiOn && !povertyOn;
+  const stackedCpiCombined = focus ? cpiCombinedOf(focus, cpiHighlightYear) : indiaCpiCombinedOf(cpiHighlightYear);
+  const stackedCpiFood = focus ? cpiFoodOf(focus, cpiHighlightYear) : indiaCpiFoodOf(cpiHighlightYear);
   const cpiValue = focus
     ? cpiOn
       ? cpiValueOf(focus, year, metric)
@@ -799,6 +811,14 @@ export function StatesMap() {
                   </span>
                 ) : null}
                 {imr != null && !cpiOn ? <span>IMR {formatImr(imr)} · {year}</span> : null}
+                {showStackedCpi && stackedCpiCombined != null ? (
+                  <span>
+                    All-items CPI {formatCpiIndex(stackedCpiCombined)} · {cpiHighlightYear} · {CPI.base}
+                  </span>
+                ) : null}
+                {showStackedCpi && stackedCpiFood != null ? (
+                  <span>Food CPI {formatCpiIndex(stackedCpiFood)} · {cpiHighlightYear}</span>
+                ) : null}
                 {!cpiOn && poorCount != null ? (
                   <span>
                     {formatPeople(poorCount)} {year > 2012 ? "below $3.00" : "below Tendulkar"} · {year}
@@ -867,6 +887,36 @@ export function StatesMap() {
                   yFormat={(value) => `${Math.round(value)}`}
                   readoutFormat={(value) => `${Math.round(value)} / 1,000`}
                   yLabel="Infant deaths / 1,000 live births"
+                  height={compactUi ? 68 : 86}
+                />
+              ) : null}
+              {showStackedCpi && stateCpiAllSpark.length > 0 ? (
+                <SeriesChart
+                  points={stateCpiAllSpark}
+                  compare={indiaMode ? undefined : ALL_INDIA_CPI_COMBINED}
+                  compareLabel={indiaMode ? undefined : "All-India CPI"}
+                  highlightYear={cpiHighlightYear}
+                  fromYear={CPI_YEARS[0]}
+                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  color="#d4a574"
+                  yFormat={formatAxisCpi}
+                  readoutFormat={formatCpiIndex}
+                  yLabel={`All-items CPI · ${CPI.base} · combined sector`}
+                  height={compactUi ? 68 : 86}
+                />
+              ) : null}
+              {showStackedCpi && stateCpiFoodSpark.length > 0 ? (
+                <SeriesChart
+                  points={stateCpiFoodSpark}
+                  compare={indiaMode ? undefined : ALL_INDIA_CPI_FOOD}
+                  compareLabel={indiaMode ? undefined : "All-India food CPI"}
+                  highlightYear={cpiHighlightYear}
+                  fromYear={CPI_YEARS[0]}
+                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  color="#c9a227"
+                  yFormat={formatAxisCpi}
+                  readoutFormat={formatCpiIndex}
+                  yLabel={`Food CPI · ${CPI.base} · combined sector`}
                   height={compactUi ? 68 : 86}
                 />
               ) : null}
