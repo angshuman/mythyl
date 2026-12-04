@@ -1,7 +1,7 @@
 {
   "span": "1971–2024",
-  "attribution": "GSDP/NSDP: MOSPI / NSO, compiled in RBI Handbook of Statistics on Indian States (Tables 10 and 22, 2011–12 constant prices; Table 8 historical current prices). Child mortality: SRS via RBI Table 4 and SRS Statistical Reports 2021 and 2023; MOSPI Table 2.11 for 1971–2001. Poverty: Planning Commission Tendulkar state tables 2004–05, 2009–10 and 2011–12; World Bank PIP $3.00 and $4.20 (2021 PPP) national series. Politics: ECI / PRS / official CM lists / Britannica.",
-  "comparability": "The 2011–2024 income points are annual per-capita NSDP at constant 2011–12 prices (market prices), MOSPI via RBI Handbook Table 10 (29 Aug 2025). 2024–25 is plotted only where that table publishes a figure. The 1981, 1991 and 2001 income points are older current-price factor-cost series and are not spliced to the 2011–12 constant series. IMR is the SRS annual series compiled in RBI Table 4 (11 Dec 2025) for 2004–2023, with 1971–2001 from MOSPI Table 2.11. Under-five mortality is added only for 2021 and 2023, and only for bigger states in the SRS Statistical Reports. Poverty is two series and they are not spliced: the older official Indian series is the Planning Commission Tendulkar combined headcount for 2004–05, 2009–10 and 2011–12; the newer series is the World Bank $3.00 (extreme) and $4.20 (lower-middle-income) lines in 2021 PPP, national, from PIP on CES/HCES. There is no published state table at the Bank lines; 2022 and 2023 are therefore unfilled on the map. State reorganisation in 1956, 2000, 2014 and 2019 breaks longer series: parent-state figures before a split include the child territory; MOSPI’s 2011–12 tables backcast Andhra Pradesh and Telangana separately but do not unsplice 2000. 2011 Andhra Pradesh poverty is the undivided state. Jammu and Kashmir GSDP from 2019–20 excludes Ladakh. Ladakh has no consumption-poverty series. The All-India comparison line on income is per-capita NNI at 2011–12 prices from the same table, not state NSDP. Where a figure is missing it is omitted.",
+  "attribution": "GSDP/NSDP: MOSPI / NSO, compiled in RBI Handbook of Statistics on Indian States (Tables 10 and 22, 2011–12 constant prices; Table 8 historical current prices). Child mortality: SRS via RBI Table 4 and SRS Statistical Reports 2021 and 2023; MOSPI Table 2.11 for 1971–2001. Consumer prices: MOSPI state/UT group CPI (combined sector, base 2012=100), annual averages from the open CPI API; RBI Handbook Tables 108–109 for inflation cross-check. Poverty: Planning Commission Tendulkar state tables 2004–05, 2009–10 and 2011–12; World Bank PIP $3.00 and $4.20 (2021 PPP) national series. Politics: ECI / PRS / official CM lists / Britannica.",
+  "comparability": "State CPI on the Prices and Food prices layers is MOSPI’s 2012=100 combined index (General and Food and beverages groups), calendar-year average of monthly indices where at least six months publish; see src/data/states/cpi.json. That series is not spliced to income’s 2011–12 constant NSDP or to poverty lines. Cross-state CPI levels use state-specific baskets — they rank nominal cost, not real welfare. The 2011–2024 income points are annual per-capita NSDP at constant 2011–12 prices (market prices), MOSPI via RBI Handbook Table 10 (29 Aug 2025). 2024–25 is plotted only where that table publishes a figure. The 1981, 1991 and 2001 income points are older current-price factor-cost series and are not spliced to the 2011–12 constant series. IMR is the SRS annual series compiled in RBI Table 4 (11 Dec 2025) for 2004–2023, with 1971–2001 from MOSPI Table 2.11. Under-five mortality is added only for 2021 and 2023, and only for bigger states in the SRS Statistical Reports. Poverty is two series and they are not spliced: the older official Indian series is the Planning Commission Tendulkar combined headcount for 2004–05, 2009–10 and 2011–12; the newer series is the World Bank $3.00 (extreme) and $4.20 (lower-middle-income) lines in 2021 PPP, national, from PIP on CES/HCES. There is no published state table at the Bank lines; 2022 and 2023 are therefore unfilled on the map. State reorganisation in 1956, 2000, 2014 and 2019 breaks longer series: parent-state figures before a split include the child territory; MOSPI’s 2011–12 tables backcast Andhra Pradesh and Telangana separately but do not unsplice 2000. 2011 Andhra Pradesh poverty is the undivided state. Jammu and Kashmir GSDP from 2019–20 excludes Ladakh. Ladakh has no consumption-poverty series. The All-India comparison line on income is per-capita NNI at 2011–12 prices from the same table, not state NSDP. Where a figure is missing it is omitted.",
   "years": [
     1971,
     1981,
@@ -77,6 +77,16 @@
     {
       "title": "World Bank: India — Trends in Poverty from 2011–12 to 2022–23",
       "url": "https://hdl.handle.net/10986/43442",
+      "year": 2025
+    },
+    {
+      "title": "MOSPI: State/UT group CPI (monthly, base 2012=100)",
+      "url": "https://mospi.gov.in/web/mospi/consumer-price-index",
+      "year": 2025
+    },
+    {
+      "title": "RBI Handbook: Table 108, state-wise average CPI inflation (General)",
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23557",
       "year": 2025
     }
   ],
