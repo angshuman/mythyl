@@ -27,6 +27,7 @@ import {
   CHART_YEAR_MAX,
   CHART_YEAR_MIN,
   CPI,
+  CPI_ERAS,
   CPI_YEARS,
   ERAS,
   EVENTS,
@@ -228,7 +229,11 @@ export function StatesMap() {
 
   const chooseMetric = (next: Metric) => {
     setMetric(next);
-    setEra((current) => snapEra(next, current));
+    setEra((current) => {
+      const snapped = snapEra(next, current);
+      setChartYear(snapped.year);
+      return snapped;
+    });
   };
 
   const chooseEra = (item: StateEra) => {
@@ -237,6 +242,21 @@ export function StatesMap() {
   };
 
   const pickPartyYear = (nextYear: number) => {
+    if (isCpiMetric(metric)) {
+      let best = CPI_YEARS[0];
+      let dist = Infinity;
+      for (const item of CPI_YEARS) {
+        const gap = Math.abs(item - nextYear);
+        if (gap < dist) {
+          best = item;
+          dist = gap;
+        }
+      }
+      const match = CPI_ERAS.find((item) => item.year === best);
+      if (match) setEra(match);
+      setChartYear(best);
+      return;
+    }
     setChartYear(nextYear);
   };
 
@@ -499,7 +519,11 @@ export function StatesMap() {
 
   const focus = selected;
   const indiaMode = focus == null;
-  const year = chartYear ?? seriesYear(era, metric);
+  const seriesAnchor = seriesYear(era, metric);
+  const year =
+    chartYear != null && (!isCpiMetric(metric) || CPI_YEARS.includes(chartYear))
+      ? chartYear
+      : seriesAnchor;
   const povertyOn = isPovertyMetric(metric);
   const cpiOn = isCpiMetric(metric);
   const eras = erasFor(metric);
@@ -756,25 +780,30 @@ export function StatesMap() {
               <div className="state-panel-body">
               <div className="card-meta">
                 {focus?.formed ? <span>formed {focus.formed}</span> : null}
-                {income != null ? (
+                {cpiOn ? (
+                  cpiValue != null ? (
+                    <span>
+                      {metric === "foodPrices" ? "Food CPI" : "All-items CPI"} {formatCpiIndex(cpiValue)} · {year} ·{" "}
+                      {CPI.base}
+                    </span>
+                  ) : (
+                    <span>
+                      No {metric === "foodPrices" ? "food" : "combined"} CPI for this unit · {year}
+                    </span>
+                  )
+                ) : null}
+                {!cpiOn && income != null ? (
                   <span>
                     {formatRupees(income)} / head · {year}
                     {price === "2011-12" ? " · 2011–12 prices" : ""}
                   </span>
                 ) : null}
                 {imr != null && !cpiOn ? <span>IMR {formatImr(imr)} · {year}</span> : null}
-                {cpiOn && cpiValue != null ? (
-                  <span>
-                    CPI {formatCpiIndex(cpiValue)} · {year} · {CPI.base}
-                  </span>
-                ) : cpiOn ? (
-                  <span>No combined CPI · {year}</span>
-                ) : null}
-                {poorCount != null ? (
+                {!cpiOn && poorCount != null ? (
                   <span>
                     {formatPeople(poorCount)} {year > 2012 ? "below $3.00" : "below Tendulkar"} · {year}
                   </span>
-                ) : focus && year > 2012 ? (
+                ) : !cpiOn && focus && year > 2012 ? (
                   <span>no state poverty table · {year}</span>
                 ) : null}
               </div>
@@ -796,6 +825,12 @@ export function StatesMap() {
                   }
                   height={compactUi ? 80 : 118}
                 />
+              ) : cpiOn ? (
+                <p className="spark-figure">
+                  {cpiValue != null
+                    ? `${metric === "foodPrices" ? "Food CPI" : "CPI"} ${formatCpiIndex(cpiValue)} (${year})`
+                    : "No CPI series for this unit on the map timeline"}
+                </p>
               ) : null}
               {!cpiOn && incomeSpark.length > 0 ? (
                 <SeriesChart

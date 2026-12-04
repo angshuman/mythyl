@@ -427,7 +427,7 @@ function cpiPointAt(state: IndianState, year: number): CpiPoint | null {
       dist = gap;
     }
   }
-  if (!best || dist > 1) return null;
+  if (!best || dist > 2) return null;
   return best;
 }
 
@@ -455,7 +455,7 @@ export function indiaCpiCombinedOf(year: number): number | null {
       dist = gap;
     }
   }
-  if (!best || dist > 1) return null;
+  if (!best || dist > 2) return null;
   return best.cpiCombined ?? null;
 }
 
@@ -471,7 +471,7 @@ export function indiaCpiFoodOf(year: number): number | null {
       dist = gap;
     }
   }
-  if (!best || dist > 1) return null;
+  if (!best || dist > 2) return null;
   return best.cpiFood ?? null;
 }
 
