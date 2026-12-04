@@ -131,6 +131,25 @@ def main() -> None:
             else:
                 print(f"skip {mythyl_id} {year}")
 
+    all_india: list[dict] = []
+    for year in years:
+        point: dict = {
+            "year": year,
+            "cpiSource": "https://api.mospi.gov.in/api/cpi/getCPIIndex",
+        }
+        for field in SUBGROUP:
+            try:
+                avg = fetch_year(99, year, field)
+            except Exception as exc:  # noqa: BLE001
+                print(f"warn all-india {year} {field}: {exc}")
+                avg = None
+            if avg is not None:
+                point[field] = avg
+            time.sleep(0.12)
+        if any(k in point for k in SUBGROUP):
+            all_india.append(point)
+            print(f"ok all-india {year}")
+
     bundle = {
         "base": "2012=100",
         "sector": "combined",
@@ -162,6 +181,7 @@ def main() -> None:
             },
         ],
         "years": years,
+        "allIndia": all_india,
         "states": dict(sorted(by_state.items())),
     }
     OUT.write_text(json.dumps(bundle, indent=2) + "\n", encoding="utf-8")

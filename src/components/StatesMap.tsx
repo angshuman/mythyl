@@ -594,13 +594,6 @@ export function StatesMap() {
       : metric === "income"
         ? "Per-capita NSDP"
         : "Infant mortality";
-  const cpiSpark = focus
-    ? metric === "foodPrices"
-      ? sparkCpiFood(focus)
-      : sparkCpiCombined(focus)
-    : metric === "foodPrices"
-      ? ALL_INDIA_CPI_FOOD
-      : ALL_INDIA_CPI_COMBINED;
   const stateCpiAllSpark = focus ? sparkCpiCombined(focus) : ALL_INDIA_CPI_COMBINED;
   const stateCpiFoodSpark = focus ? sparkCpiFood(focus) : ALL_INDIA_CPI_FOOD;
   const cpiHighlightYear = CPI_YEARS.includes(year)
@@ -608,7 +601,6 @@ export function StatesMap() {
     : CPI_YEARS.reduce((best, item) =>
         Math.abs(item - year) < Math.abs(best - year) ? item : best,
       );
-  const showStackedCpi = !cpiOn && !povertyOn;
   const stackedCpiCombined = focus ? cpiCombinedOf(focus, cpiHighlightYear) : indiaCpiCombinedOf(cpiHighlightYear);
   const stackedCpiFood = focus ? cpiFoodOf(focus, cpiHighlightYear) : indiaCpiFoodOf(cpiHighlightYear);
   const cpiValue = focus
@@ -811,12 +803,12 @@ export function StatesMap() {
                   </span>
                 ) : null}
                 {imr != null && !cpiOn ? <span>IMR {formatImr(imr)} · {year}</span> : null}
-                {showStackedCpi && stackedCpiCombined != null ? (
+                {!cpiOn && stackedCpiCombined != null ? (
                   <span>
                     All-items CPI {formatCpiIndex(stackedCpiCombined)} · {cpiHighlightYear} · {CPI.base}
                   </span>
                 ) : null}
-                {showStackedCpi && stackedCpiFood != null ? (
+                {!cpiOn && stackedCpiFood != null ? (
                   <span>Food CPI {formatCpiIndex(stackedCpiFood)} · {cpiHighlightYear}</span>
                 ) : null}
                 {!cpiOn && poorCount != null ? (
@@ -827,25 +819,7 @@ export function StatesMap() {
                   <span>no state poverty table · {year}</span>
                 ) : null}
               </div>
-              {cpiOn && cpiSpark.length > 0 ? (
-                <SeriesChart
-                  points={cpiSpark}
-                  compare={indiaMode ? undefined : metric === "foodPrices" ? ALL_INDIA_CPI_FOOD : ALL_INDIA_CPI_COMBINED}
-                  compareLabel={indiaMode ? undefined : "All-India CPI"}
-                  highlightYear={year}
-                  fromYear={CPI_YEARS[0]}
-                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
-                  color="#d4a574"
-                  yFormat={formatAxisCpi}
-                  readoutFormat={formatCpiIndex}
-                  yLabel={
-                    metric === "foodPrices"
-                      ? `Food CPI · ${CPI.base} · combined sector`
-                      : `All-items CPI · ${CPI.base} · combined sector`
-                  }
-                  height={compactUi ? 80 : 118}
-                />
-              ) : cpiOn ? (
+              {cpiOn && stateCpiAllSpark.length === 0 && stateCpiFoodSpark.length === 0 ? (
                 <p className="spark-figure">
                   {cpiValue != null
                     ? `${metric === "foodPrices" ? "Food CPI" : "CPI"} ${formatCpiIndex(cpiValue)} (${year})`
@@ -877,6 +851,38 @@ export function StatesMap() {
               ) : !cpiOn ? (
                 <p className="spark-figure">{income != null ? formatRupees(income) : "No constant-price series"}</p>
               ) : null}
+              {stateCpiAllSpark.length > 0 ? (
+                <SeriesChart
+                  points={stateCpiAllSpark}
+                  compare={indiaMode ? undefined : ALL_INDIA_CPI_COMBINED}
+                  compareLabel={indiaMode ? undefined : "All-India CPI"}
+                  highlightYear={cpiHighlightYear}
+                  fromYear={CPI_YEARS[0]}
+                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  fromZero={false}
+                  color="#d4a574"
+                  yFormat={formatAxisCpi}
+                  readoutFormat={formatCpiIndex}
+                  yLabel={`All-items CPI · ${CPI.base} · combined sector`}
+                  height={compactUi ? 80 : 118}
+                />
+              ) : null}
+              {stateCpiFoodSpark.length > 0 ? (
+                <SeriesChart
+                  points={stateCpiFoodSpark}
+                  compare={indiaMode ? undefined : ALL_INDIA_CPI_FOOD}
+                  compareLabel={indiaMode ? undefined : "All-India food CPI"}
+                  highlightYear={cpiHighlightYear}
+                  fromYear={CPI_YEARS[0]}
+                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
+                  fromZero={false}
+                  color="#c9a227"
+                  yFormat={formatAxisCpi}
+                  readoutFormat={formatCpiIndex}
+                  yLabel={`Food CPI · ${CPI.base} · combined sector`}
+                  height={compactUi ? 80 : 118}
+                />
+              ) : null}
               {!cpiOn && spark.length > 0 ? (
                 <SeriesChart
                   points={spark}
@@ -887,36 +893,6 @@ export function StatesMap() {
                   yFormat={(value) => `${Math.round(value)}`}
                   readoutFormat={(value) => `${Math.round(value)} / 1,000`}
                   yLabel="Infant deaths / 1,000 live births"
-                  height={compactUi ? 68 : 86}
-                />
-              ) : null}
-              {showStackedCpi && stateCpiAllSpark.length > 0 ? (
-                <SeriesChart
-                  points={stateCpiAllSpark}
-                  compare={indiaMode ? undefined : ALL_INDIA_CPI_COMBINED}
-                  compareLabel={indiaMode ? undefined : "All-India CPI"}
-                  highlightYear={cpiHighlightYear}
-                  fromYear={CPI_YEARS[0]}
-                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
-                  color="#d4a574"
-                  yFormat={formatAxisCpi}
-                  readoutFormat={formatCpiIndex}
-                  yLabel={`All-items CPI · ${CPI.base} · combined sector`}
-                  height={compactUi ? 68 : 86}
-                />
-              ) : null}
-              {showStackedCpi && stateCpiFoodSpark.length > 0 ? (
-                <SeriesChart
-                  points={stateCpiFoodSpark}
-                  compare={indiaMode ? undefined : ALL_INDIA_CPI_FOOD}
-                  compareLabel={indiaMode ? undefined : "All-India food CPI"}
-                  highlightYear={cpiHighlightYear}
-                  fromYear={CPI_YEARS[0]}
-                  toYear={CPI_YEARS[CPI_YEARS.length - 1]}
-                  color="#c9a227"
-                  yFormat={formatAxisCpi}
-                  readoutFormat={formatCpiIndex}
-                  yLabel={`Food CPI · ${CPI.base} · combined sector`}
                   height={compactUi ? 68 : 86}
                 />
               ) : null}
