@@ -71,7 +71,7 @@ import {
 } from "@/lib/works/industry";
 import type { InfraPoint } from "@/lib/works/schema";
 import { INDIA_BOUNDS, INDIA_CENTER, INDIA_FIT_PADDING } from "@/lib/geo";
-import { partyYears, unionYears, type IndianState } from "@/lib/states";
+import { STATES, partyYears, unionYears, type IndianState } from "@/lib/states";
 import { PartyLine } from "./PartyLine";
 import { SeriesChart } from "./SeriesChart";
 import { workGlyphSvg } from "./workGlyph";
@@ -82,6 +82,21 @@ const GLYPH_ZOOM = 5.4;
 
 function prefersQuietMotion(): boolean {
   return window.matchMedia("(max-width: 800px), (prefers-reduced-motion: reduce)").matches;
+}
+
+function isMobileViewport(): boolean {
+  return window.matchMedia("(max-width: 800px)").matches;
+}
+
+function indiaFitPadding(mobile = isMobileViewport()) {
+  if (mobile) {
+    return { top: 58, bottom: 88, left: 20, right: 20 };
+  }
+  return INDIA_FIT_PADDING;
+}
+
+function indiaMinZoom(mobile = isMobileViewport()) {
+  return mobile ? 2.75 : 3.4;
 }
 
 function corridorSpan(project: WorkProject): "national" | "local" {
@@ -135,10 +150,27 @@ function spreadProjects(projects: WorkProject[], spread: boolean): Map<string, [
 }
 
 function fitCountry(map: MapLibreMap) {
-  map.fitBounds(INDIA_BOUNDS, {
-    padding: INDIA_FIT_PADDING,
-    duration: prefersQuietMotion() ? 0 : 650,
-  });
+  if (!map.loaded()) return;
+  const width = map.getCanvas().clientWidth;
+  const height = map.getCanvas().clientHeight;
+  if (width < 80 || height < 80) return;
+  const wanted = indiaFitPadding();
+  const padding = {
+    top: Math.min(wanted.top, Math.floor(height * 0.2)),
+    bottom: Math.min(wanted.bottom, Math.floor(height * 0.24)),
+    left: Math.min(wanted.left, Math.floor(width * 0.14)),
+    right: Math.min(wanted.right, Math.floor(width * 0.14)),
+  };
+  const mobile = isMobileViewport();
+  try {
+    map.fitBounds(INDIA_BOUNDS, {
+      padding,
+      maxZoom: mobile ? 4.4 : undefined,
+      duration: mobile || prefersQuietMotion() ? 0 : 650,
+    });
+  } catch {
+    // MapLibre throws if the padded box cannot hold the bounds.
+  }
 }
 
 function flyToState(map: MapLibreMap, state: IndianState) {
@@ -353,7 +385,7 @@ export function WorksMap() {
       },
       center: INDIA_CENTER,
       zoom: 4.15,
-      minZoom: 3.4,
+      minZoom: indiaMinZoom(),
       maxZoom: 10,
       attributionControl: false,
     });
@@ -374,7 +406,7 @@ export function WorksMap() {
       setMapError(null);
       map.getContainer().querySelector(".maplibregl-ctrl-bottom-left")?.remove();
       map.resize();
-      map.fitBounds(INDIA_BOUNDS, { padding: INDIA_FIT_PADDING, duration: 0 });
+      fitCountry(map);
     });
     map.on("mousemove", "india-fill", (event) => {
       const name = event.features?.[0]?.properties?.NAME_1 as string | undefined;
@@ -418,13 +450,22 @@ export function WorksMap() {
       fitCountry(map);
     });
 
-    const resize = () => map.resize();
+    let refitTimer: ReturnType<typeof setTimeout> | undefined;
+    const resize = () => {
+      map.resize();
+      if (selectedStateRef.current) return;
+      if (refitTimer) clearTimeout(refitTimer);
+      refitTimer = setTimeout(() => {
+        if (!selectedStateRef.current) fitCountry(map);
+      }, 140);
+    };
     window.addEventListener("resize", resize);
     const observer = new ResizeObserver(resize);
     observer.observe(rootRef.current);
     requestAnimationFrame(resize);
     mapRef.current = map;
     return () => {
+      if (refitTimer) clearTimeout(refitTimer);
       observer.disconnect();
       window.removeEventListener("resize", resize);
       map.remove();
@@ -535,18 +576,52 @@ export function WorksMap() {
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 800px)");
-    const apply = () => setCompactUi(mq.matches);
-    apply();
-    mq.addEventListener("change", apply);
-    return () => mq.removeEventListener("change", apply);
+    const apply = (refit: boolean) => {
+      const mobile = mq.matches;
+      setCompactUi(mobile);
+      const map = mapRef.current;
+      if (!map) return;
+      map.setMinZoom(indiaMinZoom(mobile));
+      if (refit && !selectedStateRef.current) fitCountry(map);
+    };
+    apply(false);
+    const onChange = () => apply(true);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
   }, []);
 
   const showCountry = useCallback(() => {
     setSelectedProject(null);
     setSelectedState(null);
     const map = mapRef.current;
-    if (map) fitCountry(map);
+    if (map) {
+      if (map.getLayer("state-hot")) {
+        map.setFilter("state-hot", ["==", ["get", "NAME_1"], ""]);
+      }
+      fitCountry(map);
+    }
   }, []);
+
+  const pickState = useCallback(
+    (stateId: string) => {
+      if (!stateId) {
+        showCountry();
+        return;
+      }
+      const state = STATES.find((row) => row.id === stateId);
+      if (!state) return;
+      setSelectedProject(null);
+      setSelectedState(state);
+      const map = mapRef.current;
+      if (map) {
+        if (map.getLayer("state-hot")) {
+          map.setFilter("state-hot", ["==", ["get", "NAME_1"], state.geoName]);
+        }
+        flyToState(map, state);
+      }
+    },
+    [showCountry],
+  );
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -602,6 +677,24 @@ export function WorksMap() {
           </div>
         </header>
         <div className="map-tools">
+          <div className="map-tools-row work-state-row">
+            <p className="map-tools-label">State</p>
+            <label className="work-state-pick">
+              <select
+                className="work-state-select"
+                value={selectedState?.id ?? ""}
+                onChange={(event) => pickState(event.target.value)}
+                aria-label="Choose a state or union territory"
+              >
+                <option value="">All India</option>
+                {STATES.map((state) => (
+                  <option key={state.id} value={state.id}>
+                    {state.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
           <div className="map-tools-row">
             <div className="map-filters">
               <button type="button" className={indiaMode && !selectedProject ? "on" : ""} onClick={showCountry}>

@@ -2409,9 +2409,55 @@ a {
     letter-spacing: 0.03em;
   }
 
+  .map-page {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
   .page-nav {
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 0.45rem;
     padding-left: 1rem;
     padding-right: 1rem;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .view-switch {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .map-tools-row {
+    flex-wrap: wrap;
+    overflow: visible;
+    align-items: flex-start;
+    gap: 0.45rem 0.55rem;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .map-tools .map-filters {
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .map-legend-cluster {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+
+  .map-head-top {
+    min-width: 0;
   }
 
   .years-ghost {
