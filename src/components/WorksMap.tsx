@@ -150,12 +150,27 @@ function spreadProjects(projects: WorkProject[], spread: boolean): Map<string, [
 }
 
 function fitCountry(map: MapLibreMap) {
+  if (!map.loaded()) return;
+  const width = map.getCanvas().clientWidth;
+  const height = map.getCanvas().clientHeight;
+  if (width < 80 || height < 80) return;
+  const wanted = indiaFitPadding();
+  const padding = {
+    top: Math.min(wanted.top, Math.floor(height * 0.2)),
+    bottom: Math.min(wanted.bottom, Math.floor(height * 0.24)),
+    left: Math.min(wanted.left, Math.floor(width * 0.14)),
+    right: Math.min(wanted.right, Math.floor(width * 0.14)),
+  };
   const mobile = isMobileViewport();
-  map.fitBounds(INDIA_BOUNDS, {
-    padding: indiaFitPadding(mobile),
-    maxZoom: mobile ? 4.4 : undefined,
-    duration: mobile || prefersQuietMotion() ? 0 : 650,
-  });
+  try {
+    map.fitBounds(INDIA_BOUNDS, {
+      padding,
+      maxZoom: mobile ? 4.4 : undefined,
+      duration: mobile || prefersQuietMotion() ? 0 : 650,
+    });
+  } catch {
+    // MapLibre throws if the padded box cannot hold the bounds.
+  }
 }
 
 function flyToState(map: MapLibreMap, state: IndianState) {
@@ -561,17 +576,18 @@ export function WorksMap() {
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 800px)");
-    const apply = () => {
+    const apply = (refit: boolean) => {
       const mobile = mq.matches;
       setCompactUi(mobile);
       const map = mapRef.current;
       if (!map) return;
       map.setMinZoom(indiaMinZoom(mobile));
-      if (!selectedStateRef.current) fitCountry(map);
+      if (refit && !selectedStateRef.current) fitCountry(map);
     };
-    apply();
-    mq.addEventListener("change", apply);
-    return () => mq.removeEventListener("change", apply);
+    apply(false);
+    const onChange = () => apply(true);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
   }, []);
 
   const showCountry = useCallback(() => {

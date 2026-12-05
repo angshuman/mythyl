@@ -489,15 +489,34 @@
 }
 
 @media (max-width: 800px) {
+  .map-page[data-atlas="states"] {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  .map-page[data-atlas="states"] .map-head {
+    flex-shrink: 0;
+    padding: 0.22rem 0.75rem 0.04rem;
+  }
+
+  .map-page[data-atlas="states"] .map-head h1 {
+    font-size: 1.02rem;
+  }
+
+  .map-page[data-atlas="states"] .map-tools-count {
+    display: none;
+  }
+
   .map-page[data-atlas="states"] .map-tools {
-    padding: 0.22rem 0.75rem 0.4rem;
-    gap: 0.28rem;
+    padding: 0.1rem 0.75rem 0.26rem;
+    gap: 0.2rem;
+    flex-shrink: 0;
   }
 
   .map-page[data-atlas="states"] .map-tools .map-filters button {
-    padding: 0.48rem 0.82rem;
-    font-size: 0.8rem;
-    min-height: 2.4rem;
+    padding: 0.4rem 0.72rem;
+    font-size: 0.76rem;
+    min-height: 2.15rem;
   }
 
   /*
