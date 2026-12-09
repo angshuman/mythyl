@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { IndiaMark } from "@/components/IndiaMark";
+import { LandingFilm } from "@/components/LandingFilm";
 import { MythylMark } from "@/components/MythylMark";
 import { RajMark } from "@/components/RajMark";
 import { StatesMark } from "@/components/StatesMark";
@@ -37,43 +38,46 @@ export default async function Home() {
         <MythylMark className="landing-mark" />
       </section>
 
-      <section className="gallery" aria-label="Works">
-        {GALLERY.map((piece) => (
-          <PieceCard
-            key={piece.id}
-            piece={piece}
-            stats={
-              piece.id === "conflicts"
-                ? [
-                    { value: conflicts.length, label: "campaigns" },
-                    { value: northeast, label: "in the Northeast" },
-                  ]
-                : piece.id === "raj"
+      <div className="landing-body">
+        <section className="gallery" aria-label="Works">
+          {GALLERY.map((piece) => (
+            <PieceCard
+              key={piece.id}
+              piece={piece}
+              stats={
+                piece.id === "conflicts"
                   ? [
-                      { value: raj.length, label: "campaigns" },
-                      { value: days, label: "days" },
+                      { value: conflicts.length, label: "campaigns" },
+                      { value: northeast, label: "in the Northeast" },
                     ]
-                  : piece.id === "states"
+                  : piece.id === "raj"
                     ? [
-                        { value: STATES.length, label: "states and territories" },
-                        { value: EVENTS.length, label: "events" },
+                        { value: raj.length, label: "campaigns" },
+                        { value: days, label: "days" },
                       ]
-                    : piece.id === "works"
+                    : piece.id === "states"
                       ? [
-                          { value: PROJECTS.length, label: "projects" },
-                          { value: PROJECTS.filter((row) => row.scale === "landmark").length, label: "landmarks" },
+                          { value: STATES.length, label: "states and territories" },
+                          { value: EVENTS.length, label: "events" },
                         ]
-                      : piece.id === "crops"
+                      : piece.id === "works"
                         ? [
-                            { value: CROPS.length, label: "crops" },
-                            { value: districtCount(), label: "districts" },
-                            { value: AG_YEARS.length, label: "ag years" },
+                            { value: PROJECTS.length, label: "projects" },
+                            { value: PROJECTS.filter((row) => row.scale === "landmark").length, label: "landmarks" },
                           ]
-                        : []
-            }
-          />
-        ))}
-      </section>
+                        : piece.id === "crops"
+                          ? [
+                              { value: CROPS.length, label: "crops" },
+                              { value: districtCount(), label: "districts" },
+                              { value: AG_YEARS.length, label: "ag years" },
+                            ]
+                          : []
+              }
+            />
+          ))}
+        </section>
+        <LandingFilm />
+      </div>
     </main>
   );
 }
