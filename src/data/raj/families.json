@@ -12,6 +12,12 @@
     "hint": "Doctrine of Lapse and annexation by treaty"
   },
   {
+    "id": "extraction",
+    "label": "Resources",
+    "color": "#8a5a32",
+    "hint": "Land, opium, salt, tea, minerals, jute, cotton, and wartime grain — the motive to exploit India"
+  },
+  {
     "id": "revolt",
     "label": "1857",
     "color": "#b54a3a",

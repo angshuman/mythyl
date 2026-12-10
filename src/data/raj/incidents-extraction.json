@@ -1,0 +1,544 @@
+[
+  {
+    "id": "cornwallis-settlement-1793",
+    "conflictId": "permanent-settlement-1793",
+    "name": "Regulation I, Permanent Settlement",
+    "kind": "other",
+    "time": {
+      "year": 1793,
+      "precision": "day",
+      "month": 3,
+      "day": 22
+    },
+    "place": {
+      "name": "Fort William, Calcutta",
+      "longitude": 88.3426,
+      "latitude": 22.5547,
+      "precision": "building",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal"
+      }
+    },
+    "summary": "Cornwallis issued Regulation I, making the Bengal land revenue perpetual. The figure was the 1789–90 assessment, about Rs 2.68 crore. Zamindars who defaulted lost the estate.",
+    "sides": [
+      {
+        "label": "East India Company",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "eic"
+      },
+      {
+        "label": "Zamindars and cultivators of Bengal, Bihar, and Orissa",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Encyclopaedia Britannica",
+        "headline": "Permanent Settlement",
+        "excerpt": "The 1793 settlement made zamindars proprietors of the land they had collected from, at a revenue fixed in perpetuity.",
+        "stance": "independent",
+        "url": "https://www.britannica.com/topic/Permanent-Settlement"
+      },
+      {
+        "outlet": "Romesh Chunder Dutt, India in the Victorian Age",
+        "headline": "Land revenue as the first charge",
+        "year": 1904,
+        "excerpt": "Dutt treats the Bengal settlement as the fiscal foundation of Company government, and later of the drain.",
+        "stance": "independent",
+        "url": "https://archive.org/details/indiainvictoria00duttgoog"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "opium-monopoly-1773",
+    "conflictId": "opium-bengal",
+    "name": "Bengal opium monopoly",
+    "kind": "other",
+    "time": {
+      "year": 1773,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Patna",
+      "longitude": 85.1376,
+      "latitude": 25.5941,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Bihar"
+      }
+    },
+    "summary": "The Company made itself the sole legal buyer of Bengal opium. Cultivators at Patna and later Benares delivered to the agency. The chests went to China through country traders.",
+    "sides": [
+      {
+        "label": "East India Company",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "eic"
+      },
+      {
+        "label": "Poppy cultivators",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "opium-cultivators"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Encyclopaedia Britannica",
+        "headline": "Opium trade",
+        "excerpt": "By 1773 the British had become the leading suppliers of the Chinese market, with a monopoly on opium cultivation in Bengal.",
+        "stance": "independent",
+        "url": "https://www.britannica.com/topic/opium-trade"
+      },
+      {
+        "outlet": "John F. Richards, Indian Economic and Social History Review",
+        "headline": "The opium industry in British India",
+        "year": 2002,
+        "excerpt": "Opium was, for more than a hundred years, the main commodity exported from India to China, and the second revenue of the Indian empire after land.",
+        "stance": "independent",
+        "url": "https://doi.org/10.1177/001946460203900203"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hastings-salt-1780",
+    "conflictId": "salt-agency-1780",
+    "name": "Hastings salt agencies",
+    "kind": "other",
+    "time": {
+      "year": 1780,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Contai salt tracts",
+      "longitude": 87.75,
+      "latitude": 21.78,
+      "precision": "district",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal"
+      }
+    },
+    "summary": "After farming failed, Hastings put the Bengal salt works under agencies. Malangis sold to the agent at a fixed price. The revenue in 1781–82 was about Rs 29.6 lakh.",
+    "sides": [
+      {
+        "label": "East India Company",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "eic"
+      },
+      {
+        "label": "Malangis",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "malangis"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Wikipedia, History of the salt tax in British India",
+        "headline": "Hastings agencies, 1780",
+        "excerpt": "The new system was a success: salt revenue 2,960,130 rupees in 1781–82 and 6,257,750 rupees in 1784–85.",
+        "stance": "independent",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_salt_tax_in_British_India"
+      },
+      {
+        "outlet": "South Asia journal",
+        "headline": "The Ungrudging Indian",
+        "year": 2023,
+        "excerpt": "Salt was the largest of the colonial monopolies, used as a cash reserve, and still a noticeable share of tax into the 1930s.",
+        "stance": "independent",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/00856401.2023.2245235"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "assam-company-1839",
+    "conflictId": "assam-tea",
+    "name": "Assam Company formed",
+    "kind": "other",
+    "time": {
+      "year": 1839,
+      "precision": "day",
+      "month": 2,
+      "day": 12
+    },
+    "place": {
+      "name": "Nazira",
+      "longitude": 94.736,
+      "latitude": 26.915,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Assam"
+      }
+    },
+    "summary": "A provisional committee met in London on 12 February 1839, a month after eight chests of Assam tea were sold at Mincing Lane. The Company took waste-land grants and planted at Nazira and in the Sibsagar district. The gardens, not the London room, are the place on this map.",
+    "sides": [
+      {
+        "label": "Assam Company",
+        "role": "attacker",
+        "kind": "foreign-forces",
+        "actorId": "assam-company"
+      },
+      {
+        "label": "East India Company",
+        "role": "unclear",
+        "kind": "state-forces",
+        "actorId": "eic"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "H. A. Antrobus, History of the Assam Company",
+        "headline": "Formation, 12 February 1839",
+        "year": 1957,
+        "excerpt": "The first meeting was at 6 Great Winchester Street, London, on 12 February 1839. Operations in Assam were run from Nazira.",
+        "stance": "independent",
+        "url": "https://archive.org/details/dli.pahar.3096"
+      },
+      {
+        "outlet": "Mint Lounge",
+        "headline": "The origin of India's tea story",
+        "year": 2023,
+        "excerpt": "The Assam Tea Company was formed in 1839; Maniram Dewan planted for it before opening his own gardens.",
+        "stance": "independent",
+        "url": "https://www.livemint.com/mint-lounge/food/the-origin-of-india-s-tea-story-111675482318793.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "taylor-kgf-1880",
+    "conflictId": "kolar-gold",
+    "name": "John Taylor and Sons at Kolar",
+    "kind": "other",
+    "time": {
+      "year": 1880,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Kolar Gold Fields",
+      "longitude": 78.271,
+      "latitude": 12.962,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Karnataka"
+      }
+    },
+    "summary": "The Mysore Mine Company hired John Taylor and Sons. The firm consolidated the Kolar leases. Champion Lode was found in 1885. Peak output came in 1905.",
+    "sides": [
+      {
+        "label": "John Taylor and Sons",
+        "role": "attacker",
+        "kind": "foreign-forces",
+        "actorId": "john-taylor-sons"
+      },
+      {
+        "label": "Mine labour at Kolar",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Sahapedia",
+        "headline": "In Search of Gold",
+        "excerpt": "In 1880, John Taylor & Sons laid down the foundations for mining operations in KGF. Peak production was in 1905 when 5,56,527 ounces of gold was produced. By 1943, 583 tonnes of gold was produced from the beginning of the operations.",
+        "stance": "independent",
+        "url": "https://www.sahapedia.org/search-gold-1"
+      },
+      {
+        "outlet": "Mint Lounge",
+        "headline": "How an Irish soldier’s dreams of gold shook a Karnataka town",
+        "year": 2021,
+        "excerpt": "In 1880, The Mysore Mine Company hired the British engineering firm, John Taylor and Sons.",
+        "stance": "independent",
+        "url": "https://www.livemint.com/mint-lounge/ideas/how-an-irish-soldier-s-dreams-of-gold-shook-a-karnataka-town-111614737713181.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "heatly-raniganj-1774",
+    "conflictId": "raniganj-jharia-coal",
+    "name": "Heatly and Sumner coal licence",
+    "kind": "other",
+    "time": {
+      "year": 1774,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Raniganj coalfield",
+      "longitude": 87.115,
+      "latitude": 23.629,
+      "precision": "district",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal"
+      }
+    },
+    "summary": "Warren Hastings licensed John Sumner and Suetonius Grant Heatly to work coal near Ethora in the Raniganj field. Commercial mining in India is dated from this grant.",
+    "sides": [
+      {
+        "label": "East India Company",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "eic"
+      },
+      {
+        "label": "Coal labour of Raniganj",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Wikipedia",
+        "headline": "Raniganj Coalfield",
+        "excerpt": "In 1774, John Sumner and Suetonius Grant Heatly of the British East India Company found coal near Ethora.",
+        "stance": "independent",
+        "url": "https://en.wikipedia.org/wiki/Raniganj_Coalfield"
+      },
+      {
+        "outlet": "Bengal District Gazetteers: Manbhum",
+        "headline": "Heatly and Sumner, 1774",
+        "excerpt": "Heatly, collector of Chota Nagpur, and John Sumner obtained from Warren Hastings a licence to work coal mines in Pachete and Birbhum.",
+        "stance": "independent",
+        "url": "https://archive.org/details/dli.ministry.07404"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "acland-rishra-1855",
+    "conflictId": "bengal-jute",
+    "name": "Acland Mill, Rishra",
+    "kind": "other",
+    "time": {
+      "year": 1855,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Rishra",
+      "longitude": 88.347,
+      "latitude": 22.725,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal"
+      }
+    },
+    "summary": "George Acland, with Babu Bysumber Sen and Dundee machinery, opened the first jute mill in India at Rishra on the Hooghly. Outturn in the first years was about 8 tons of yarn a day.",
+    "sides": [
+      {
+        "label": "East India Company",
+        "role": "unclear",
+        "kind": "state-forces",
+        "actorId": "eic"
+      },
+      {
+        "label": "Jute cultivators of Bengal",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "jute-cultivators"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Wikipedia",
+        "headline": "Acland Mill",
+        "excerpt": "The mill was established in 1855 by British entrepreneur George Acland and Bengali financier Babu Bysumber Sen in Rishra.",
+        "stance": "independent",
+        "url": "https://en.wikipedia.org/wiki/Acland_Mill"
+      },
+      {
+        "outlet": "The Indian Year Book",
+        "headline": "First jute mill at Rishra, 1855",
+        "year": 1922,
+        "excerpt": "The first jute mill in Bengal was started at Rishra in 1855, and the first power-loom was introduced in 1859. The original outturn was 8 tons per day.",
+        "stance": "independent",
+        "url": "https://archive.org/details/in.ernet.dli.2015.86196"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cotton-share-1862",
+    "conflictId": "cotton-lancashire",
+    "name": "India supplies 71 per cent of British cotton",
+    "kind": "other",
+    "time": {
+      "year": 1862,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Bombay",
+      "longitude": 72.835,
+      "latitude": 18.932,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Maharashtra"
+      }
+    },
+    "summary": "In 1862, with American cotton cut off, India supplied 71 per cent of Britain’s raw cotton imports by bale, against 12 per cent in 1860. The fibre left Bombay; the cultivator in Berar and the Deccan was paid through brokers.",
+    "sides": [
+      {
+        "label": "British Crown",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "Cotton cultivators",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "cotton-cultivators"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "A Hundred Years of Indian Cotton",
+        "headline": "British imports of raw cotton, 1860–62",
+        "excerpt": "In 1860 America accounted for 82.4 per cent of Britain’s raw cotton imports and India 12.25 per cent. In 1862 America’s share was 7 per cent and India’s 71 per cent.",
+        "stance": "independent",
+        "url": "https://archive.org/details/in.ernet.dli.2015.65936"
+      },
+      {
+        "outlet": "The Cambridge Economic History of India, Vol. 2",
+        "headline": "Cotton piece-goods imports",
+        "year": 1983,
+        "excerpt": "Imports of cotton piece-goods reached about 2,000 million yards by 1890–91 and 3,000 million yards in 1912–13.",
+        "stance": "independent",
+        "url": "https://archive.org/details/TheCambridgeEconomicHistoryOfIndiaVol.2C.1751C.1970KumarDharmaAndDesaiMeghnadEds"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "wheat-commission-1917",
+    "conflictId": "punjab-wheat",
+    "name": "Wheat Commissioner, 1917–18",
+    "kind": "other",
+    "time": {
+      "year": 1917,
+      "precision": "year"
+    },
+    "place": {
+      "name": "Lyallpur",
+      "longitude": 73.135,
+      "latitude": 31.418,
+      "precision": "city",
+      "admin": {
+        "country": "Pakistan",
+        "state": "Punjab"
+      }
+    },
+    "summary": "The 1917 wheat harvest was the best on record. Exclusive of military account, India exported 1.5 million tons of wheat. The Wheat Commissioner bought about 1.6 million tons for the Royal Commission on Wheat Supplies in 1917–18. Rice exports were 1.9 million tons.",
+    "sides": [
+      {
+        "label": "British Crown",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "Punjab wheat cultivators",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "India in 1917–18",
+        "headline": "Wheat and rice exported in the war year",
+        "year": 1918,
+        "excerpt": "The wheat harvest of 1917 was the best on record, and, exclusive of wheat exported on military account, exports were 1.5 million tons. The total amount of wheat bought for export on behalf of the Royal Commission during 1917–18 was some 1.6 million tons. Rice exported amounted to 1.9 million tons.",
+        "stance": "state",
+        "url": "https://archive.org/details/IndiaIn191718"
+      },
+      {
+        "outlet": "Gazette of India",
+        "headline": "Wheat exports, 1914–15",
+        "year": 1916,
+        "excerpt": "Of the total exports from India in the twelve months April 1914 to March 1915, amounting to 706,000 tons, the quantity shipped on account of Government to the United Kingdom was 528,533 tons, to which must be added 95,440 tons shipped on private account.",
+        "stance": "state",
+        "url": "https://archive.org/details/in.ernet.dli.2015.40412"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rice-denial-1942",
+    "conflictId": "wartime-rice-1942",
+    "name": "Denial of rice, 1942",
+    "kind": "other",
+    "time": {
+      "year": 1942,
+      "precision": "month",
+      "month": 4
+    },
+    "place": {
+      "name": "Midnapore",
+      "longitude": 87.319,
+      "latitude": 22.425,
+      "precision": "district",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal"
+      }
+    },
+    "summary": "From April 1942 government agents bought rice and paddy in Bakarganj, Midnapore, and Khulna to deny stocks to a Japanese landing. The Famine Inquiry Commission put the quantity bought at not more than 40,000 tons. In the first seven months of 1942 Bengal exported 319,000 tons of rice.",
+    "sides": [
+      {
+        "label": "British Crown",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "Bengal rice cultivators",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Famine Inquiry Commission",
+        "headline": "Denial of rice and the 1942 export",
+        "year": 1945,
+        "excerpt": "The quantity bought was not large—it did not exceed 40,000 tons. In the first seven months of 1942 exports increased from 136,000 tons in 1941 to 319,000 tons. A net import of 296,000 tons in 1941 was changed into a net export of 185,000 tons in 1942.",
+        "stance": "state",
+        "url": "https://archive.org/details/in.ernet.dli.2015.206311"
+      },
+      {
+        "outlet": "The Guardian",
+        "headline": "Churchill's policies contributed to 1943 Bengal famine",
+        "year": 2019,
+        "excerpt": "Mukerjee has presented evidence the cabinet was warned that the exhaustive use of Indian resources for the war effort could result in famine, but it opted to continue exporting rice from India to elsewhere in the empire.",
+        "stance": "independent",
+        "url": "https://www.theguardian.com/world/2019/mar/29/winston-churchill-policies-contributed-to-1943-bengal-famine-study"
+      }
+    ],
+    "confidence": "high"
+  }
+]

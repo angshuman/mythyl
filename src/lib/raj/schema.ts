@@ -42,6 +42,7 @@ export type IdentityDimension =
 export type ConflictFamily =
   | "conquest"
   | "annexation"
+  | "extraction"
   | "revolt"
   | "tribal"
   | "peasant"
@@ -68,6 +69,7 @@ export type FamilyGroupDef = {
 export type ConflictType =
   | "colonial-war"
   | "annexation"
+  | "extraction"
   | "peasant-rising"
   | "tribal-rising"
   | "mutiny"
@@ -87,6 +89,9 @@ export type ResourceStake =
   | "oil-gas"
   | "opium"
   | "tea"
+  | "cotton"
+  | "jute"
+  | "grain"
   | "grazing"
   | "trade-route"
   | "border"
@@ -197,6 +202,22 @@ export type Harm = {
   sexualViolenceReported?: boolean;
   infrastructure?: string;
   note?: string;
+};
+
+/** Present-day dollar equivalent of a named historic take, not a drain total. */
+export type TakePeriod = "year" | "span" | "lifetime";
+export type TakeUnit = "cpi" | "bullion";
+
+export type Take = {
+  todayUsdMin?: number;
+  todayUsdMax?: number;
+  todayUsdBest?: number;
+  asOfYear: number;
+  period: TakePeriod;
+  unit: TakeUnit;
+  note: string;
+  sources: SourceRef[];
+  contested: boolean;
 };
 
 export type AdminRef = {
@@ -393,6 +414,7 @@ export type Conflict = {
   peoples: PeopleRef[];
   legalRegimes?: LegalRegime[];
   harm?: Harm;
+  take?: Take;
   relations?: Relation[];
   historiography?: HistoriographyNote[];
   sources: SourceRef[];

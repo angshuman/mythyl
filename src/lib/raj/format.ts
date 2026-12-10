@@ -5,6 +5,7 @@ import {
   type FuzzyDate,
   type Incident,
   type IncidentSide,
+  type Take,
 } from "./schema";
 
 function fmt(n: number): string {
@@ -77,4 +78,64 @@ export function formatKilledEstimate(killed: Estimate): string {
     return `${killed.min.toLocaleString("en-IN")}+ killed${contested}`;
   }
   return killed.contested ? "deaths contested" : "deaths uncounted";
+}
+
+function scaleDigits(value: number): number {
+  const rounded = Math.round(value * 10) / 10;
+  return Math.abs(rounded - Math.round(rounded)) < 1e-6 ? 0 : 1;
+}
+
+function formatUsdCompact(n: number): string {
+  const abs = Math.abs(n);
+  if (abs >= 1e12) {
+    const t = n / 1e12;
+    return `$${t.toFixed(scaleDigits(t))} trillion`;
+  }
+  if (abs >= 1e9) {
+    const b = n / 1e9;
+    return `$${b.toFixed(scaleDigits(b))} billion`;
+  }
+  if (abs >= 1e6) {
+    return `$${Math.round(n / 1e6)} million`;
+  }
+  return `$${n.toLocaleString("en-US")}`;
+}
+
+function formatUsdRange(min: number, max: number): string {
+  const minAbs = Math.abs(min);
+  const maxAbs = Math.abs(max);
+  if (minAbs >= 1e9 && maxAbs >= 1e9 && minAbs < 1e12 && maxAbs < 1e12) {
+    const a = min / 1e9;
+    const b = max / 1e9;
+    return `$${a.toFixed(scaleDigits(a))}–${b.toFixed(scaleDigits(b))} billion`;
+  }
+  if (minAbs >= 1e6 && maxAbs >= 1e6 && minAbs < 1e9 && maxAbs < 1e9) {
+    return `$${Math.round(min / 1e6)}–${Math.round(max / 1e6)} million`;
+  }
+  return `${formatUsdCompact(min)}–${formatUsdCompact(max)}`;
+}
+
+function takeAmount(take: Take): string | null {
+  if (take.todayUsdMin != null && take.todayUsdMax != null && take.todayUsdMin !== take.todayUsdMax) {
+    return formatUsdRange(take.todayUsdMin, take.todayUsdMax);
+  }
+  const n = take.todayUsdBest ?? take.todayUsdMin ?? take.todayUsdMax;
+  if (n == null) return null;
+  return `about ${formatUsdCompact(n)}`;
+}
+
+export function formatTake(take: Take): string {
+  const amount = takeAmount(take);
+  if (!amount) return take.note;
+  const period = take.period === "year" ? " a year" : "";
+  const unit = take.unit === "bullion" ? `${take.asOfYear} bullion` : `${take.asOfYear} $`;
+  const contested = take.contested ? " · figures contested" : "";
+  return `${amount}${period} · ${unit}${contested}`;
+}
+
+export function formatTakeShort(take: Take): string {
+  const amount = takeAmount(take);
+  if (!amount) return "";
+  const period = take.period === "year" ? " a year" : "";
+  return `${amount}${period}`;
 }

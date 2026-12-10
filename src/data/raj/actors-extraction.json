@@ -1,0 +1,73 @@
+[
+  {
+    "id": "assam-company",
+    "name": "Assam Company",
+    "aliases": [
+      "Assam Tea Company"
+    ],
+    "kind": "corporation",
+    "active": {
+      "start": {
+        "year": 1839,
+        "precision": "day",
+        "month": 2,
+        "day": 12
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "opium-cultivators",
+    "name": "Bengal and Bihar opium cultivators",
+    "aliases": [
+      "poppy ryots"
+    ],
+    "kind": "caste-group"
+  },
+  {
+    "id": "malangis",
+    "name": "Malangis",
+    "aliases": [
+      "salt workers"
+    ],
+    "kind": "caste-group"
+  },
+  {
+    "id": "john-taylor-sons",
+    "name": "John Taylor and Sons",
+    "aliases": [
+      "John Taylor & Sons",
+      "Mysore Gold Mining Company"
+    ],
+    "kind": "corporation",
+    "active": {
+      "start": {
+        "year": 1880,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1956,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "jute-cultivators",
+    "name": "Bengal jute cultivators",
+    "aliases": [
+      "jute ryots"
+    ],
+    "kind": "caste-group"
+  },
+  {
+    "id": "cotton-cultivators",
+    "name": "Berar and Deccan cotton cultivators",
+    "aliases": [
+      "cotton ryots"
+    ],
+    "kind": "caste-group"
+  }
+]

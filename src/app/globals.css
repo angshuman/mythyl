@@ -1979,6 +1979,11 @@ a {
   white-space: nowrap;
 }
 
+.essay-list span.essay-list-money {
+  white-space: normal;
+  text-align: right;
+}
+
 .model-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));

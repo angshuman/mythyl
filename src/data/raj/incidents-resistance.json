@@ -1,0 +1,954 @@
+[
+  {
+    "id": "mavila-thodu-1805",
+    "conflictId": "pazhassi-1793",
+    "name": "Death of Pazhassi Raja",
+    "kind": "clash",
+    "time": {
+      "year": 1805,
+      "precision": "day",
+      "month": 11,
+      "day": 30
+    },
+    "place": {
+      "name": "Mavila Thodu, Pulpally",
+      "longitude": 76.17,
+      "latitude": 11.8,
+      "precision": "village",
+      "admin": {
+        "country": "India",
+        "state": "Kerala",
+        "district": "Wayanad"
+      }
+    },
+    "summary": "Thomas Harvey Baber’s kolkars found the Raja’s camp by a stream on the Kerala–Karnataka edge. In a short fight he was killed. The Hindu’s children’s page dates the death 30 November 1805. The Company cremated the body.",
+    "sides": [
+      {
+        "label": "Company kolkars under T. H. Baber",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "eic"
+      },
+      {
+        "label": "Pazhassi Raja and retainers",
+        "role": "defender",
+        "kind": "insurgent",
+        "actorId": "pazhassi-raja"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "insurgent",
+        "sideLabel": "Pazhassi’s camp",
+        "killedBest": 6,
+        "contested": true,
+        "claimedBy": "The Hindu, following the local timeline",
+        "note": "Six rebels including the Raja, as that page states."
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The Hindu",
+        "headline": "Remembering a warrior regent",
+        "excerpt": "On November 30, 1805, Barber's army reached there and in the short fight that followed six rebels were killed and one of them was Pazhassi Raja.",
+        "stance": "independent",
+        "url": "https://www.thehindu.com/features/kids/remembering-a-warrior-regent/article2567368.ece",
+        "year": 2011
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "kundara-1809",
+    "conflictId": "velu-thampi-1809",
+    "name": "Kundara Proclamation",
+    "kind": "other",
+    "time": {
+      "year": 1809,
+      "precision": "day",
+      "month": 1,
+      "day": 11
+    },
+    "place": {
+      "name": "Kundara",
+      "longitude": 76.678,
+      "latitude": 8.959,
+      "precision": "village",
+      "admin": {
+        "country": "India",
+        "state": "Kerala",
+        "district": "Kollam"
+      }
+    },
+    "summary": "Velu Thampi issued a proclamation at Kundara calling Travancore to throw out the Company. The date in the Malayalam calendar is 1 Makaram 984, read here as 11 January 1809. The subsequent assault on the Quilon garrison failed.",
+    "sides": [
+      {
+        "label": "Velu Thampi",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "velu-thampi"
+      },
+      {
+        "label": "East India Company garrison",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "eic"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Internet Archive",
+        "headline": "Kundara Declaration by Veluthampi Dalava",
+        "excerpt": "Declaration by Veluthampi Dalava to free Travancore Kingdom from the British Empire.",
+        "stance": "independent",
+        "url": "https://archive.org/details/kundara-declaration",
+        "year": 2014
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "kittur-23-oct-1824",
+    "conflictId": "kittur-1824",
+    "name": "Thackeray killed at Kittur",
+    "kind": "clash",
+    "time": {
+      "year": 1824,
+      "precision": "day",
+      "month": 10,
+      "day": 23
+    },
+    "place": {
+      "name": "Kittur fort",
+      "longitude": 74.788,
+      "latitude": 15.593,
+      "precision": "village",
+      "admin": {
+        "country": "India",
+        "state": "Karnataka",
+        "district": "Belagavi"
+      }
+    },
+    "summary": "St John Thackeray, collector and political agent at Dharwad, was shot while approaching the fort. Two British officers were taken. The Indian Express, following Queeny Pradhan, records a ball in the groin. The first assault failed. The second, in December, did not.",
+    "sides": [
+      {
+        "label": "Kittur forces under Rani Chennamma",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "rani-chennamma"
+      },
+      {
+        "label": "Company column under Thackeray",
+        "role": "defender",
+        "kind": "state-forces",
+        "actorId": "eic"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Indian Express",
+        "headline": "Story of Rani Chennamma, Kittur queen who stood up to the British",
+        "excerpt": "The official British records only state that John Thackeray was killed by the ‘rebels’ on 23 October 1824. Thackeray came out of his tent, and while moving towards the fort, he was shot, ‘receiving a ball in his groin’.",
+        "stance": "independent",
+        "url": "https://indianexpress.com/article/explained/explained-history/rani-chennamma-kittur-10324770",
+        "year": 2025
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hardinge-bomb-1912",
+    "conflictId": "delhi-conspiracy-1912",
+    "name": "Bomb at Chandni Chowk",
+    "kind": "bombing",
+    "time": {
+      "year": 1912,
+      "precision": "day",
+      "month": 12,
+      "day": 23
+    },
+    "place": {
+      "name": "Chandni Chowk",
+      "longitude": 77.231,
+      "latitude": 28.656,
+      "precision": "building",
+      "admin": {
+        "country": "India",
+        "state": "Delhi"
+      }
+    },
+    "summary": "A homemade bomb was thrown into Viceroy Hardinge’s howdah during the state entry. Hardinge was wounded. The attendant holding the parasol was killed. Lady Hardinge was unhurt.",
+    "sides": [
+      {
+        "label": "Revolutionaries organised by Rash Behari Bose",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "rashbehari-bose"
+      },
+      {
+        "label": "Viceroy Hardinge’s procession",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "state-forces",
+        "sideLabel": "howdah attendant",
+        "killedBest": 1,
+        "contested": false,
+        "claimedBy": "The Telegraph, 2024"
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The Telegraph",
+        "headline": "Yesterdate: 23 December 1912",
+        "excerpt": "A homemade bomb was hurled at Lord Hardinge and his wife when they were making their way through Chandni Chowk on elephant back. The Viceroy was injured. The servant riding behind Lord Hardinge died.",
+        "stance": "independent",
+        "url": "https://bengalinfo.com/newsdetail.php?newsid=351693",
+        "year": 2024
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "besant-internment-1917",
+    "conflictId": "home-rule-1916",
+    "name": "Internment of Annie Besant",
+    "kind": "other",
+    "time": {
+      "year": 1917,
+      "precision": "day",
+      "month": 6,
+      "day": 16
+    },
+    "place": {
+      "name": "Madras",
+      "longitude": 80.27,
+      "latitude": 13.083,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Tamil Nadu",
+        "district": "Chennai"
+      }
+    },
+    "summary": "Orders under the Defence of India Rules forbade Besant, Arundale, and Wadia to speak or publish and required them to leave Madras for one of six specified areas. In the Commons on 26 June, Austen Chamberlain said Madras had acted on its own responsibility and that he approved.",
+    "sides": [
+      {
+        "label": "Government of Madras",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "Annie Besant",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "annie-besant"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Hansard",
+        "headline": "INDIA (MRS. BESANT)",
+        "excerpt": "The Madras Government have prohibited Mrs. Annie Besant from publishing and from speaking in public, and have required her to take up her residence and reside within any one of six specified areas.",
+        "stance": "state",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1917/jun/26/india-mrs-besant",
+        "year": 1917
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "nadiad-1918",
+    "conflictId": "kheda-1918",
+    "name": "Nadiad pledge",
+    "kind": "other",
+    "time": {
+      "year": 1918,
+      "precision": "day",
+      "month": 3,
+      "day": 22
+    },
+    "place": {
+      "name": "Nadiad",
+      "longitude": 72.862,
+      "latitude": 22.692,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Gujarat",
+        "district": "Kheda"
+      }
+    },
+    "summary": "At Nadiad Gandhi asked volunteers to pledge not to pay the year’s assessment, in whole or in part. Britannica places Patel with him in Kheda that spring. The government later collected only from those who could pay.",
+    "sides": [
+      {
+        "label": "Kheda satyagrahis",
+        "role": "attacker",
+        "kind": "civilian",
+        "actorId": "gandhi"
+      },
+      {
+        "label": "Bombay revenue administration",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Encyclopaedia Britannica",
+        "headline": "Satyagraha",
+        "excerpt": "The Kheda Satyagraha (1918) was a nonviolent protest led by Mahatma Gandhi and Vallabhbhai Patel in Gujarat’s Kheda district. It opposed the British government’s demand for full land taxes despite famine and crop failure.",
+        "stance": "independent",
+        "url": "https://www.britannica.com/topic/satyagraha-philosophy"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "bardoli-12-feb-1928",
+    "conflictId": "bardoli-1928",
+    "name": "Bardoli resolves not to pay",
+    "kind": "other",
+    "time": {
+      "year": 1928,
+      "precision": "day",
+      "month": 2,
+      "day": 12
+    },
+    "place": {
+      "name": "Bardoli",
+      "longitude": 73.111,
+      "latitude": 21.123,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Gujarat",
+        "district": "Surat"
+      }
+    },
+    "summary": "After the Bombay government refused an inquiry, the taluka adopted a resolution: no enhanced assessment until an impartial tribunal sat. Patel had taken the chair in early February. Attachments of land and cattle followed.",
+    "sides": [
+      {
+        "label": "Bardoli satyagrahis under Patel",
+        "role": "attacker",
+        "kind": "civilian",
+        "actorId": "vallabhbhai-patel"
+      },
+      {
+        "label": "Government of Bombay",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Global Nonviolent Action Database",
+        "headline": "Bardoli peasants campaign against the Government of Bombay, 1928",
+        "excerpt": "The peasants adopted a resolution (12 February 1928) setting forth the demand for an inquiry and the refusal to pay the assessment until the government either accepted the amount of the old assessment as full payment or until an impartial tribunal was appointed.",
+        "stance": "independent",
+        "url": "https://nvdatabase.swarthmore.edu/content/bardoli-peasants-campaign-against-government-bombay-1928"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "lahore-lathi-1928",
+    "conflictId": "simon-1928",
+    "name": "Lajpat Rai lathi-charged, Lahore",
+    "kind": "clash",
+    "time": {
+      "year": 1928,
+      "precision": "day",
+      "month": 10,
+      "day": 30
+    },
+    "place": {
+      "name": "Lahore",
+      "longitude": 74.31,
+      "latitude": 31.588,
+      "precision": "city",
+      "admin": {
+        "country": "Pakistan",
+        "state": "Punjab"
+      }
+    },
+    "summary": "Rai led a silent march against the Simon Commission. Police under James Scott beat the crowd. He died on 17 November. Britannica records the assault and the death; the causal link was denied in Parliament and is still argued.",
+    "sides": [
+      {
+        "label": "Lahore police under James Scott",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "Lala Lajpat Rai and marchers",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "lala-lajpat-rai"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "civilian",
+        "sideLabel": "Lala Lajpat Rai",
+        "killedBest": 1,
+        "contested": true,
+        "claimedBy": "Nationalist accounts; cause denied by the British government",
+        "note": "Death on 17 November 1928. Whether the blows of 30 October caused it is contested."
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "Encyclopaedia Britannica",
+        "headline": "Lala Lajpat Rai",
+        "excerpt": "Shortly thereafter he died, after being attacked by police during a demonstration in Lahore.",
+        "stance": "independent",
+        "url": "https://www.britannica.com/biography/Lala-Lajpat-Rai"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "writers-8-dec-1930",
+    "conflictId": "writers-building-1930",
+    "name": "Simpson shot in Writers’ Building",
+    "kind": "assassination",
+    "time": {
+      "year": 1930,
+      "precision": "day",
+      "month": 12,
+      "day": 8
+    },
+    "place": {
+      "name": "Writers’ Building",
+      "longitude": 88.346,
+      "latitude": 22.573,
+      "precision": "building",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal",
+        "district": "Kolkata"
+      }
+    },
+    "summary": "Benoy, Badal, and Dinesh entered the secretariat and shot Lt Col N. S. Simpson. Police returned fire in the corridors. Badal died by cyanide that day. Benoy died on 13 December. Dinesh was hanged the next July.",
+    "sides": [
+      {
+        "label": "Bengal Volunteers",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "bengal-volunteers"
+      },
+      {
+        "label": "Lt Col N. S. Simpson and Calcutta Police",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "state-forces",
+        "sideLabel": "Lt Col N. S. Simpson",
+        "killedBest": 1,
+        "contested": false,
+        "claimedBy": "The Telegraph"
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The Telegraph",
+        "headline": "Yesterdate: 8 December 1930",
+        "excerpt": "On this day Badal Gupta, Dinesh Gupta and Benoy Basu entered Writers’ Building and shot dead Lt Col N.S. Simpson, inspector-general of prisons.",
+        "stance": "independent",
+        "url": "https://www.telegraphindia.com/my-kolkata/news/yesterdate-this-day-from-kolkatas-past-december-8-1930/cid/1902582",
+        "year": 2022
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "red-fort-5-nov-1945",
+    "conflictId": "ina-trials-1945",
+    "name": "First INA court-martial opens",
+    "kind": "other",
+    "time": {
+      "year": 1945,
+      "precision": "day",
+      "month": 11,
+      "day": 5
+    },
+    "place": {
+      "name": "Red Fort",
+      "longitude": 77.241,
+      "latitude": 28.656,
+      "precision": "building",
+      "admin": {
+        "country": "India",
+        "state": "Delhi"
+      }
+    },
+    "summary": "The joint trial of Shah Nawaz Khan, Prem Sahgal, and Gurbaksh Singh Dhillon opened in the Red Fort. The Hindu dates the court-martial 5 November 1945. Crowds gathered at the walls. The three were convicted at the year’s end; the sentences of transportation were not carried out.",
+    "sides": [
+      {
+        "label": "British Indian Army court-martial",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "INA officers",
+        "role": "target",
+        "kind": "insurgent",
+        "actorId": "ina"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Hindu",
+        "headline": "The trial that progressed rapidly towards Independence",
+        "excerpt": "The historic court martial commenced on November 5, 1945. On trial — charged with waging war against the King-Emperor, murder, and abetment of murder — were Captain Shah Nawaz Khan and Lieutenant Gurbaksh Singh Dhillon of the Punjab Regiment, and Captain P.K. Sahgal of the Baluch Regiment.",
+        "stance": "independent",
+        "url": "https://www.thehindu.com/opinion/lead/the-trial-that-progressed-rapidly-towards-independence/article68525888.ece",
+        "year": 2024
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "punnapra-24-oct-1946",
+    "conflictId": "punnapra-vayalar-1946",
+    "name": "Firing at Punnapra",
+    "kind": "massacre",
+    "time": {
+      "year": 1946,
+      "precision": "day",
+      "month": 10,
+      "day": 24
+    },
+    "place": {
+      "name": "Punnapra",
+      "longitude": 76.338,
+      "latitude": 9.48,
+      "precision": "village",
+      "admin": {
+        "country": "India",
+        "state": "Kerala",
+        "district": "Alappuzha"
+      }
+    },
+    "summary": "A march on the reserve police camp at Punnapra was fired on. The Hindu’s explainer places the first killings in that week and the army’s closing of Vayalar on 27 October. The four-day toll is a range, not a register.",
+    "sides": [
+      {
+        "label": "Travancore police and army",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "travancore"
+      },
+      {
+        "label": "Communist workers’ camps",
+        "role": "target",
+        "kind": "insurgent",
+        "actorId": "cpi"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "mixed",
+        "sideLabel": "Punnapra–Vayalar, 22–27 October",
+        "killedMin": 179,
+        "killedMax": 1000,
+        "contested": true,
+        "claimedBy": "Official 179; later directories 400–500; some histories ~1000"
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The Hindu",
+        "headline": "Punnapra-Vayalar — The blood-red uprising that shaped Kerala’s Left",
+        "excerpt": "When the protesters reached the camp, the officer-in-charge gave the order to open fire. Several demonstrators were shot dead. The officer and five policemen were also killed in the clashes that followed.",
+        "stance": "independent",
+        "url": "https://www.thehindu.com/news/national/kerala/punnapra-vayalar-the-blood-red-uprising-that-shaped-keralas-left-explained/article69845850.ece",
+        "year": 2025
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tebhaga-1946-north",
+    "conflictId": "tebhaga-1946",
+    "name": "Tebhaga in North Bengal",
+    "kind": "clash",
+    "time": {
+      "year": 1946,
+      "precision": "month",
+      "month": 12
+    },
+    "place": {
+      "name": "Rangpur",
+      "longitude": 89.25,
+      "latitude": 25.75,
+      "precision": "region",
+      "admin": {
+        "country": "Bangladesh",
+        "state": "Rangpur"
+      }
+    },
+    "summary": "Sharecroppers, organised by the Kisan Sabha, moved paddy to their own yards and claimed two-thirds. The Indian Express records that police, at the jotedars’ call, struck the agitators, and that by March 1947 the movement had died down. A single death integer is not in that page.",
+    "sides": [
+      {
+        "label": "Kisan Sabha sharecroppers",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "kisan-sabha"
+      },
+      {
+        "label": "Jotedars and Bengal police",
+        "role": "defender",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Indian Express",
+        "headline": "Tebhaga movement to Nandigram",
+        "excerpt": "The protests soon turned violent when the police, at the behest of the jotedars struck down upon the agitators. By March 1947, the movement had gradually died down.",
+        "stance": "independent",
+        "url": "https://indianexpress.com/article/research/tebhaga-movement-to-nandigram-five-agrarian-protest-movements-in-india-4695072/",
+        "year": 2017
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mangal-pandey-1857",
+    "conflictId": "revolt-1857",
+    "name": "Mangal Pandey, Barrackpore",
+    "kind": "mutiny",
+    "time": {
+      "year": 1857,
+      "precision": "day",
+      "month": 3,
+      "day": 29
+    },
+    "place": {
+      "name": "Barrackpore",
+      "longitude": 88.367,
+      "latitude": 22.76,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal",
+        "district": "North 24 Parganas"
+      }
+    },
+    "summary": "Sepoy Mangal Pandey of the 34th Bengal Native Infantry attacked British officers on the parade ground. He was hanged on 8 April. Meerut followed on 10 May. Britannica calls Barrackpore the first major incident of the rebellion.",
+    "sides": [
+      {
+        "label": "Mangal Pandey, 34th BNI",
+        "role": "attacker",
+        "kind": "insurgent"
+      },
+      {
+        "label": "Company officers at Barrackpore",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "eic"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Encyclopaedia Britannica",
+        "headline": "Mangal Pandey",
+        "excerpt": "Mangal Pandey’s attack on British officers on March 29, 1857, was the first major incident of what came to be known as the Indian Rebellion. He was hanged on April 8, 1857.",
+        "stance": "independent",
+        "url": "https://www.britannica.com/biography/Mangal-Pandey"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "saunders-1928",
+    "conflictId": "lahore-conspiracy",
+    "name": "Saunders shot, Lahore",
+    "kind": "assassination",
+    "time": {
+      "year": 1928,
+      "precision": "day",
+      "month": 12,
+      "day": 17
+    },
+    "place": {
+      "name": "Lahore",
+      "longitude": 74.319,
+      "latitude": 31.565,
+      "precision": "city",
+      "admin": {
+        "country": "Pakistan",
+        "state": "Punjab"
+      }
+    },
+    "summary": "Bhagat Singh and Rajguru shot Assistant Superintendent J. P. Saunders. Britannica records that they had intended James Scott, the officer of the 30 October lathi charge, and killed Saunders by mistake. The Lahore conspiracy case followed.",
+    "sides": [
+      {
+        "label": "HSRA group",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "hsra"
+      },
+      {
+        "label": "J. P. Saunders",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "state-forces",
+        "sideLabel": "J. P. Saunders",
+        "killedBest": 1,
+        "contested": false,
+        "claimedBy": "Britannica"
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "Encyclopaedia Britannica",
+        "headline": "Lajpat Rai",
+        "excerpt": "They planned to assassinate James Scott, but instead, Singh and Rajguru mistakenly shot and killed the assistant superintendent of police, John Saunders.",
+        "stance": "independent",
+        "url": "https://www.britannica.com/biography/Lajpat-Rai"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ballia-1942",
+    "conflictId": "quit-india-1942",
+    "name": "Ballia parallel government",
+    "kind": "other",
+    "time": {
+      "year": 1942,
+      "precision": "day",
+      "month": 8,
+      "day": 19
+    },
+    "place": {
+      "name": "Ballia",
+      "longitude": 84.15,
+      "latitude": 25.758,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Uttar Pradesh",
+        "district": "Ballia"
+      }
+    },
+    "summary": "After a march on the district jail, Chittu Pandey and other Congressmen were released. A short-lived parallel administration was declared in Ballia. British control was restored within days. Tamluk and Chimur are already on this campaign; Ballia is the Gangetic counterpart.",
+    "sides": [
+      {
+        "label": "Ballia crowd and Congress workers",
+        "role": "attacker",
+        "kind": "civilian"
+      },
+      {
+        "label": "District administration",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Citizen",
+        "headline": "The Sovereign Republic of Ballia That Stood Up To The British for 7 Days",
+        "excerpt": "The sovereign Republic of Ballia, headed by Chittu Pandey, managed to survive for some seven days before British-led military and police forces managed to regain control.",
+        "stance": "independent",
+        "url": "https://www.thecitizen.in/index.php/en/NewsDetail/index/9/8415/The-Sovereign-Republic-of-Ballia-That-Stood-Up-To-The-British-for-7-Days",
+        "year": 2016
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "assembly-bomb-1929",
+    "conflictId": "lahore-conspiracy",
+    "name": "Central Assembly bombs",
+    "kind": "bombing",
+    "time": {
+      "year": 1929,
+      "precision": "day",
+      "month": 4,
+      "day": 8
+    },
+    "place": {
+      "name": "Central Legislative Assembly, New Delhi",
+      "longitude": 77.208,
+      "latitude": 28.617,
+      "precision": "building",
+      "admin": {
+        "country": "India",
+        "state": "Delhi"
+      }
+    },
+    "summary": "Bhagat Singh and Batukeshwar Dutt threw two low-intensity bombs from the visitors’ gallery of the Central Legislative Assembly, scattered HSRA leaflets, and courted arrest. The Indian Express dates the act 8 April 1929. No death is recorded. The Lahore conspiracy case later swallowed the Assembly case.",
+    "sides": [
+      {
+        "label": "HSRA, Bhagat Singh and Batukeshwar Dutt",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "hsra"
+      },
+      {
+        "label": "Central Legislative Assembly",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "civilian",
+        "sideLabel": "people in the chamber",
+        "contested": false,
+        "claimedBy": "Indian Express, 2023",
+        "note": "Low-intensity bombs. No death is recorded in the reports used here."
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The Indian Express",
+        "headline": "94 years ago, when Bhagat Singh chose to ‘make the deaf hear’ in Parliament",
+        "excerpt": "On April 8, 1929, Bhagat Singh and Batukeshwar Dutt threw feeble bombs and pamphlets in Delhi’s Central Assembly from the visitor’s gallery.",
+        "stance": "independent",
+        "url": "https://indianexpress.com/article/explained/explained-history/bhagat-singh-parliament-bomb-attack-9067123/",
+        "year": 2023
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "kakori-hangings-1927",
+    "conflictId": "kakori-1925",
+    "name": "Kakori hangings",
+    "kind": "execution",
+    "time": {
+      "year": 1927,
+      "precision": "day",
+      "month": 12,
+      "day": 19
+    },
+    "place": {
+      "name": "Gorakhpur District Jail",
+      "longitude": 83.373,
+      "latitude": 26.761,
+      "precision": "building",
+      "admin": {
+        "country": "India",
+        "state": "Uttar Pradesh",
+        "district": "Gorakhpur"
+      }
+    },
+    "summary": "Ram Prasad Bismil was hanged at Gorakhpur on 19 December 1927. The same morning Ashfaqullah Khan was hanged at Faizabad and Thakur Roshan Singh at Allahabad. Rajendra Lahiri had been hanged two days earlier at Gonda. The Hindu records the four deaths together.",
+    "sides": [
+      {
+        "label": "Government of the United Provinces",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      },
+      {
+        "label": "Kakori convicts",
+        "role": "target",
+        "kind": "insurgent"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "insurgent",
+        "sideLabel": "Kakori condemned",
+        "killedBest": 4,
+        "contested": false,
+        "claimedBy": "The Hindu, 2018",
+        "note": "Four hangings in December 1927. The mapped day is Bismil’s at Gorakhpur; the other three jails are not plotted separately."
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The Hindu",
+        "headline": "Wielding the pen and pistol",
+        "excerpt": "Found guilty by British, he was hanged at the age of 30, along with Ashfaqulla Khan, Roshan Singh and Rajendra Nath Lahiri.",
+        "stance": "independent",
+        "url": "https://www.thehindu.com/society/history-and-culture/wielding-the-pen-and-pistol/article23319486.ece",
+        "year": 2018
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "azad-hind-1943",
+    "conflictId": "ina-1943",
+    "name": "Azad Hind proclaimed",
+    "kind": "other",
+    "time": {
+      "year": 1943,
+      "precision": "day",
+      "month": 10,
+      "day": 21
+    },
+    "place": {
+      "name": "Cathay Building, Singapore",
+      "longitude": 103.8475,
+      "latitude": 1.2992,
+      "precision": "building",
+      "admin": {
+        "country": "Singapore",
+        "state": "Singapore"
+      }
+    },
+    "summary": "At the Cathay cinema in Japanese-occupied Singapore, Subhas Chandra Bose proclaimed the Provisional Government of Free India. The Telegraph dates the declaration 21 October 1943. The army’s later failure at Imphal is a separate day on this campaign.",
+    "sides": [
+      {
+        "label": "Provisional Government of Azad Hind",
+        "role": "attacker",
+        "kind": "insurgent",
+        "actorId": "ina"
+      },
+      {
+        "label": "British Raj",
+        "role": "target",
+        "kind": "state-forces",
+        "actorId": "britain-crown"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Telegraph",
+        "headline": "Yesterdate: 21 October 1943",
+        "excerpt": "On this day Subhas Chandra Bose founded Arzi Hakumat-e-Azad Hind, Azad Hind in short, Provisional Government of Free India, in Singapore.",
+        "stance": "independent",
+        "url": "https://www.telegraphindia.com/my-kolkata/news/yesterdate-this-day-from-kolkatas-past-october-21-1943/cid/1974690",
+        "year": 2023
+      }
+    ],
+    "confidence": "high"
+  }
+]

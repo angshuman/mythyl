@@ -5,6 +5,7 @@ import {
   formatCasualtyLine,
   formatFuzzyDate,
   formatKilledEstimate,
+  formatTake,
   familyOf,
   formatSides,
   incidentAt,
@@ -395,6 +396,11 @@ function ConflictBody({
       </div>
       <CampaignRail campaign={conflict} onOpenIncident={onOpenIncident} onHover={onHover} hovered={hovered} />
       <p className="map-card-summary">{conflict.summary}</p>
+      {conflict.take ? (
+        <p className={styles.take} data-take="true">
+          {formatTake(conflict.take)}
+        </p>
+      ) : null}
       {killed ? <p className={styles.killed}>{formatKilledEstimate(killed)}</p> : null}
       {conflict.peoples.length > 0 ? (
         <p className="card-peoples">{conflict.peoples.map((people) => people.name).join(" · ")}</p>

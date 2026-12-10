@@ -1,4 +1,4 @@
-import { essayConflicts, essayYears, ESSAYS } from "@/lib/raj";
+import { essayConflicts, essayYears, ESSAYS, formatTakeShort } from "@/lib/raj";
 
 export function RajEssays() {
   return (
@@ -32,7 +32,10 @@ export function RajEssays() {
                 {rows.map((conflict) => (
                   <li key={conflict.id}>
                     <b>{conflict.name}</b>
-                    <span>{essayYears(conflict)}</span>
+                    <span className={conflict.take ? "essay-list-money" : undefined}>
+                      {essayYears(conflict)}
+                      {conflict.take ? ` · ${formatTakeShort(conflict.take)}` : ""}
+                    </span>
                   </li>
                 ))}
               </ol>

@@ -1,0 +1,1585 @@
+[
+  {
+    "id": "permanent-settlement-1793",
+    "slug": "permanent-settlement",
+    "name": "Permanent Settlement",
+    "aliases": [
+      "Cornwallis Code",
+      "zamindari settlement",
+      "Regulation I of 1793"
+    ],
+    "summary": "On 22 March 1793 Cornwallis made the Bengal land revenue permanent. The demand, taken from the 1789–90 assessment, was about Rs 2.68 crore a year. Zamindars became proprietors on condition they paid; the cultivator paid the rent. Land revenue remained the largest head of Company and Crown income into the late nineteenth century. In 2024 consumer-price dollars that annual demand is about $600 million.",
+    "scale": "large",
+    "scaleRationale": "The fiscal constitution of Bengal, Bihar, and Orissa, copied in parts of Madras and the North-Western Provinces.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "bengal"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "caste",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "taxation",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1793,
+        "precision": "day",
+        "month": 3,
+        "day": 22
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year",
+        "note": "The settlement remained in force in permanently settled districts until independence."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-fort-william-settlement",
+        "name": "Fort William, Calcutta",
+        "kind": "point",
+        "precision": "building",
+        "longitude": 88.3426,
+        "latitude": 22.5547,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 88.3426,
+      "latitude": 22.5547,
+      "precision": "building"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Bengal peasantry",
+        "kind": "caste",
+        "role": "cultivators under zamindars"
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Regulation I of 1793 (Permanent Settlement)"
+      }
+    ],
+    "take": {
+      "todayUsdBest": 600000000,
+      "todayUsdMin": 580000000,
+      "todayUsdMax": 620000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Rs 2.68 crore a year at 22.5 pence the rupee (about £2.5 million) and at the conventional 2s rate (about £2.7 million), inflated with the ONS composite to 2024 pounds, then the Bank of England 2024 average of $1.28 to the pound. Annual demand, not a lifetime total.",
+      "contested": true,
+      "sources": [
+        {
+          "title": "The Immense Helplessness of the Colonial Economy",
+          "creator": "Utsa Patnaik, citing Joshi 1957",
+          "year": 2019,
+          "url": "https://socialscientistindia.org/wp-content/uploads/2020/01/11_12_2019_Utsa_Patnaik.pdf",
+          "note": "Rupee–sterling about 22.5 pence the rupee (about Rs 10.7 = £1) for a century before the silver fall of the 1870s."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Permanent Settlement",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Permanent-Settlement"
+      },
+      {
+        "title": "The Cambridge Economic History of India, Vol. 2",
+        "creator": "Dharma Kumar and Meghnad Desai, eds.",
+        "year": 1983,
+        "url": "https://archive.org/details/TheCambridgeEconomicHistoryOfIndiaVol.2C.1751C.1970KumarDharmaAndDesaiMeghnadEds",
+        "note": "Land revenue half of government receipts in 1858–59; opium 17 per cent; salt 7 per cent."
+      },
+      {
+        "title": "India in the Victorian Age",
+        "creator": "Romesh Chunder Dutt",
+        "year": 1904,
+        "url": "https://archive.org/details/indiainvictoria00duttgoog"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "opium-bengal",
+    "slug": "opium-monopoly",
+    "name": "Bengal opium monopoly",
+    "aliases": [
+      "Patna and Benares opium",
+      "provision opium",
+      "Ghazipur Opium Factory"
+    ],
+    "summary": "From 1773 the Company monopolised Bengal poppy. Cultivators sold to the agency; the drug was packed at Patna and Ghazipur and sold at Calcutta for China. Opium was the second revenue after land for most of the nineteenth century. At the 1890s peak, export from Calcutta and Bombay averaged more than 90,000 chests a year, more than 5,000 metric tons, and about 16 per cent of official Indian revenue. The export trade was wound down under the 1907 Anglo-Chinese agreement. The 1890s peak, about Rs 9.35 crore a year, is about $1.3 billion in 2024 dollars. The Derks cumulative of about Rs 337 crore is a contemporaneous rupee sum across more than a century; it is not inflated as a single figure.",
+    "scale": "large",
+    "scaleRationale": "A century of state narcotic monopoly, the hinge of the India–China–Britain triangle.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "bengal",
+      "gangetic"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "opium",
+        "centrality": "core"
+      },
+      {
+        "kind": "taxation",
+        "centrality": "core"
+      },
+      {
+        "kind": "trade-route",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1773,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1917,
+        "precision": "year",
+        "note": "Ten Years’ Agreement with China, 1907; Indian export of non-medical opium largely ended by the First World War."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-ghazipur-opium",
+        "name": "Ghazipur Opium Factory",
+        "kind": "point",
+        "precision": "building",
+        "longitude": 83.58,
+        "latitude": 25.58,
+        "admin": {
+          "country": "India",
+          "state": "Uttar Pradesh"
+        }
+      },
+      {
+        "id": "loc-patna-opium",
+        "name": "Patna",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 85.1376,
+        "latitude": 25.5941,
+        "admin": {
+          "country": "India",
+          "state": "Bihar"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 83.58,
+      "latitude": 25.58,
+      "precision": "building"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "britain-crown",
+        "role": "state",
+        "note": "The Crown kept the monopoly after 1858."
+      },
+      {
+        "actorId": "opium-cultivators",
+        "role": "victim-community"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Poppy cultivators of Bihar and Benares",
+        "kind": "caste"
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Bengal opium monopoly"
+      }
+    ],
+    "take": {
+      "todayUsdBest": 1300000000,
+      "todayUsdMin": 1200000000,
+      "todayUsdMax": 1300000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Richards’s 1890s peak of about Rs 9.35 crore, converted at Rs 15 = £1 (£6.2 million), inflated from 1895–1900. Annual peak, not a lifetime total.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "The opium industry in British India",
+          "creator": "John F. Richards",
+          "year": 2002,
+          "url": "https://doi.org/10.1177/001946460203900203",
+          "note": "Peak about Rs 9.35 crore a year, some 16 per cent of official Indian revenue."
+        },
+        {
+          "title": "The Problem of the Rupee",
+          "creator": "B. R. Ambedkar",
+          "url": "https://www.gutenberg.org/ebooks/63132.html.images",
+          "note": "From 1898 to January 1917 the rupee was rated at 1s 4d, Rs 15 = £1."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Opium trade",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/opium-trade"
+      },
+      {
+        "title": "The opium industry in British India",
+        "creator": "John F. Richards",
+        "year": 2002,
+        "url": "https://doi.org/10.1177/001946460203900203"
+      },
+      {
+        "title": "Ghazipur",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Ghazipur-India"
+      },
+      {
+        "title": "History of the Opium Problem",
+        "creator": "Hans Derks",
+        "year": 2012,
+        "url": "https://brill.com/display/book/9789004225893/B9789004225893_036.xml",
+        "note": "Bengal agency chests and rupee net, 1787–1900, compiled from colonial returns."
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "salt-agency-1780",
+    "slug": "salt-monopoly",
+    "name": "Salt monopoly",
+    "aliases": [
+      "Hastings salt agencies",
+      "Indian Salt Act 1882",
+      "Great Hedge of India"
+    ],
+    "summary": "In 1780 Hastings put Bengal salt under government agencies. Malangis had to sell to the agent. Revenue was about Rs 30 lakh in 1781–82 and Rs 63 lakh in 1784–85. By 1858 salt was about a tenth of Indian government income; in 1880 about £7 million. The Salt Act of 1882 made private manufacture a crime. Gandhi broke the law at Dandi in 1930. The tax was repealed in 1946. The 1880 receipt of about £7 million is about $1.3 billion in 2024 dollars, a year.",
+    "scale": "large",
+    "scaleRationale": "A subcontinental monopoly on a necessity, with a customs hedge thousands of miles long.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "bengal",
+      "konkan"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class"
+    ],
+    "resources": [
+      {
+        "kind": "taxation",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1780,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1946,
+        "precision": "year",
+        "note": "Repealed under the interim government headed by Jawaharlal Nehru."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-contai-salt",
+        "name": "Contai salt tracts",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 87.75,
+        "latitude": 21.78,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 87.75,
+      "latitude": 21.78,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "malangis",
+        "role": "victim-community"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Malangis",
+        "kind": "caste"
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Indian Salt Act, 1882"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "civil-disobedience-1930",
+        "note": "Dandi and Dharasana are the political end of this monopoly."
+      }
+    ],
+    "take": {
+      "todayUsdBest": 1300000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "About £7 million in 1880, inflated with the ONS composite to 2024 pounds, then $1.28 to the pound. The 1781–85 rupee receipts are an earlier, smaller year.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "History of the salt tax in British India",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_salt_tax_in_British_India",
+          "note": "About £7 million in 1880."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "History of the salt tax in British India",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_salt_tax_in_British_India",
+        "note": "Compiles the 1781–82 and 1784–85 rupee figures, the 1858 share, the 1880 sterling figure, and the 1929–33 receipts."
+      },
+      {
+        "title": "The Ungrudging Indian: The Political Economy of Salt in India, c. 1878–1947",
+        "creator": "South Asia",
+        "year": 2023,
+        "url": "https://www.tandfonline.com/doi/full/10.1080/00856401.2023.2245235"
+      },
+      {
+        "title": "Defiance of Salt Tax",
+        "creator": "Gandhi Heritage Portal / MKGandhi.org",
+        "url": "https://www.mkgandhi.org/civil_dis/salt_tax.php"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "assam-tea",
+    "slug": "assam-tea",
+    "name": "Assam tea plantations",
+    "aliases": [
+      "Assam Company",
+      "waste-land tea grants"
+    ],
+    "summary": "Wild Camellia sinensis was identified in Assam in the 1820s. The Assam Company was formed in London on 12 February 1839, after eight chests of Assam tea were auctioned at Mincing Lane on 10 January. Waste-land grants turned forest into garden. By 1900–04 India produced about 195 million pounds of tea a year; by 1918 about 380 million pounds, most of it from Assam. Export in 1918–19 was 326 million pounds. The labour was indentured. Hill raids on Cachar gardens were the public case for the Lushai expeditions. The 1918–19 export, about Rs 18 crore, is about $1.2 billion in 2024 dollars, a year.",
+    "scale": "large",
+    "scaleRationale": "The plantation that replaced Chinese tea in the British market, on land taken under colonial waste-land rules.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "hills"
+    ],
+    "northeast": true,
+    "rule": "company",
+    "internalExternal": "mixed",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "tribe",
+      "class",
+      "region",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "tea",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "forest",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1839,
+        "precision": "day",
+        "month": 2,
+        "day": 12
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-nazira",
+        "name": "Nazira",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 94.736,
+        "latitude": 26.915,
+        "admin": {
+          "country": "India",
+          "state": "Assam"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 94.736,
+      "latitude": 26.915,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "assam-company",
+        "role": "sponsor"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Adivasi tea labour",
+        "kind": "tribe",
+        "note": "Indentured recruitment from Chotanagpur and elsewhere into the Assam gardens."
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Waste Land Grant Rules, 1838"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "lushai-expeditions",
+        "note": "Cachar tea gardens were the frontier the Lushai columns were sent to protect."
+      }
+    ],
+    "take": {
+      "todayUsdBest": 1200000000,
+      "todayUsdMin": 1100000000,
+      "todayUsdMax": 1300000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Statesman’s Yearbook tea exports Rs 17.67 crore in 1917–18 (about £11.8 million at Rs 15 = £1). Inflated from 1917 and from 1918, the two years straddle wartime inflation.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "The Statesman's Year-Book, 1919",
+          "url": "https://archive.org/details/statesmansyearbo1919londuoft",
+          "note": "Indian produce exports 1917–18: tea Rs 17,67,26,192."
+        },
+        {
+          "title": "The Indian Year Book",
+          "year": 1920,
+          "url": "https://archive.org/details/indianyearbook7192unse",
+          "note": "1918–19 export 326 million pounds; declared value about 8 annas 9 pies a pound."
+        },
+        {
+          "title": "The Problem of the Rupee",
+          "creator": "B. R. Ambedkar",
+          "url": "https://www.gutenberg.org/ebooks/63132.html.images",
+          "note": "From 1898 to January 1917 the rupee was rated at 1s 4d, Rs 15 = £1."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "History of the Assam Company 1839–1953",
+        "creator": "H. A. Antrobus",
+        "year": 1957,
+        "url": "https://archive.org/details/dli.pahar.3096"
+      },
+      {
+        "title": "The origin of India's tea story",
+        "creator": "Mint Lounge",
+        "year": 2023,
+        "url": "https://www.livemint.com/mint-lounge/food/the-origin-of-india-s-tea-story-111675482318793.html"
+      },
+      {
+        "title": "The Indian Year Book",
+        "year": 1920,
+        "url": "https://archive.org/details/indianyearbook7192unse",
+        "note": "1918 production and 1918–19 export figures."
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "kolar-gold",
+    "slug": "kolar-gold-fields",
+    "name": "Kolar gold fields",
+    "aliases": [
+      "KGF",
+      "Champion Reef",
+      "Mysore Gold Mining Company"
+    ],
+    "summary": "In 1880 the London firm John Taylor and Sons took the Kolar leases in princely Mysore. Champion Lode was found in 1885. Sahapedia records 556,527 ounces in the peak year 1905 and 583 tonnes by 1943. Lifetime totals of about 800 tonnes (Sahapedia, 1880–2001) and more than 900 tonnes (other accounts) are both in print; they are not averaged. The Taylor firm ran the field until nationalisation in 1956. The 583 tonnes recorded by 1943 is about $45 billion at the 2024 London bullion average of $2,386 an ounce. The peak year 1905, 556,527 ounces, is about $1.3 billion at the same price.",
+    "scale": "large",
+    "scaleRationale": "The deepest gold mines in Asia under colonial management, and the main gold extraction of British India.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "south"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "mixed",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "minerals",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1880,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year",
+        "note": "John Taylor and Sons continued until nationalisation in 1956. This map ends at independence."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-kgf-champion",
+        "name": "Kolar Gold Fields",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 78.271,
+        "latitude": 12.962,
+        "admin": {
+          "country": "India",
+          "state": "Karnataka"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 78.271,
+      "latitude": 12.962,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "john-taylor-sons",
+        "role": "sponsor"
+      },
+      {
+        "actorId": "britain-crown",
+        "role": "state",
+        "note": "Paramount power over Mysore; the leases were in a princely state."
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Kolar mine labour",
+        "kind": "caste"
+      }
+    ],
+    "take": {
+      "todayUsdBest": 45000000000,
+      "asOfYear": 2024,
+      "period": "lifetime",
+      "unit": "bullion",
+      "note": "583 tonnes by 1943 at the 2024 LBMA average of $2,386 an ounce. Peak year 1905, 556,527 ounces, is about $1.3 billion at the same price. Lifetime totals of about 800 tonnes (Sahapedia, to 2001) and more than 900 tonnes would be about $61–69 billion; they include mining after independence and are not averaged. Gold is valued as metal, not by inflating the 1905 sterling price.",
+      "contested": true,
+      "sources": [
+        {
+          "title": "In Search of Gold",
+          "creator": "Basav Biradar, Sahapedia",
+          "url": "https://www.sahapedia.org/search-gold-1",
+          "note": "556,527 ounces in 1905; 583 tonnes by 1943; about 800 tonnes over 1880–2001."
+        },
+        {
+          "title": "Gold Price in 2024",
+          "url": "https://metalcharts.org/gold-price-history/2024",
+          "note": "LBMA annual average 2024, $2,386 a troy ounce."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "In Search of Gold",
+        "creator": "Basav Biradar, Sahapedia",
+        "url": "https://www.sahapedia.org/search-gold-1",
+        "note": "556,527 ounces in 1905; 583 tonnes by 1943; about 800 tonnes over 1880–2001."
+      },
+      {
+        "title": "Kolar Gold Fields",
+        "creator": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kolar_Gold_Fields",
+        "note": "John Taylor III from 1880; nationalisation 1956; lifetime total given as over 900 tonnes."
+      },
+      {
+        "title": "How an Irish soldier’s dreams of gold shook a Karnataka town",
+        "creator": "Mint Lounge",
+        "year": 2021,
+        "url": "https://www.livemint.com/mint-lounge/ideas/how-an-irish-soldier-s-dreams-of-gold-shook-a-karnataka-town-111614737713181.html"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "raniganj-jharia-coal",
+    "slug": "raniganj-jharia-coal",
+    "name": "Raniganj and Jharia coal",
+    "aliases": [
+      "Raniganj Coalfield",
+      "Jharia coalfield",
+      "Damodar coal"
+    ],
+    "summary": "In 1774 John Sumner and Suetonius Grant Heatly took a Company licence to work coal near Ethora in the Raniganj field. Output stayed small until the railway. Jharia was opened after the East Indian Railway reached the field in the 1890s. Dilip Simeon, from official returns, puts all-India production at about 4.7 million tons a year in 1896–1900, 11.5 million in 1906–10, and 19.3 million in 1916–20; by 1907 Jharia yielded about half. The coal fed the railways, Calcutta industry, and steam shipping. The 1917 output, valued at about £4.5 million, is about $500 million in 2024 dollars, a year.",
+    "scale": "large",
+    "scaleRationale": "The fuel of colonial transport and industry, from the first Company pits to a wartime peak.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "bengal",
+      "gangetic"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "minerals",
+        "centrality": "core"
+      },
+      {
+        "kind": "trade-route",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1774,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-raniganj",
+        "name": "Raniganj coalfield",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 87.115,
+        "latitude": 23.629,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal"
+        }
+      },
+      {
+        "id": "loc-jharia",
+        "name": "Jharia coalfield",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 86.415,
+        "latitude": 23.751,
+        "admin": {
+          "country": "India",
+          "state": "Jharkhand"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 87.115,
+      "latitude": 23.629,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Damodar coal labour",
+        "kind": "caste"
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Hastings coal licence, 1774"
+      }
+    ],
+    "take": {
+      "todayUsdBest": 500000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Statesman’s Yearbook value of coal produced in British India and Native States, 1917, £4,511,645, inflated from 1917. All-India output; Jharia about half by 1907.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "The Statesman's Year-Book, 1919",
+          "url": "https://archive.org/details/statesmansyearbo1919londuoft",
+          "note": "Minerals produced, 1917: coal £4,511,645; 17,326,384 tons."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Raniganj Coalfield",
+        "creator": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raniganj_Coalfield",
+        "note": "Sumner and Heatly, 1774, near Ethora."
+      },
+      {
+        "title": "Coal and Colonialism: Production Relations in an Indian Coalfield, c. 1895–1947",
+        "creator": "Dilip Simeon",
+        "year": 1996,
+        "url": "https://doi.org/10.1017/S0020859000114282",
+        "note": "4.7 million tons a year, 1896–1900; 11.5 million, 1906–10; 19.3 million, 1916–20; Jharia about half by 1907."
+      },
+      {
+        "title": "Bengal District Gazetteers: Manbhum",
+        "url": "https://archive.org/details/dli.ministry.07404",
+        "note": "Heatly and Sumner licence from Hastings, 1774; Jharia outturn after the railway."
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "bengal-jute",
+    "slug": "bengal-jute",
+    "name": "Bengal jute",
+    "aliases": [
+      "Hooghly jute mills",
+      "golden fibre"
+    ],
+    "summary": "After the Crimean War cut off Russian flax, Dundee spun Bengal jute. George Acland opened the first mill at Rishra in 1855. Tariq Omar Ali records about 50,000 acres under jute in 1850 and a historic high of about 3.9 million acres in 1907, more than 70 per cent of the world’s fibre, grown by smallholders in the eastern delta. Cultivators sold to beparis and mills at prices that collapsed in August 1914, just as they harvested; mill profits, on Banglapedia’s index, rose from 100 in 1914 to 570 in 1917. By 1901 there were 35 mills, 15,000 looms, and 110,000 workers, almost all on the Hooghly, owned by foreign capital. The peasant paid in debt and in rice forgone. Exports of jute manufactures were about £19 million in 1913–14, about $3.5 billion in 2024 dollars, a year.",
+    "scale": "large",
+    "scaleRationale": "Bengal’s leading export crop for half a century, and the packaging of world trade, taken from peasant smallholdings.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "bengal"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "jute",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "trade-route",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1855,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-narayanganj-jute",
+        "name": "Narayanganj",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 90.501,
+        "latitude": 23.623,
+        "admin": {
+          "country": "Bangladesh",
+          "state": "Dhaka"
+        }
+      },
+      {
+        "id": "loc-rishra-jute",
+        "name": "Rishra",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 88.347,
+        "latitude": 22.725,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 90.501,
+      "latitude": 23.623,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "jute-cultivators",
+        "role": "victim-community"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Jute cultivators of eastern Bengal",
+        "kind": "caste",
+        "note": "Smallholders in Mymensingh, Dacca, Tipperah, Pabna, Faridpur, Rangpur, and Bogra."
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "indigo-1859",
+        "note": "Jute spread onto land freed when cultivators refused indigo after 1859."
+      }
+    ],
+    "take": {
+      "todayUsdBest": 3500000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Indian Year Book: jute manufactures exported about £19 million in 1913–14 and about £28 million in 1917–18. The 1913–14 figure is inflated from 1913. That is mill export value, not what cultivators were paid.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "The Indian Year Book 1919",
+          "url": "https://archive.org/details/in.ernet.dli.2015.83764",
+          "note": "Jute manufactures exported £28 million in 1917–18, £19 million in 1913–14."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "A Local History of Global Capital: Jute and Peasant Life in the Bengal Delta",
+        "creator": "Tariq Omar Ali",
+        "year": 2018,
+        "url": "https://sai.columbia.edu/sites/default/files/content/docs/A%20Local%20History%20of%20Global%20Capital_Chapters%201%20&%202_0.pdf",
+        "note": "50,000 acres in 1850; 3.9 million acres in 1907; 18 tons exported in 1829; record price 10 rupees 8 annas a maund in 1913; August 1914 price collapse."
+      },
+      {
+        "title": "Jute Industry",
+        "creator": "Banglapedia",
+        "url": "https://en.banglapedia.org/index.php?title=Jute_Industry",
+        "note": "35 mills, 15,000 looms, 110,000 workers, paid-up capital Rs 41 million by 1901; mill profit index 100 in 1914 to 570 in 1917."
+      },
+      {
+        "title": "Acland Mill",
+        "creator": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Acland_Mill"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "cotton-lancashire",
+    "slug": "cotton-lancashire",
+    "name": "Cotton for Lancashire",
+    "aliases": [
+      "Lancashire cotton famine",
+      "Berar cotton",
+      "raw cotton export"
+    ],
+    "summary": "India sent raw cotton and took back cloth. In 1860 India supplied about 12 per cent of Britain’s raw cotton imports by bale, America about 82 per cent. In 1862, during the American Civil War, India’s share was 71 per cent, America’s 7 per cent. Bombay’s cotton shipments to England in 1864–65 were valued at about £30.4 million; for 1861–66 the total was about £107.9 million. When American cotton returned, prices collapsed and Deccan cultivators were left with debt. The reverse flow was cloth: the Cambridge Economic History of India, from the Statistical Abstracts, records imports of cotton piece-goods at about 2,015 million yards in 1890–91, about 2,004 million in 1900–01, and about 2,309 million in 1910–11; in 1912–13 imports first reached 3,000 million yards. Piece-goods were 47 per cent of India’s import value in 1870–71. Clingingsmith and Williamson, after Bairoch, put India’s share of world industrial output at about 25 per cent in 1750 and 2 per cent in 1900. The 1864–65 Bombay shipments, about £30.4 million, are about $6.1 billion in 2024 dollars; the 1861–66 total of about £108 million is about $22 billion.",
+    "scale": "large",
+    "scaleRationale": "The cotton triangle of Berar, Bombay, and Lancashire, and the substitution of Indian cloth by Manchester piece-goods.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "konkan",
+      "south",
+      "gangetic"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "cotton",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "trade-route",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1861,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-bombay-cotton",
+        "name": "Bombay",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 72.835,
+        "latitude": 18.932,
+        "admin": {
+          "country": "India",
+          "state": "Maharashtra"
+        }
+      },
+      {
+        "id": "loc-berar-cotton",
+        "name": "Amravati, Berar",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 77.761,
+        "latitude": 20.932,
+        "admin": {
+          "country": "India",
+          "state": "Maharashtra"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 72.835,
+      "latitude": 18.932,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "cotton-cultivators",
+        "role": "victim-community"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Cotton cultivators of Berar and the Deccan",
+        "kind": "caste"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "deccan-riots-1875",
+        "note": "The Deccan riots followed the collapse of the Civil War cotton boom."
+      }
+    ],
+    "take": {
+      "todayUsdBest": 6100000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Bombay cotton to England £30,370,482 in 1864–65, inflated from 1864. The 1861–66 total of £107,914,235 is about $22 billion in 2024 dollars. Later piece-goods imports are a reverse flow, counted in yards in the summary, not added here.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "A Hundred Years of Indian Cotton",
+          "url": "https://archive.org/details/in.ernet.dli.2015.65936",
+          "note": "Bombay shipments to England £30,370,482 in 1864–65 and £107,914,235 in 1861–66."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "A Hundred Years of Indian Cotton",
+        "url": "https://archive.org/details/in.ernet.dli.2015.65936",
+        "note": "British imports of raw cotton: India 12.25 per cent in 1860, 71 per cent in 1862; Bombay shipments to England £30,370,482 in 1864–65 and £107,914,235 in 1861–66."
+      },
+      {
+        "title": "The Cambridge Economic History of India, Vol. 2",
+        "creator": "Dharma Kumar and Meghnad Desai, eds.",
+        "year": 1983,
+        "url": "https://archive.org/details/TheCambridgeEconomicHistoryOfIndiaVol.2C.1751C.1970KumarDharmaAndDesaiMeghnadEds",
+        "note": "Table of cotton piece-goods imports from the Statistical Abstracts: million yards 1890–91, 1900–01, 1910–11; 3,000 million yards first reached in 1912–13. Piece-goods 47 per cent of import value in 1870–71."
+      },
+      {
+        "title": "India's De-Industrialization Under British Rule",
+        "creator": "David Clingingsmith and Jeffrey G. Williamson",
+        "year": 2004,
+        "url": "https://www.nber.org/papers/w10586",
+        "note": "India about 25 per cent of world industrial output in 1750, 2 per cent in 1900, after Bairoch."
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "punjab-wheat",
+    "slug": "punjab-wheat",
+    "name": "Punjab wheat",
+    "aliases": [
+      "canal colony wheat",
+      "Karachi wheat export",
+      "Royal Commission on Wheat Supplies"
+    ],
+    "summary": "Punjab canal colonies turned wheat into an export staple, shipped through Karachi. In 1912–13 India exported about 1.66 million tons of wheat. In the twelve months April 1914 to March 1915, exports were about 706,000 tons, of which 528,533 tons went to the United Kingdom on government account and 95,440 tons on private account. India in 1917–18 records the 1917 harvest as the best on record; exclusive of wheat exported on military account, shipments were 1.5 million tons, and the Wheat Commissioner bought about 1.6 million tons for the Royal Commission on Wheat Supplies in 1917–18. Rice exports that year were 1.9 million tons. Cultivators sold through middlemen; the grain left the province to feed Britain and the war. Wheat and flour exports in 1917–18, about Rs 20 crore, are about $1.5 billion in 2024 dollars.",
+    "scale": "large",
+    "scaleRationale": "The irrigated wheat of Punjab as a colonial export, then as a war supply.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "punjab"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "grain",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "water",
+        "centrality": "contributing"
+      },
+      {
+        "kind": "trade-route",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1885,
+        "precision": "year",
+        "note": "Karachi wheat shipments become large in the 1880s as canal colonies open."
+      },
+      "end": {
+        "year": 1918,
+        "precision": "year",
+        "note": "The wartime offtake is the close of this layer; later years are mapped with the 1943 famine and the 1942 rice offtake."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-lyallpur-wheat",
+        "name": "Lyallpur",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 73.135,
+        "latitude": 31.418,
+        "admin": {
+          "country": "Pakistan",
+          "state": "Punjab"
+        }
+      },
+      {
+        "id": "loc-karachi-wheat",
+        "name": "Karachi",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 66.991,
+        "latitude": 24.847,
+        "admin": {
+          "country": "Pakistan",
+          "state": "Sindh"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 73.135,
+      "latitude": 31.418,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Punjab wheat cultivators",
+        "kind": "caste"
+      }
+    ],
+    "take": {
+      "todayUsdBest": 1500000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Statesman’s Yearbook 1917–18: wheat and wheat flour exports Rs 20,09,36,303, about £13.4 million at Rs 15 = £1, inflated from 1917. The Wheat Commissioner’s 1.6 million tons sit in that year.",
+      "contested": false,
+      "sources": [
+        {
+          "title": "The Statesman's Year-Book, 1919",
+          "url": "https://archive.org/details/statesmansyearbo1919londuoft",
+          "note": "Indian produce exports 1917–18: wheat and wheat flour Rs 20,09,36,303."
+        },
+        {
+          "title": "The Problem of the Rupee",
+          "creator": "B. R. Ambedkar",
+          "url": "https://www.gutenberg.org/ebooks/63132.html.images",
+          "note": "From 1898 to January 1917 the rupee was rated at 1s 4d, Rs 15 = £1."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "The Gazette of India, 1916, July–September",
+        "url": "https://archive.org/details/in.ernet.dli.2015.40412",
+        "note": "Wheat exports April 1914–March 1915, 706,000 tons; 528,533 tons to the United Kingdom on government account, 95,440 tons private; 1,660,000 tons exported in 1912–13."
+      },
+      {
+        "title": "India in 1917–18",
+        "url": "https://archive.org/details/IndiaIn191718",
+        "note": "1.5 million tons of wheat exported exclusive of military account; 1.6 million tons bought for the Royal Commission in 1917–18; 1.9 million tons of rice exported."
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "wartime-rice-1942",
+    "slug": "wartime-rice-offtake",
+    "name": "Wartime rice offtake",
+    "aliases": [
+      "denial of rice",
+      "1942 Bengal rice exports"
+    ],
+    "summary": "In 1942 Bengal was turned from a net importer of rice into a net exporter, to feed Ceylon and other war theatres after Burma fell. The Famine Inquiry Commission recorded that in the first seven months of 1942 Bengal exported 319,000 tons of rice, against 136,000 tons a year earlier; a net import of 296,000 tons in 1941 became a net export of 185,000 tons in 1942. The denial of rice in Bakarganj, Midnapore, and Khulna, begun in April 1942, bought not more than 40,000 tons. On 26 January 1943 Linlithgow told Bengal’s premier that he must produce more rice for Ceylon even if Bengal itself went short. The dead of 1943 are on the famine layer. This layer is the offtake. The 185,000-ton net export of 1942, priced at early-1942 Calcutta rates of about Rs 7–8 a maund, is about $200 million in 2024 dollars.",
+    "scale": "large",
+    "scaleRationale": "Rice taken from Bengal for the war, in the year before the famine.",
+    "types": [
+      "extraction"
+    ],
+    "family": "extraction",
+    "theaters": [
+      "bengal"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "mixed",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "grain",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1942,
+        "precision": "month",
+        "month": 4
+      },
+      "end": {
+        "year": 1944,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-midnapore-denial",
+        "name": "Midnapore",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 87.319,
+        "latitude": 22.425,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal"
+        }
+      },
+      {
+        "id": "loc-calcutta-rice-offtake",
+        "name": "Calcutta",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 88.351,
+        "latitude": 22.567,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 87.319,
+      "latitude": 22.425,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Bengal rice cultivators",
+        "kind": "caste"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cause",
+        "targetId": "bengal-famine-1943",
+        "note": "The 1942 offtake and denial are among the policies that precede the famine mapped separately."
+      }
+    ],
+    "take": {
+      "todayUsdBest": 200000000,
+      "todayUsdMin": 185000000,
+      "todayUsdMax": 220000000,
+      "asOfYear": 2024,
+      "period": "year",
+      "unit": "cpi",
+      "note": "Net export 185,000 tons in 1942. Famine Inquiry Commission: Calcutta coarse rice Rs 6/10 a maund in January 1942 and Rs 8 in July. Converted at Rs 13⅓ = £1 and inflated from 1942. This is the offtake at those prices, not the famine’s human cost.",
+      "contested": true,
+      "sources": [
+        {
+          "title": "Famine Inquiry Commission: Report on Bengal",
+          "year": 1945,
+          "url": "https://archive.org/details/in.ernet.dli.2015.206311",
+          "note": "Net export 185,000 tons in 1942; Calcutta coarse rice Rs 6/10 a maund in January 1942, Rs 8 in July 1942."
+        },
+        {
+          "title": "Exchange rate history of the Indian rupee",
+          "url": "https://en.wikipedia.org/wiki/Exchange_rate_history_of_the_Indian_rupee",
+          "note": "From 1927 the rupee was 1s 6d, Rs 13⅓ = £1; that rate held at independence."
+        },
+        {
+          "title": "Inflation calculator",
+          "creator": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+          "note": "ONS composite price index to 1948, ONS CPI from 1949. Historic sterling inflated to 2024 pounds on this series."
+        },
+        {
+          "title": "UK Inflation Calculator: GBP from 1751 to 2026",
+          "creator": "Official Data Foundation / Office for National Statistics",
+          "url": "https://www.in2013dollars.com/UK-inflation",
+          "note": "ONS composite index: £100 in 1751 = £28,169 in 2024."
+        },
+        {
+          "title": "British Pound / US Dollar Historical Reference Rates from Bank of England for 2024",
+          "url": "https://www.poundsterlinglive.com/bank-of-england-spot/historical-spot-exchange-rates/gbp/GBP-to-USD-2024",
+          "note": "Bank of England 2024 average, 254 daily 4pm rates: £1 = $1.2783."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Famine Inquiry Commission: Report on Bengal",
+        "year": 1945,
+        "url": "https://archive.org/details/in.ernet.dli.2015.206311",
+        "note": "First seven months of 1942: exports 319,000 tons against 136,000 the year before; net import 296,000 tons in 1941 became net export 185,000 tons in 1942; denial purchases not more than 40,000 tons."
+      },
+      {
+        "title": "Churchill's policies contributed to 1943 Bengal famine – study",
+        "creator": "The Guardian",
+        "year": 2019,
+        "url": "https://www.theguardian.com/world/2019/mar/29/winston-churchill-policies-contributed-to-1943-bengal-famine-study"
+      },
+      {
+        "title": "Bengal famine of 1943",
+        "creator": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+        "note": "Denial of rice in Bakarganj, Midnapore, and Khulna, March–April 1942."
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  }
+]

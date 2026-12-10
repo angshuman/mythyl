@@ -2,10 +2,11 @@
   "id": "raj",
   "title": "Colonial violence in India",
   "span": "1757–1947",
-  "note": "Live records are the JSON tables in this folder. Research agents write JSON only; see .grok/skills/raj-research. Harm figures are ranges with sources; a missing count is unknown, not zero. Extra campaign/incident/actor drops: campaigns-wars, campaigns-tribal, campaigns-famine, campaigns-endgame, campaigns-revolution, and matching incidents-* / actors-* files.",
+  "note": "Live records are the JSON tables in this folder. Research agents write JSON only; see .grok/skills/raj-research. Harm figures are ranges with sources; a missing count is unknown, not zero. Extra campaign/incident/actor drops: campaigns-wars, campaigns-tribal, campaigns-famine, campaigns-endgame, campaigns-revolution, campaigns-resistance, campaigns-extraction, and matching incidents-* / actors-* files.",
   "families": [
     "conquest",
     "annexation",
+    "extraction",
     "revolt",
     "tribal",
     "peasant",

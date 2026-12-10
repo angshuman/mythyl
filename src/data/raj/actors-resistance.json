@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pazhassi-raja",
+    "name": "Kerala Varma Pazhassi Raja",
+    "aliases": [
+      "Cotiote Rajah",
+      "Pychy Raja",
+      "Kerala Simham"
+    ],
+    "kind": "state",
+    "active": {
+      "start": {
+        "year": 1774,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1805,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "kurichiya",
+    "name": "Kurichiya",
+    "kind": "tribe",
+    "ethnicity": [
+      "Kurichiya"
+    ],
+    "language": [
+      "Malayalam"
+    ]
+  },
+  {
+    "id": "velu-thampi",
+    "name": "Velu Thampi Dalawa",
+    "aliases": [
+      "Velayudhan Chempakaraman Thampi"
+    ],
+    "kind": "state",
+    "active": {
+      "start": {
+        "year": 1802,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1809,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "travancore",
+    "name": "Kingdom of Travancore",
+    "kind": "state",
+    "active": {
+      "start": {
+        "year": 1729,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1949,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "rani-chennamma",
+    "name": "Rani Chennamma of Kittur",
+    "aliases": [
+      "Kittur Chennamma",
+      "Rani Channamma"
+    ],
+    "kind": "state",
+    "active": {
+      "start": {
+        "year": 1778,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1829,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "rashbehari-bose",
+    "name": "Rash Behari Bose",
+    "aliases": [
+      "Rashbehari Bose"
+    ],
+    "kind": "insurgent-group",
+    "ideology": [
+      "revolutionary nationalism"
+    ],
+    "active": {
+      "start": {
+        "year": 1908,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1945,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "annie-besant",
+    "name": "Annie Besant",
+    "kind": "political-party",
+    "ideology": [
+      "home rule"
+    ],
+    "active": {
+      "start": {
+        "year": 1913,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1933,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "tilak",
+    "name": "Bal Gangadhar Tilak",
+    "aliases": [
+      "Lokmanya Tilak"
+    ],
+    "kind": "political-party",
+    "ideology": [
+      "home rule",
+      "swaraj"
+    ],
+    "active": {
+      "start": {
+        "year": 1890,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1920,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "vallabhbhai-patel",
+    "name": "Vallabhbhai Patel",
+    "aliases": [
+      "Sardar Patel"
+    ],
+    "kind": "political-party",
+    "ideology": [
+      "satyagraha",
+      "Congress"
+    ],
+    "active": {
+      "start": {
+        "year": 1917,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1950,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "lala-lajpat-rai",
+    "name": "Lala Lajpat Rai",
+    "aliases": [
+      "Punjab Kesari"
+    ],
+    "kind": "political-party",
+    "ideology": [
+      "Congress",
+      "Arya Samaj"
+    ],
+    "active": {
+      "start": {
+        "year": 1888,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1928,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "hsra",
+    "name": "Hindustan Socialist Republican Association",
+    "aliases": [
+      "HSRA",
+      "HRA"
+    ],
+    "kind": "insurgent-group",
+    "ideology": [
+      "revolutionary nationalism",
+      "socialism"
+    ],
+    "active": {
+      "start": {
+        "year": 1924,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1931,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "bengal-volunteers",
+    "name": "Bengal Volunteers",
+    "kind": "insurgent-group",
+    "ideology": [
+      "revolutionary nationalism"
+    ],
+    "active": {
+      "start": {
+        "year": 1928,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1938,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "cp-ramaswami",
+    "name": "C. P. Ramaswami Iyer",
+    "aliases": [
+      "Dewan of Travancore"
+    ],
+    "kind": "state",
+    "parentId": "travancore",
+    "active": {
+      "start": {
+        "year": 1936,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1947,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "cpi",
+    "name": "Communist Party of India",
+    "aliases": [
+      "CPI"
+    ],
+    "kind": "political-party",
+    "ideology": [
+      "communism"
+    ],
+    "active": {
+      "start": {
+        "year": 1925,
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "id": "kisan-sabha",
+    "name": "All India Kisan Sabha",
+    "aliases": [
+      "AIKS",
+      "Bengal Provincial Kisan Sabha"
+    ],
+    "kind": "political-party",
+    "parentId": "cpi",
+    "ideology": [
+      "agrarian",
+      "communism"
+    ],
+    "active": {
+      "start": {
+        "year": 1936,
+        "precision": "year"
+      }
+    }
+  }
+]

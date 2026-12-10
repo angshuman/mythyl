@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "pazhassi-1793",
+    "slug": "cotiote-war",
+    "name": "Cotiote War",
+    "aliases": [
+      "Pazhassi Raja",
+      "Kottayam War",
+      "Pychy war"
+    ],
+    "summary": "Kerala Varma Pazhassi Raja of Kottayam in Malabar fought the East India Company in two phases, 1793–97 over the lease of his country and 1800–05 over Wayanad. The Company called it the Cotiote War. He was killed on 30 November 1805 at Mavila Thodu, near Pulpally.",
+    "scale": "large",
+    "scaleRationale": "A decade of guerrilla war in the Wayanad forests, longer than any single Anglo-Mysore campaign on this map.",
+    "types": [
+      "colonial-war",
+      "tribal-rising"
+    ],
+    "family": "conquest",
+    "theaters": [
+      "south",
+      "hills"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "internal",
+    "direction": "two-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "nation",
+      "region",
+      "tribe"
+    ],
+    "resources": [
+      {
+        "kind": "autonomy",
+        "centrality": "core"
+      },
+      {
+        "kind": "taxation",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1793,
+        "precision": "year"
+      },
+      "end": {
+        "year": 1805,
+        "precision": "day",
+        "month": 11,
+        "day": 30
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-mananthavady",
+        "name": "Mananthavady / Wayanad",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 76.004,
+        "latitude": 11.801,
+        "admin": {
+          "country": "India",
+          "state": "Kerala",
+          "district": "Wayanad"
+        }
+      },
+      {
+        "id": "loc-mavila-thodu",
+        "name": "Mavila Thodu, Pulpally",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 76.17,
+        "latitude": 11.8,
+        "admin": {
+          "country": "India",
+          "state": "Kerala",
+          "district": "Wayanad"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 76.004,
+      "latitude": 11.801,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "pazhassi-raja",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "kurichiya",
+        "role": "ally"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Nairs of Kottayam",
+        "kind": "caste",
+        "role": "fighters"
+      },
+      {
+        "name": "Kurichiya",
+        "kind": "tribe",
+        "role": "allies in Wayanad"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "anglo-mysore"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Remembering a warrior regent",
+        "creator": "The Hindu",
+        "year": 2011,
+        "url": "https://www.thehindu.com/features/kids/remembering-a-warrior-regent/article2567368.ece"
+      },
+      {
+        "title": "The Passion of Pazhassi Raja",
+        "creator": "Open",
+        "year": 2023,
+        "url": "https://openthemagazine.com/cover-story/the-passion-of-pazhassi-raja"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "velu-thampi-1809",
+    "slug": "velu-thampi",
+    "name": "Velu Thampi’s revolt",
+    "aliases": [
+      "Kundara Proclamation",
+      "Travancore revolt of 1809"
+    ],
+    "summary": "Velu Thampi, Dalawa of Travancore, turned on the Company Resident after the subsidiary treaty. On 11 January 1809 he issued the Kundara Proclamation, calling the country to arms. The attack on the garrison at Quilon failed. Surrounded at Mannadi, he killed himself. His body was gibbeted at Kannammoola.",
+    "scale": "medium",
+    "scaleRationale": "A princely-state war of weeks, not a presidency campaign, but an early open call against Company power in the south.",
+    "types": [
+      "colonial-war",
+      "agitation-with-violence"
+    ],
+    "family": "conquest",
+    "theaters": [
+      "south"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "internal",
+    "direction": "two-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "nation",
+      "region",
+      "caste"
+    ],
+    "resources": [
+      {
+        "kind": "autonomy",
+        "centrality": "core"
+      },
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1808,
+        "precision": "month",
+        "month": 12
+      },
+      "end": {
+        "year": 1809,
+        "precision": "month",
+        "month": 3
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-kundara",
+        "name": "Kundara",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 76.678,
+        "latitude": 8.959,
+        "admin": {
+          "country": "India",
+          "state": "Kerala",
+          "district": "Kollam"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 76.678,
+      "latitude": 8.959,
+      "precision": "village"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "velu-thampi",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "travancore",
+        "role": "state",
+        "note": "The Maharaja did not sustain the revolt."
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Nairs of Travancore",
+        "kind": "caste"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "pazhassi-1793"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The unsung artist",
+        "creator": "The Hindu",
+        "year": 2015,
+        "url": "https://www.thehindu.com/features/metroplus/society/r-haridas-painting-of-the-kundara-proclamation/article7770308.ece",
+        "note": "Places the Kundara Proclamation in 1809. The 11 January date is the Malayalam 1 Makaram 984 reading used in Kerala government memory."
+      },
+      {
+        "title": "Kundara Declaration by Veluthampi Dalava",
+        "creator": "Internet Archive",
+        "url": "https://archive.org/details/kundara-declaration"
+      }
+    ],
+    "confidence": "medium",
+    "status": "published"
+  },
+  {
+    "id": "kittur-1824",
+    "slug": "kittur-1824",
+    "name": "Kittur, 1824",
+    "aliases": [
+      "Rani Chennamma",
+      "Kittur revolt"
+    ],
+    "summary": "After the death of the Desai of Kittur, the Company refused to recognise the adopted heir Shivalingappa. Rani Chennamma held the fort. On 23 October 1824 the political agent St John Thackeray was killed in the first assault. A second force took the fort in early December. She died a prisoner at Bailhongal in 1829.",
+    "scale": "medium",
+    "scaleRationale": "A small principality’s war, but one of the first woman-led armed refusals of Company annexation, decades before Dalhousie’s doctrine of lapse.",
+    "types": [
+      "annexation",
+      "colonial-war"
+    ],
+    "family": "annexation",
+    "theaters": [
+      "south"
+    ],
+    "northeast": false,
+    "rule": "company",
+    "internalExternal": "internal",
+    "direction": "two-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "nation",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "autonomy",
+        "centrality": "core"
+      },
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1824,
+        "precision": "month",
+        "month": 10
+      },
+      "end": {
+        "year": 1824,
+        "precision": "month",
+        "month": 12
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-kittur",
+        "name": "Kittur fort",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 74.788,
+        "latitude": 15.593,
+        "admin": {
+          "country": "India",
+          "state": "Karnataka",
+          "district": "Belagavi"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 74.788,
+      "latitude": 15.593,
+      "precision": "village"
+    },
+    "parties": [
+      {
+        "actorId": "eic",
+        "role": "state"
+      },
+      {
+        "actorId": "rani-chennamma",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Kittur",
+        "kind": "nationality"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "doctrine-of-lapse"
+      }
+    ],
+    "historiography": [
+      {
+        "claim": "A precursor of 1857 and of the doctrine of lapse.",
+        "heldBy": "Karnataka public history; The Hindu, 2024"
+      }
+    ],
+    "sources": [
+      {
+        "title": "It’s 200 years since brave Rani Channamma fought the British at Kittur",
+        "creator": "The Hindu",
+        "year": 2024,
+        "url": "https://www.thehindu.com/news/national/karnataka/its-200-years-since-brave-rani-channamma-fought-the-british-at-kittur/article68629091.ece"
+      },
+      {
+        "title": "Story of Rani Chennamma, Kittur queen who stood up to the British",
+        "creator": "The Indian Express",
+        "year": 2025,
+        "url": "https://indianexpress.com/article/explained/explained-history/rani-chennamma-kittur-10324770"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "delhi-conspiracy-1912",
+    "slug": "delhi-conspiracy-1912",
+    "name": "Delhi conspiracy, 1912",
+    "aliases": [
+      "Hardinge bomb",
+      "Delhi-Lahore conspiracy"
+    ],
+    "summary": "On 23 December 1912 a bomb was thrown at the howdah of Viceroy Hardinge as the state procession entered Chandni Chowk, marking the transfer of the capital from Calcutta. Hardinge was wounded. An attendant on the elephant was killed. Rash Behari Bose organised the attempt; Basanta Kumar Biswas is named as the thrower. Bose later entered the Ghadar plot and fled to Japan.",
+    "scale": "small",
+    "scaleRationale": "One public assassination attempt; four men were later hanged in the Delhi conspiracy case.",
+    "types": [
+      "agitation-with-violence"
+    ],
+    "family": "agitation",
+    "theaters": [
+      "gangetic"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "nation",
+      "ideology"
+    ],
+    "resources": [
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1912,
+        "precision": "day",
+        "month": 12,
+        "day": 23
+      },
+      "end": {
+        "year": 1915,
+        "precision": "year",
+        "note": "Bose left for Japan after the Ghadar year."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-chandni-chowk",
+        "name": "Chandni Chowk",
+        "kind": "point",
+        "precision": "building",
+        "longitude": 77.231,
+        "latitude": 28.656,
+        "admin": {
+          "country": "India",
+          "state": "Delhi"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 77.231,
+      "latitude": 28.656,
+      "precision": "building"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "rashbehari-bose",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "anushilan-samiti",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "ghadr-1915"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Delhi Bomb",
+        "creator": "Joseph McQuade, Fugitive of Empire, Oxford",
+        "year": 2024,
+        "url": "https://academic.oup.com/book/57483/chapter/466894823"
+      },
+      {
+        "title": "Yesterdate: 23 December 1912",
+        "creator": "The Telegraph / Bengalinfo",
+        "year": 2024,
+        "url": "https://bengalinfo.com/newsdetail.php?newsid=351693"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "home-rule-1916",
+    "slug": "home-rule",
+    "name": "Home Rule Leagues",
+    "aliases": [
+      "All-India Home Rule League",
+      "Besant–Tilak Home Rule"
+    ],
+    "summary": "Tilak’s league (April 1916) and Besant’s (September 1916) asked for Home Rule within the Empire while the war lasted. On 16 June 1917 the Madras government interned Besant, Arundale, and Wadia under the Defence of India Rules. Hansard records Chamberlain approving the Madras action after the fact. The internment filled the leagues. She was released in September and presided over Congress that December.",
+    "scale": "medium",
+    "scaleRationale": "A national political campaign, not a war. Internment, not a body count, is the recorded day.",
+    "types": [
+      "agitation-with-violence"
+    ],
+    "family": "agitation",
+    "theaters": [
+      "south",
+      "konkan",
+      "gangetic"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "unclear",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "nation"
+    ],
+    "resources": [
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      },
+      {
+        "kind": "autonomy",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1916,
+        "precision": "month",
+        "month": 4
+      },
+      "end": {
+        "year": 1918,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-adyar",
+        "name": "Adyar, Madras",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 80.27,
+        "latitude": 13.006,
+        "admin": {
+          "country": "India",
+          "state": "Tamil Nadu",
+          "district": "Chennai"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 80.27,
+      "latitude": 13.006,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "annie-besant",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "tilak",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [],
+    "legalRegimes": [
+      {
+        "name": "Defence of India (Consolidation) Rules, 1915"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "rowlatt-1919"
+      }
+    ],
+    "sources": [
+      {
+        "title": "INDIA (MRS. BESANT)",
+        "creator": "Hansard HC Deb 26 June 1917 vol 95 cc198-9",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1917/jun/26/india-mrs-besant"
+      },
+      {
+        "title": "Grit and gumption: Annie Besant and the Indian freedom movement",
+        "creator": "Frontline / The Hindu",
+        "year": 2022,
+        "url": "https://frontline.thehindu.com/the-nation/grit-and-gumption-annie-besant-and-the-indian-freedom-movement/article38467206.ece"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "kheda-1918",
+    "slug": "kheda-1918",
+    "name": "Kheda satyagraha",
+    "aliases": [
+      "Kaira satyagraha",
+      "Khaira movement"
+    ],
+    "summary": "After crop failure in Kheda district, the Bombay government still demanded the full land revenue. In March 1918 Gandhi, with Vallabhbhai Patel and the Gujarat Sabha, asked cultivators at Nadiad to withhold the assessment. By early June the government collected only from those who could pay. Champaran had been inquiry. Kheda was refusal.",
+    "scale": "small",
+    "scaleRationale": "A district no-tax campaign. Little killing. It made Patel a peasant organiser.",
+    "types": [
+      "peasant-rising"
+    ],
+    "family": "peasant",
+    "theaters": [
+      "konkan"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "unclear",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region",
+      "caste"
+    ],
+    "resources": [
+      {
+        "kind": "taxation",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1918,
+        "precision": "month",
+        "month": 3
+      },
+      "end": {
+        "year": 1918,
+        "precision": "month",
+        "month": 6
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-nadiad",
+        "name": "Nadiad",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 72.862,
+        "latitude": 22.692,
+        "admin": {
+          "country": "India",
+          "state": "Gujarat",
+          "district": "Kheda"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 72.862,
+      "latitude": 22.692,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "gandhi",
+        "role": "mediator"
+      },
+      {
+        "actorId": "vallabhbhai-patel",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Patidar cultivators of Kheda",
+        "kind": "caste"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "previous",
+        "targetId": "champaran-1917"
+      },
+      {
+        "kind": "related",
+        "targetId": "bardoli-1928"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Satyagraha",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/satyagraha-philosophy"
+      },
+      {
+        "title": "Mahatma Gandhi: Emergence as nationalist leader",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Mahatma-Gandhi/Emergence-as-nationalist-leader"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "bardoli-1928",
+    "slug": "bardoli-1928",
+    "name": "Bardoli satyagraha",
+    "aliases": [
+      "Bardoli no-tax campaign"
+    ],
+    "summary": "The Bombay government raised the Bardoli assessment. On 12 February 1928 the taluka resolved, under Vallabhbhai Patel, not to pay the enhancement. Lands and cattle were attached. An official enquiry later cut the hike. The title Sardar dates from this campaign.",
+    "scale": "medium",
+    "scaleRationale": "A taluka satyagraha that became a national political fact, six years after Chauri Chaura had closed non-cooperation.",
+    "types": [
+      "peasant-rising"
+    ],
+    "family": "peasant",
+    "theaters": [
+      "konkan"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "unclear",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "region",
+      "caste"
+    ],
+    "resources": [
+      {
+        "kind": "taxation",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1928,
+        "precision": "day",
+        "month": 2,
+        "day": 12
+      },
+      "end": {
+        "year": 1928,
+        "precision": "month",
+        "month": 8
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-bardoli",
+        "name": "Bardoli",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 73.111,
+        "latitude": 21.123,
+        "admin": {
+          "country": "India",
+          "state": "Gujarat",
+          "district": "Surat"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 73.111,
+      "latitude": 21.123,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "vallabhbhai-patel",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "gandhi",
+        "role": "mediator"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Bardoli peasantry",
+        "kind": "caste"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "previous",
+        "targetId": "kheda-1918"
+      },
+      {
+        "kind": "related",
+        "targetId": "civil-disobedience-1930"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vallabhbhai Patel",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Vallabhbhai-Patel"
+      },
+      {
+        "title": "Bardoli peasants campaign against the Government of Bombay, 1928",
+        "creator": "Global Nonviolent Action Database",
+        "url": "https://nvdatabase.swarthmore.edu/content/bardoli-peasants-campaign-against-government-bombay-1928"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "simon-1928",
+    "slug": "simon-commission",
+    "name": "Simon Commission protests",
+    "aliases": [
+      "Simon Go Back",
+      "Lala Lajpat Rai"
+    ],
+    "summary": "The Statutory Commission had no Indian member. On 30 October 1928 Lala Lajpat Rai led a march at Lahore. Police under Superintendent James Scott lathi-charged the crowd. Rai died on 17 November. The government denied a causal role in Parliament. Bhagat Singh’s group set out to kill Scott and, on 17 December, shot J. P. Saunders.",
+    "scale": "medium",
+    "scaleRationale": "A national boycott whose Lahore day became the death that the Lahore conspiracy answered.",
+    "types": [
+      "agitation-with-violence",
+      "one-sided-violence"
+    ],
+    "family": "agitation",
+    "theaters": [
+      "punjab"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "nation"
+    ],
+    "resources": [
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1928,
+        "precision": "month",
+        "month": 2
+      },
+      "end": {
+        "year": 1928,
+        "precision": "day",
+        "month": 11,
+        "day": 17
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-lahore-simon",
+        "name": "Lahore",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 74.31,
+        "latitude": 31.588,
+        "admin": {
+          "country": "Pakistan",
+          "state": "Punjab"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 74.31,
+      "latitude": 31.588,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "lala-lajpat-rai",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Punjab",
+        "kind": "nationality"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "lahore-conspiracy"
+      },
+      {
+        "kind": "consequence",
+        "targetId": "lahore-conspiracy"
+      }
+    ],
+    "historiography": [
+      {
+        "claim": "The lathi blows caused Rai’s death.",
+        "heldBy": "Nationalist memory; Bhagat Singh’s group"
+      },
+      {
+        "claim": "He died of a heart attack; the police assault is denied as cause.",
+        "heldBy": "British parliamentary answers, 1928"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lala Lajpat Rai",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Lala-Lajpat-Rai"
+      },
+      {
+        "title": "Lajpat Rai",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Lajpat-Rai"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "writers-building-1930",
+    "slug": "writers-building-1930",
+    "name": "Writers’ Building raid",
+    "aliases": [
+      "Benoy-Badal-Dinesh",
+      "BBD Bag"
+    ],
+    "summary": "On 8 December 1930 Benoy Basu, Badal Gupta, and Dinesh Gupta of the Bengal Volunteers entered Writers’ Building in European clothes and shot Lt Col N. S. Simpson, inspector-general of prisons. A gunfight followed in the corridors. Badal took cyanide. Benoy died of his wound on the 13th. Dinesh was hanged at Alipore on 7 July 1931.",
+    "scale": "small",
+    "scaleRationale": "A raid on the Bengal secretariat, not a campaign of months. Dalhousie Square was later renamed for the three.",
+    "types": [
+      "agitation-with-violence"
+    ],
+    "family": "agitation",
+    "theaters": [
+      "bengal"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "two-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "nation",
+      "ideology"
+    ],
+    "resources": [
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1930,
+        "precision": "day",
+        "month": 12,
+        "day": 8
+      },
+      "end": {
+        "year": 1931,
+        "precision": "day",
+        "month": 7,
+        "day": 7
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-writers",
+        "name": "Writers’ Building",
+        "kind": "point",
+        "precision": "building",
+        "longitude": 88.346,
+        "latitude": 22.573,
+        "admin": {
+          "country": "India",
+          "state": "West Bengal",
+          "district": "Kolkata"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 88.346,
+      "latitude": 22.573,
+      "precision": "building"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "bengal-volunteers",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "chittagong-armoury"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Yesterdate: 8 December 1930",
+        "creator": "The Telegraph",
+        "year": 2022,
+        "url": "https://www.telegraphindia.com/my-kolkata/news/yesterdate-this-day-from-kolkatas-past-december-8-1930/cid/1902582"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "ina-trials-1945",
+    "slug": "ina-trials",
+    "name": "INA Red Fort trials",
+    "aliases": [
+      "Red Fort trials",
+      "INA Three"
+    ],
+    "summary": "From 5 November 1945 the first public court-martial of INA officers sat in the Red Fort: Shah Nawaz Khan, Prem Sahgal, and Gurbaksh Singh Dhillon, a Muslim, a Hindu, and a Sikh. They were convicted of waging war against the King and sentenced to transportation for life. The sentences were remitted. The Hindu records the crowd’s slogan from the walls. The field defeat at Imphal is the INA file; this is the political afterlife.",
+    "scale": "medium",
+    "scaleRationale": "A court-martial that became a national agitation, and one of the last mass unities before Direct Action Day.",
+    "types": [
+      "agitation-with-violence"
+    ],
+    "family": "agitation",
+    "theaters": [
+      "gangetic"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "unclear",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "nation",
+      "religion"
+    ],
+    "resources": [
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1945,
+        "precision": "day",
+        "month": 11,
+        "day": 5
+      },
+      "end": {
+        "year": 1946,
+        "precision": "month",
+        "month": 5
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-red-fort",
+        "name": "Red Fort",
+        "kind": "point",
+        "precision": "building",
+        "longitude": 77.241,
+        "latitude": 28.656,
+        "admin": {
+          "country": "India",
+          "state": "Delhi"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 77.241,
+      "latitude": 28.656,
+      "precision": "building"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "ina",
+        "role": "accused"
+      },
+      {
+        "actorId": "nehru",
+        "role": "mediator",
+        "note": "On the defence committee."
+      }
+    ],
+    "peoples": [],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "ina-1943"
+      },
+      {
+        "kind": "related",
+        "targetId": "rin-mutiny-1946"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The trial that progressed rapidly towards Independence",
+        "creator": "The Hindu",
+        "year": 2024,
+        "url": "https://www.thehindu.com/opinion/lead/the-trial-that-progressed-rapidly-towards-independence/article68525888.ece"
+      },
+      {
+        "title": "Trial at the Red Fort 1945-1946",
+        "creator": "Education About Asia / Association for Asian Studies",
+        "url": "https://www.asianstudies.org/publications/eaa/archives/trial-at-the-red-fort-1945-1946-the-indian-national-army-and-the-end-of-the-british-raj-in-india"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "punnapra-vayalar-1946",
+    "slug": "punnapra-vayalar",
+    "name": "Punnapra–Vayalar",
+    "aliases": [
+      "Punnapra-Vayalar uprising"
+    ],
+    "summary": "In October 1946 coir workers and peasants on the Alappuzha coast, organised by the Communist Party, rose against the Dewan of Travancore, C. P. Ramaswami Iyer, and against a proposed independent Travancore. Police fired at Punnapra. On 27 October the state army closed on the camps at Vayalar. Official dead have been given as 179. Later counts run from about 400–500 to a thousand. The numbers are not averaged here.",
+    "scale": "medium",
+    "scaleRationale": "Hundreds killed in four days on a short stretch of coast; a workers’ war against a princely Dewan, in the last year of the Raj.",
+    "types": [
+      "peasant-rising",
+      "agitation-with-violence"
+    ],
+    "family": "peasant",
+    "theaters": [
+      "south"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "two-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "class",
+      "caste",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "political-power",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "contributing"
+      },
+      {
+        "kind": "jobs",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1946,
+        "precision": "day",
+        "month": 10,
+        "day": 22
+      },
+      "end": {
+        "year": 1946,
+        "precision": "day",
+        "month": 10,
+        "day": 27
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-punnapra",
+        "name": "Punnapra",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 76.338,
+        "latitude": 9.48,
+        "admin": {
+          "country": "India",
+          "state": "Kerala",
+          "district": "Alappuzha"
+        }
+      },
+      {
+        "id": "loc-vayalar",
+        "name": "Vayalar",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 76.338,
+        "latitude": 9.71,
+        "admin": {
+          "country": "India",
+          "state": "Kerala",
+          "district": "Alappuzha"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 76.338,
+      "latitude": 9.48,
+      "precision": "village"
+    },
+    "parties": [
+      {
+        "actorId": "travancore",
+        "role": "state"
+      },
+      {
+        "actorId": "cp-ramaswami",
+        "role": "state"
+      },
+      {
+        "actorId": "cpi",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Coir workers and agricultural labour of Ambalappuzha–Cherthala",
+        "kind": "caste"
+      }
+    ],
+    "harm": {
+      "killed": {
+        "min": 179,
+        "max": 1000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "note": "Official 179; T. M. Thomas Isaac’s directory 400–500; some local histories to about a thousand.",
+        "sources": [
+          {
+            "title": "Punnapra-Vayalar — The blood-red uprising that shaped Kerala’s Left",
+            "creator": "The Hindu",
+            "year": 2025,
+            "url": "https://www.thehindu.com/news/national/kerala/punnapra-vayalar-the-blood-red-uprising-that-shaped-keralas-left-explained/article69845850.ece"
+          }
+        ]
+      }
+    },
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "telangana-1946"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Punnapra-Vayalar — The blood-red uprising that shaped Kerala’s Left",
+        "creator": "The Hindu",
+        "year": 2025,
+        "url": "https://www.thehindu.com/news/national/kerala/punnapra-vayalar-the-blood-red-uprising-that-shaped-keralas-left-explained/article69845850.ece"
+      },
+      {
+        "title": "Punnapra-Vayalar: New directory confirms 400-500 killed",
+        "creator": "Mathrubhumi",
+        "year": 2025,
+        "url": "https://english.mathrubhumi.com/news/kerala/latest-findings-confirm-400-killed-historic-punnapra-vayalar-uprising-kerala-smjm8bpe"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "tebhaga-1946",
+    "slug": "tebhaga-1946",
+    "name": "Tebhaga",
+    "aliases": [
+      "Tebhaga andolan"
+    ],
+    "summary": "From late 1946 the Kisan Sabha in Bengal asked sharecroppers for tebhaga: two-thirds of the harvest, stored in the peasant’s own kholan, not the jotedar’s. The movement was thickest in Dinajpur, Rangpur, Jalpaiguri, and 24 Parganas. Police, called in by landlords, fired on processions. By March 1947 it had been broken in most districts. No single death total is used here.",
+    "scale": "medium",
+    "scaleRationale": "A multi-district sharecropper war on the eve of Partition, overlapping the Bengal famine’s after and the 1946 killings.",
+    "types": [
+      "peasant-rising"
+    ],
+    "family": "peasant",
+    "theaters": [
+      "bengal"
+    ],
+    "northeast": false,
+    "rule": "crown",
+    "internalExternal": "internal",
+    "direction": "two-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "class",
+      "caste",
+      "region"
+    ],
+    "resources": [
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "taxation",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1946,
+        "precision": "month",
+        "month": 11
+      },
+      "end": {
+        "year": 1947,
+        "precision": "month",
+        "month": 3
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-rangpur",
+        "name": "Rangpur / North Bengal",
+        "kind": "point",
+        "precision": "region",
+        "longitude": 89.25,
+        "latitude": 25.75,
+        "admin": {
+          "country": "Bangladesh",
+          "state": "Rangpur"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 89.25,
+      "latitude": 25.75,
+      "precision": "region"
+    },
+    "parties": [
+      {
+        "actorId": "britain-crown",
+        "role": "state"
+      },
+      {
+        "actorId": "kisan-sabha",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "cpi",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Bengal sharecroppers (bargadars)",
+        "kind": "caste"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "telangana-1946"
+      },
+      {
+        "kind": "related",
+        "targetId": "bengal-famine-1943"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tebhaga movement to Nandigram: Five agrarian protest movements in India",
+        "creator": "The Indian Express",
+        "year": 2017,
+        "url": "https://indianexpress.com/article/research/tebhaga-movement-to-nandigram-five-agrarian-protest-movements-in-india-4695072/"
+      },
+      {
+        "title": "Art festival to remind Kolkata of one of Bengal’s biggest mass movements",
+        "creator": "The Hindu",
+        "year": 2024,
+        "url": "https://www.thehindu.com/entertainment/art/art-festival-to-remind-kolkata-of-one-of-bengals-biggest-mass-movements/article68859614.ece"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  }
+]

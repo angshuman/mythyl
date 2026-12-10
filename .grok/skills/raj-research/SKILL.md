@@ -29,7 +29,7 @@ Academic and direct. Name colonialism, massacre, famine policy, collective punis
 - Coordinates must match precision. Do not plot a village marker for a presidency-scale famine (`precision: "theater"` or `"region"`).
 - `rule`: `"company"` until 1858, `"crown"` after. `status`: `"published"`. `northeast: true` only for Assam/Manipur/Naga/Lushai/Khasi/Jaintia events.
 - IDs kebab-case, unique. New `actorId` values must exist in the matching `actors-*.json`. Reuse `eic` and `britain-crown` from `actors.json`.
-- `family` must be one of: conquest, annexation, revolt, tribal, peasant, massacre, agitation, famine, penal.
+- `family` must be one of: conquest, annexation, extraction, revolt, tribal, peasant, massacre, agitation, famine, penal. Use `extraction` for fiscal and commodity institutions (land revenue, opium, salt, tea, minerals, jute, cotton, grain). Resistance to those institutions stays peasant, agitation, or tribal.
 
 ## Do not duplicate these campaign ids
 
