@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "partition-1947",
+    "slug": "partition-1947",
+    "name": "Partition, 1947",
+    "aliases": [
+      "Partition of India",
+      "1947 population transfer"
+    ],
+    "summary": "The Radcliffe line cut Punjab and Bengal in August 1947. About fifteen million Hindus, Sikhs, and Muslims crossed it. Death counts sit in a band from two hundred thousand to two million. No census closed it.",
+    "narrative": "Independence came on 14–15 August; the award on the 17th. Trains arrived as corpses. Punjab’s two-way flight was over in months. Bengal’s was not: Hindu families kept leaving East Pakistan for decades. Britannica stores the displacement at about 15 million and the dead at 200,000 to 2,000,000. BBC uses 15 million displaced and about a million dead. The numbers are not averaged here.",
+    "scale": "large",
+    "scaleRationale": "The largest forced migration recorded in the twentieth century, with a death band in the hundreds of thousands to the low millions.",
+    "types": [
+      "forced-migration",
+      "communal-riot",
+      "pogrom"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration",
+      "communal"
+    ],
+    "northeast": false,
+    "internalExternal": "mixed",
+    "direction": "multi-sided",
+    "religiousDimension": "central",
+    "identityDimensions": [
+      "religion",
+      "nation",
+      "citizenship",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "citizenship",
+        "centrality": "core"
+      },
+      {
+        "kind": "religion",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1947,
+        "month": 8,
+        "precision": "month",
+        "note": "The killing in Punjab had begun in March. The line was drawn in August."
+      },
+      "end": {
+        "year": 1948,
+        "precision": "year",
+        "note": "Punjab’s transfer was largely over by early 1948. Bengal continued."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-punjab-partition",
+        "name": "Punjab",
+        "kind": "area-approx",
+        "precision": "theater",
+        "longitude": 75.5,
+        "latitude": 31.15,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Punjab",
+          "stateCode": "PB"
+        },
+        "note": "Theater centroid for the western transfer. Not a village."
+      },
+      {
+        "id": "loc-delhi-partition",
+        "name": "Delhi",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 77.209,
+        "latitude": 28.614,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Delhi",
+          "stateCode": "DL"
+        }
+      },
+      {
+        "id": "loc-bengal-partition",
+        "name": "West Bengal",
+        "kind": "area-approx",
+        "precision": "region",
+        "longitude": 88.36,
+        "latitude": 22.57,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "West Bengal",
+          "stateCode": "WB"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 75.5,
+      "latitude": 31.15,
+      "precision": "theater"
+    },
+    "parties": [
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "pk-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "hindu-sikh-refugees",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "muslim-partition-refugees",
+        "role": "victim-community"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Punjabi Hindus and Sikhs",
+        "kind": "religion",
+        "role": "driven east"
+      },
+      {
+        "name": "Punjabi Muslims",
+        "kind": "religion",
+        "role": "driven west"
+      },
+      {
+        "name": "Bengali Hindus",
+        "kind": "religion"
+      },
+      {
+        "name": "Bengali Muslims",
+        "kind": "religion"
+      }
+    ],
+    "harm": {
+      "killed": {
+        "min": 200000,
+        "max": 2000000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "Partition of India",
+            "creator": "Encyclopaedia Britannica",
+            "url": "https://www.britannica.com/event/Partition-of-India",
+            "note": "About 15 million displaced; deaths 200,000 to 2,000,000."
+          },
+          {
+            "title": "Partition: Why was British India divided 75 years ago?",
+            "creator": "BBC",
+            "year": 2022,
+            "url": "https://www.bbc.com/news/world-south-asia-62467438",
+            "note": "About 15 million displaced; 200,000 to one million killed or dead of disease in camps."
+          }
+        ],
+        "note": "No census. Do not treat any integer as established."
+      },
+      "displaced": {
+        "min": 12000000,
+        "max": 18000000,
+        "best": 15000000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "Partition of India",
+            "creator": "Encyclopaedia Britannica",
+            "url": "https://www.britannica.com/event/Partition-of-India"
+          },
+          {
+            "title": "The 1947 Partition of India",
+            "creator": "Ian Talbot",
+            "year": 2008,
+            "note": "An estimated 18 million displaced in the two-way flight."
+          }
+        ]
+      },
+      "sexualViolenceReported": true
+    },
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "kashmir-1947"
+      },
+      {
+        "kind": "related",
+        "targetId": "east-1964"
+      }
+    ],
+    "historiography": [
+      {
+        "claim": "A necessary price of two nation-states; deaths in the low hundreds of thousands.",
+        "heldBy": "Mountbatten and some official British accounts"
+      },
+      {
+        "claim": "The largest forced migration of the century, with a death band that still will not close.",
+        "heldBy": "Talbot, Butalia, Khan, Britannica"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Partition of India",
+        "creator": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Partition-of-India"
+      },
+      {
+        "title": "Partition: Why was British India divided 75 years ago?",
+        "creator": "BBC",
+        "year": 2022,
+        "url": "https://www.bbc.com/news/world-south-asia-62467438"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "tibetan-refugees-1959",
+    "slug": "tibetan-refugees-1959",
+    "name": "Tibetan refugees, 1959",
+    "aliases": [
+      "Dalai Lama’s flight",
+      "Tibetan exile in India"
+    ],
+    "summary": "On 31 March 1959 the Fourteenth Dalai Lama crossed at Khenzimane, in the Tawang sector, and asked India for asylum. More than eighty thousand Tibetans followed in the years after. Dharamshala became the seat of the exile administration.",
+    "scale": "medium",
+    "scaleRationale": "A lasting exile community of tens of thousands, not a war on Indian soil. The marker is the crossing and the settlements, not a death toll.",
+    "types": [
+      "forced-migration"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration"
+    ],
+    "northeast": false,
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "nation",
+      "religion",
+      "ethnicity",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "citizenship",
+        "centrality": "core"
+      },
+      {
+        "kind": "identity",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1959,
+        "month": 3,
+        "day": 31,
+        "precision": "day"
+      },
+      "ongoing": true
+    },
+    "locations": [
+      {
+        "id": "loc-dharamshala",
+        "name": "Dharamshala / McLeod Ganj",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 76.323,
+        "latitude": 32.239,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Himachal Pradesh",
+          "stateCode": "HP",
+          "district": "Kangra"
+        }
+      },
+      {
+        "id": "loc-khenzimane",
+        "name": "Khenzimane / Chuthangmu",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 91.72,
+        "latitude": 27.79,
+        "northeast": true,
+        "disputed": true,
+        "disputedBy": [
+          "China"
+        ],
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Arunachal Pradesh",
+          "stateCode": "AR",
+          "district": "Tawang"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 76.323,
+      "latitude": 32.239,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "in-gov",
+        "role": "state",
+        "note": "Nehru granted asylum."
+      },
+      {
+        "actorId": "cn-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "cta",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "tibetan-refugees",
+        "role": "victim-community"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Tibetans",
+        "kind": "ethnicity"
+      }
+    ],
+    "harm": {
+      "refugees": {
+        "min": 80000,
+        "max": 100000,
+        "best": 85000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "Dalai Lama’s arrival in Tawang: 65 years on",
+            "creator": "Firstpost / Claude Arpi",
+            "year": 2024,
+            "url": "https://www.firstpost.com/opinion/dalai-lamas-arrival-in-tawang-65-years-on-india-china-ties-remain-complex-and-chaotic-13753650.html",
+            "note": "More than 85,000 Tibetans came to India in the following years."
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "1959: The Year the Dalai Lama and Thousands of Tibetan Refugees Fled to Arunachal",
+        "creator": "The Wire",
+        "year": 2017,
+        "url": "https://thewire.in/culture/1959-the-year-the-dalai-lama-and-thousands-of-tibetan-refugees-fled-to-arunachal"
+      },
+      {
+        "title": "Dalai Lama’s arrival in Tawang: 65 years on",
+        "creator": "Firstpost",
+        "year": 2024,
+        "url": "https://www.firstpost.com/opinion/dalai-lamas-arrival-in-tawang-65-years-on-india-china-ties-remain-complex-and-chaotic-13753650.html"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "chakma-hajong",
+    "slug": "chakma-hajong",
+    "name": "Chakma and Hajong settlement",
+    "aliases": [
+      "Kaptai displacement",
+      "Chakma–Hajong in Arunachal"
+    ],
+    "summary": "The Kaptai dam and later persecution drove Chakma Buddhists and Hajong Hindus out of the Chittagong Hill Tracts. India settled 2,748 families, 14,888 people, in NEFA between 1964 and 1969. Citizenship is still unfinished.",
+    "scale": "medium",
+    "scaleRationale": "A frontier settlement of tens of thousands, stretched over sixty years of court orders and a demographic quarrel with Arunachal’s indigenous organisations.",
+    "types": [
+      "forced-migration"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration",
+      "northeast"
+    ],
+    "northeast": true,
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "tribe",
+      "religion",
+      "citizenship",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "citizenship",
+        "centrality": "core"
+      },
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1964,
+        "precision": "year",
+        "note": "Kaptai reservoir filled in the early 1960s; NEFA settlement 1964–69."
+      },
+      "ongoing": true
+    },
+    "locations": [
+      {
+        "id": "loc-diyun",
+        "name": "Diyun, Changlang",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 96.14,
+        "latitude": 27.54,
+        "northeast": true,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Arunachal Pradesh",
+          "stateCode": "AR",
+          "district": "Changlang"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 96.14,
+      "latitude": 27.54,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "bd-gov",
+        "role": "state",
+        "note": "Then East Pakistan."
+      },
+      {
+        "actorId": "chakma-hajong",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "aapsu",
+        "role": "accused",
+        "note": "Has demanded their ouster from Arunachal."
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Chakma",
+        "kind": "tribe",
+        "role": "Buddhist, from the Chittagong Hill Tracts"
+      },
+      {
+        "name": "Hajong",
+        "kind": "tribe",
+        "role": "Hindu, a smaller share of the settlement"
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Citizenship Act, 1955",
+        "note": "Supreme Court in 1996 and 2015 told the Union to process applications. Inner Line / CAA exemption still blocks a collective grant in Arunachal."
+      }
+    ],
+    "harm": {
+      "refugees": {
+        "min": 14888,
+        "max": 100000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "How Chakmas and Hajongs settled in North East, why Arunachal worries about citizenship",
+            "creator": "The Indian Express",
+            "year": 2017,
+            "url": "https://indianexpress.com/article/explained/how-chakmas-and-hajongs-settled-in-north-east-why-arunachal-worries-about-citizenship-4851866/",
+            "note": "2,748 families, 14,888 persons, settled in NEFA 1964–69. A 1996 state white paper put the later population over 60,000."
+          },
+          {
+            "title": "Who are Chakma and Hajong refugees in Arunachal Pradesh?",
+            "creator": "The Indian Express",
+            "year": 2017,
+            "url": "https://indianexpress.com/article/who-is/who-are-chakma-and-hajong-refugees-in-arunachal-pradesh-4841615/",
+            "note": "Some later political counts run to one lakh. Census language tables are lower."
+          }
+        ],
+        "note": "14,888 is the rehabilitation figure. Later population counts mix natural growth with a political argument. They are not a second influx."
+      }
+    },
+    "sources": [
+      {
+        "title": "How Chakmas and Hajongs settled in North East",
+        "creator": "The Indian Express",
+        "year": 2017,
+        "url": "https://indianexpress.com/article/explained/how-chakmas-and-hajongs-settled-in-north-east-why-arunachal-worries-about-citizenship-4851866/"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "bangladesh-1971-refugees",
+    "slug": "bangladesh-1971-refugees",
+    "name": "East Bengal refugees, 1971",
+    "aliases": [
+      "Bangladesh refugee crisis",
+      "1971 influx"
+    ],
+    "summary": "Operation Searchlight on 25 March 1971 drove East Pakistanis into India. UNHCR called the flight of ten million the most dramatic exodus of the century. Most were in West Bengal, Tripura, Meghalaya, and Assam. Most went home after December.",
+    "scale": "large",
+    "scaleRationale": "Ten million people on Indian soil in nine months. The 1971 war itself is not plotted on this map; the camps are.",
+    "types": [
+      "forced-migration"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration"
+    ],
+    "northeast": false,
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "nation",
+      "religion",
+      "migration",
+      "citizenship"
+    ],
+    "resources": [
+      {
+        "kind": "citizenship",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      },
+      {
+        "kind": "border",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1971,
+        "month": 3,
+        "day": 25,
+        "precision": "day"
+      },
+      "end": {
+        "year": 1972,
+        "month": 3,
+        "precision": "month",
+        "note": "Repatriation ran into 1972. A residue stayed, and entered later Assam and Tripura politics."
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-bongaon-1971",
+        "name": "Bongaon / Petrapole",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 88.82,
+        "latitude": 23.04,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "West Bengal",
+          "stateCode": "WB",
+          "district": "North 24 Parganas"
+        }
+      },
+      {
+        "id": "loc-agartala-1971",
+        "name": "Agartala",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 91.287,
+        "latitude": 23.831,
+        "northeast": true,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Tripura",
+          "stateCode": "TR"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 88.82,
+      "latitude": 23.04,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "pk-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "bd-gov",
+        "role": "victim-community",
+        "note": "The people who became Bangladesh."
+      },
+      {
+        "actorId": "unhcr",
+        "role": "mediator"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "East Bengalis",
+        "kind": "ethnicity"
+      },
+      {
+        "name": "Bengali Hindus",
+        "kind": "religion",
+        "role": "a large share of those who crossed"
+      }
+    ],
+    "harm": {
+      "refugees": {
+        "min": 9000000,
+        "max": 10000000,
+        "best": 9899305,
+        "unit": "persons",
+        "of": "civilian",
+        "asOf": {
+          "year": 1971,
+          "month": 12,
+          "day": 1,
+          "precision": "day"
+        },
+        "contested": false,
+        "sources": [
+          {
+            "title": "The State of the World’s Refugees 2000, Chapter 3: Rupture in South Asia",
+            "creator": "UNHCR",
+            "year": 2000,
+            "url": "https://www.unhcr.org/media/state-worlds-refugees-2000-fifty-years-humanitarian-action-chapter-3-rupture-south-asia",
+            "note": "Government of India table, 1 December 1971: 9,899,305 in camps and outside, across West Bengal, Tripura, Meghalaya, Assam, Bihar, Madhya Pradesh, Uttar Pradesh."
+          },
+          {
+            "title": "History of UNHCR",
+            "creator": "UNHCR",
+            "url": "https://www.unhcr.org/history-unhcr",
+            "note": "The flight of 10 million Bengalis to India in 1971 was the most dramatic exodus of the 20th century."
+          }
+        ]
+      }
+    },
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "tripura-insurgency"
+      },
+      {
+        "kind": "related",
+        "targetId": "assam-movement"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The State of the World’s Refugees 2000, Chapter 3",
+        "creator": "UNHCR",
+        "year": 2000,
+        "url": "https://www.unhcr.org/media/state-worlds-refugees-2000-fifty-years-humanitarian-action-chapter-3-rupture-south-asia"
+      },
+      {
+        "title": "Death toll among the Bangladeshi refugees of the 1971 war",
+        "creator": "PLOS One",
+        "year": 2025,
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0320760"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "mizo-grouping",
+    "slug": "mizo-grouping",
+    "name": "Mizo village grouping",
+    "aliases": [
+      "Khawkhawm",
+      "Protected and Progressive Villages",
+      "Operation Accomplishment"
+    ],
+    "summary": "From January 1967 the army emptied Mizo villages into group centres along the highway. Old settlements were burned. About four-fifths of the district’s people were moved. Grouping ended around 1970. The insurgency it was meant to starve lasted until 1986.",
+    "scale": "large",
+    "scaleRationale": "A whole hill people relocated. Deaths are not the measure. 236,162 of 318,093 were grouped.",
+    "types": [
+      "forced-migration",
+      "military-operation"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration",
+      "northeast"
+    ],
+    "northeast": true,
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "tribe",
+      "region",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "land",
+        "centrality": "core"
+      },
+      {
+        "kind": "autonomy",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1967,
+        "month": 1,
+        "day": 14,
+        "precision": "day",
+        "note": "First PPV order."
+      },
+      "end": {
+        "year": 1970,
+        "precision": "year"
+      }
+    },
+    "locations": [
+      {
+        "id": "loc-mizo-hills-grouping",
+        "name": "Mizo Hills",
+        "kind": "area-approx",
+        "precision": "region",
+        "longitude": 92.8,
+        "latitude": 23.5,
+        "northeast": true,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Mizoram",
+          "stateCode": "MZ"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 92.8,
+      "latitude": 23.5,
+      "precision": "region"
+    },
+    "parties": [
+      {
+        "actorId": "in-army",
+        "role": "state"
+      },
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "mnf",
+        "role": "insurgent"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Mizo",
+        "kind": "tribe"
+      }
+    ],
+    "legalRegimes": [
+      {
+        "name": "Defence of India Rules, 1962"
+      },
+      {
+        "name": "Assam Maintenance of Public Order Act, 1953"
+      }
+    ],
+    "harm": {
+      "displaced": {
+        "min": 236162,
+        "max": 236162,
+        "best": 236162,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": false,
+        "sources": [
+          {
+            "title": "A Study of Refugees in Mizoram (Policies and Practices 46)",
+            "creator": "Mahanirban Calcutta Research Group",
+            "year": 2011,
+            "url": "https://mcrg.ac.in/PP46.pdf",
+            "note": "Grouping 1967–70 affected 236,162. 81,931 were left ungrouped. District population 318,093 in 1970 — about 82 per cent moved."
+          },
+          {
+            "title": "Mizoram: Contours of Non-military Intervention",
+            "creator": "Vijendra Singh Jafa, SATP Faultlines vol. 4",
+            "year": 2000,
+            "url": "https://www.satp.org/faultline-chapter-details/volume-4/mizoram-contours-of-non-military-intervention",
+            "note": "Over 80 per cent of the Mizo Hills population relocated into group centres."
+          }
+        ]
+      }
+    },
+    "relations": [
+      {
+        "kind": "child",
+        "targetId": "mizo-insurgency",
+        "note": "A counterinsurgency method inside the MNF war."
+      }
+    ],
+    "sources": [
+      {
+        "title": "A Study of Refugees in Mizoram",
+        "creator": "MCRG",
+        "year": 2011,
+        "url": "https://mcrg.ac.in/PP46.pdf"
+      },
+      {
+        "title": "Mizoram: Contours of Non-military Intervention",
+        "creator": "SATP",
+        "year": 2000,
+        "url": "https://www.satp.org/faultline-chapter-details/volume-4/mizoram-contours-of-non-military-intervention"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "sri-lanka-tamil-refugees",
+    "slug": "sri-lanka-tamil-refugees",
+    "name": "Sri Lankan Tamil refugees",
+    "aliases": [
+      "Eelam refugees",
+      "Mandapam camp"
+    ],
+    "summary": "After Black July 1983, Sri Lankan Tamils crossed the Palk Strait to Tamil Nadu. Official inflows in four phases run from about 303,000 to 335,000. Camps at Mandapam and inland still hold tens of thousands. India is not a party to the 1951 Refugee Convention.",
+    "scale": "medium",
+    "scaleRationale": "Three hundred thousand arrivals over four decades; a camp population that has not gone home.",
+    "types": [
+      "forced-migration"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration"
+    ],
+    "northeast": false,
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "absent",
+    "identityDimensions": [
+      "ethnicity",
+      "language",
+      "nation",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "citizenship",
+        "centrality": "core"
+      },
+      {
+        "kind": "identity",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1983,
+        "month": 7,
+        "day": 24,
+        "precision": "day"
+      },
+      "ongoing": true
+    },
+    "locations": [
+      {
+        "id": "loc-mandapam",
+        "name": "Mandapam camp, Ramanathapuram",
+        "kind": "point",
+        "precision": "village",
+        "longitude": 79.12,
+        "latitude": 9.28,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Tamil Nadu",
+          "stateCode": "TN",
+          "district": "Ramanathapuram"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 79.12,
+      "latitude": 9.28,
+      "precision": "village"
+    },
+    "parties": [
+      {
+        "actorId": "tn-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "sl-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "sri-lankan-tamils",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "ltte",
+        "role": "insurgent",
+        "note": "The war they fled; also the reason later arrivals were watched after Rajiv Gandhi’s assassination."
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Sri Lankan Tamils",
+        "kind": "ethnicity"
+      }
+    ],
+    "harm": {
+      "refugees": {
+        "min": 302543,
+        "max": 334797,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "A story of displacement to one of empowerment",
+            "creator": "The Hindu / S.C. Chandrahasan",
+            "year": 2024,
+            "url": "https://www.thehindu.com/opinion/op-ed/a-story-of-displacement-to-one-of-empowerment/article68308770.ece",
+            "note": "334,797 sought refuge in Tamil Nadu since 1983, in four phases. On 1 January 2024: 57,975 in 105 camps and about 40,000 registered outside."
+          },
+          {
+            "title": "Refugees from Sri Lanka in Tamil Nadu, Rajya Sabha Q. 2007",
+            "creator": "Ministry of Home Affairs",
+            "year": 2009,
+            "note": "Four phases to 2 July 2009: 134,053 + 122,078 + 22,418 + 23,994 = 302,543."
+          }
+        ],
+        "note": "Inflow totals are not a present camp census. Many were repatriated, died, or left the rolls."
+      }
+    },
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "rajiv-gandhi-1991"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A story of displacement to one of empowerment",
+        "creator": "The Hindu",
+        "year": 2024,
+        "url": "https://www.thehindu.com/opinion/op-ed/a-story-of-displacement-to-one-of-empowerment/article68308770.ece"
+      },
+      {
+        "title": "A history of Sri Lankan refugees in India",
+        "creator": "The Indian Express",
+        "year": 2022,
+        "url": "https://indianexpress.com/article/research/a-history-of-sri-lankan-refugees-in-india-7858886/"
+      }
+    ],
+    "confidence": "high",
+    "status": "published"
+  },
+  {
+    "id": "kashmiri-pandit-exodus",
+    "slug": "kashmiri-pandit-exodus",
+    "name": "Kashmiri Pandit exodus",
+    "aliases": [
+      "Pandit migration 1990",
+      "Kashmiri Hindu exodus"
+    ],
+    "summary": "In January 1990, targeted killings and public threats drove most Kashmiri Pandits out of the Valley. Scholarly counts of those who left sit around 90,000–140,000. Pandit groups and much official Indian memory call it ethnic cleansing. Other Valley accounts call it a flight amid a general collapse. The departure itself is documented.",
+    "scale": "medium",
+    "scaleRationale": "A community emptied from a valley. Deaths in the early years are in the low hundreds on government lists; displacement is the larger, and contested, figure.",
+    "types": [
+      "forced-migration",
+      "one-sided-violence"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration",
+      "kashmir"
+    ],
+    "northeast": false,
+    "internalExternal": "internal",
+    "direction": "one-sided",
+    "religiousDimension": "central",
+    "identityDimensions": [
+      "religion",
+      "ethnicity",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "identity",
+        "centrality": "core"
+      },
+      {
+        "kind": "religion",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      },
+      {
+        "kind": "citizenship",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 1990,
+        "month": 1,
+        "precision": "month"
+      },
+      "ongoing": true,
+      "note": "Return remains a political argument. Jagti township in Jammu was built for those who did not go back."
+    },
+    "locations": [
+      {
+        "id": "loc-jammu-pandits",
+        "name": "Jammu (Jagti, Muthi, Purkhoo)",
+        "kind": "area-approx",
+        "precision": "city",
+        "longitude": 74.857,
+        "latitude": 32.727,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Jammu and Kashmir",
+          "stateCode": "JK",
+          "district": "Jammu"
+        }
+      },
+      {
+        "id": "loc-valley-pandits",
+        "name": "Kashmir Valley",
+        "kind": "area-approx",
+        "precision": "region",
+        "longitude": 74.8,
+        "latitude": 34.08,
+        "disputed": true,
+        "disputedBy": [
+          "Pakistan"
+        ],
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Jammu and Kashmir",
+          "stateCode": "JK"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 74.857,
+      "latitude": 32.727,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "kashmiri-pandits",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "jk-militants",
+        "role": "insurgent"
+      },
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Kashmiri Pandits",
+        "kind": "religion"
+      }
+    ],
+    "harm": {
+      "killed": {
+        "min": 219,
+        "max": 399,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "Explained: The Kashmir Pandit tragedy",
+            "creator": "The Indian Express",
+            "year": 2020,
+            "url": "https://indianexpress.com/article/explained/exodus-of-kashmiri-pandits-from-valley-6232410/",
+            "note": "KPSS: 399 Pandits killed by militants 1990–2011, most in 1989–90. Government lists often 219–399. These are multi-year tallies, not a single January day."
+          }
+        ]
+      },
+      "displaced": {
+        "min": 90000,
+        "max": 150000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "Explained: The Kashmir Pandit tragedy",
+            "creator": "The Indian Express",
+            "year": 2020,
+            "url": "https://indianexpress.com/article/explained/exodus-of-kashmiri-pandits-from-valley-6232410/",
+            "note": "KPSS: of 75,343 families in January 1990, more than 70,000 fled 1990–92."
+          }
+        ],
+        "note": "Scholarly range commonly 90,000–140,000 persons from a Valley population of about 120,000–140,000. Some claims run to 300,000. Census 1981 Hindus in the Valley were about 125,000. Do not average."
+      }
+    },
+    "historiography": [
+      {
+        "claim": "Ethnic cleansing of Hindus from the Valley.",
+        "heldBy": "Pandit organisations; much official Indian memory"
+      },
+      {
+        "claim": "A migration amid a general collapse of order, not a planned expulsion of one community.",
+        "heldBy": "Some Valley political actors and a part of the later scholarship"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "child",
+        "targetId": "kashmir-insurgency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Explained: The Kashmir Pandit tragedy",
+        "creator": "The Indian Express",
+        "year": 2020,
+        "url": "https://indianexpress.com/article/explained/exodus-of-kashmiri-pandits-from-valley-6232410/"
+      },
+      {
+        "title": "Thirty years on, still no spring for the Pandits",
+        "creator": "The Hindu",
+        "year": 2020,
+        "url": "https://www.thehindu.com/opinion/lead/thirty-years-on-still-no-spring-for-the-pandits/article30618444.ece"
+      }
+    ],
+    "confidence": "medium",
+    "status": "published"
+  },
+  {
+    "id": "rohingya-india",
+    "slug": "rohingya-india",
+    "name": "Rohingya in India",
+    "aliases": [
+      "Rohingya refugees India"
+    ],
+    "summary": "Rohingya from Rakhine reached India after the 2012 violence and, in larger numbers, after the August 2017 clearance operations. Most of that flight went to Bangladesh. The Union has told the Supreme Court that about 40,000 are in India; UNHCR’s registered figure is much lower. India is not a party to the 1951 Convention.",
+    "scale": "small",
+    "scaleRationale": "Tens of thousands on Indian soil. The million-person camps are in Bangladesh. The Indian file is a legal and political quarrel, not a census of a war.",
+    "types": [
+      "forced-migration"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration"
+    ],
+    "northeast": false,
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "ethnicity",
+      "religion",
+      "citizenship",
+      "migration"
+    ],
+    "resources": [
+      {
+        "kind": "citizenship",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      },
+      {
+        "kind": "identity",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 2012,
+        "precision": "year",
+        "note": "2012 Rakhine violence sent the first recent wave. August 2017 is the larger Myanmar flight."
+      },
+      "ongoing": true
+    },
+    "locations": [
+      {
+        "id": "loc-hyderabad-rohingya",
+        "name": "Hyderabad (Balapur / Shaheen Nagar)",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 78.51,
+        "latitude": 17.35,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Telangana",
+          "stateCode": "TS",
+          "district": "Hyderabad"
+        }
+      },
+      {
+        "id": "loc-jammu-rohingya",
+        "name": "Jammu (Narwal, Channi Rama)",
+        "kind": "point",
+        "precision": "city",
+        "longitude": 74.88,
+        "latitude": 32.7,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Jammu and Kashmir",
+          "stateCode": "JK",
+          "district": "Jammu"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 78.51,
+      "latitude": 17.35,
+      "precision": "city"
+    },
+    "parties": [
+      {
+        "actorId": "rohingya",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "myanmar-junta",
+        "role": "state"
+      },
+      {
+        "actorId": "unhcr",
+        "role": "mediator"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Rohingya",
+        "kind": "ethnicity"
+      }
+    ],
+    "harm": {
+      "refugees": {
+        "min": 16500,
+        "max": 43000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "India can’t deport Rohingya refugees, says UNHCR",
+            "creator": "Oneindia, quoting UNHCR and the Union affidavit",
+            "year": 2017,
+            "url": "https://www.oneindia.com/india/india-can-t-deport-rohingya-refugees-says-unhcr-2547871.html",
+            "note": "Centre to the Supreme Court: some 40,000–43,000 in India. UNHCR: about 16,500 registered."
+          }
+        ],
+        "note": "Registered and estimated populations are different objects. Bangladesh, not India, holds the 2017 camps."
+      }
+    },
+    "historiography": [
+      {
+        "claim": "Illegal migrants and a security risk; India may deport them.",
+        "heldBy": "Union of India, 2017 Supreme Court affidavit"
+      },
+      {
+        "claim": "Refugees entitled to non-refoulement even though India has not signed the 1951 Convention.",
+        "heldBy": "UNHCR"
+      }
+    ],
+    "sources": [
+      {
+        "title": "India can’t deport Rohingya refugees, says UNHCR",
+        "creator": "Oneindia",
+        "year": 2017,
+        "url": "https://www.oneindia.com/india/india-can-t-deport-rohingya-refugees-says-unhcr-2547871.html"
+      },
+      {
+        "title": "Seven years of crisis for Rohingya refugees",
+        "creator": "UNHCR",
+        "year": 2024,
+        "url": "https://www.unhcr.org/news/briefing-notes/seven-years-crisis-rohingya-refugees"
+      }
+    ],
+    "confidence": "medium",
+    "status": "published"
+  },
+  {
+    "id": "myanmar-chin-2021",
+    "slug": "myanmar-chin-2021",
+    "name": "Chin refugees in Mizoram",
+    "aliases": [
+      "Myanmar coup refugees",
+      "Zo refugees"
+    ],
+    "summary": "After the 1 February 2021 coup in Myanmar, Chin/Zo families crossed the Tiau into Mizoram. Champhai took the most. State counts have run from about 9,000 in June 2021 to the low-to-mid thirty thousands. Mizoram refused the Centre’s instruction to push them back.",
+    "scale": "medium",
+    "scaleRationale": "Tens of thousands in a small state, ongoing, on a kinship claim the state government would not drop.",
+    "types": [
+      "forced-migration"
+    ],
+    "family": "migration",
+    "theaters": [
+      "migration",
+      "northeast"
+    ],
+    "northeast": true,
+    "internalExternal": "transnational",
+    "direction": "one-sided",
+    "religiousDimension": "present",
+    "identityDimensions": [
+      "tribe",
+      "ethnicity",
+      "migration",
+      "citizenship"
+    ],
+    "resources": [
+      {
+        "kind": "identity",
+        "centrality": "core"
+      },
+      {
+        "kind": "migration",
+        "centrality": "core"
+      },
+      {
+        "kind": "citizenship",
+        "centrality": "contributing"
+      }
+    ],
+    "time": {
+      "start": {
+        "year": 2021,
+        "month": 2,
+        "day": 1,
+        "precision": "day"
+      },
+      "ongoing": true
+    },
+    "locations": [
+      {
+        "id": "loc-champhai",
+        "name": "Champhai / Zokhawthar",
+        "kind": "point",
+        "precision": "district",
+        "longitude": 93.39,
+        "latitude": 23.36,
+        "northeast": true,
+        "admin": {
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Mizoram",
+          "stateCode": "MZ",
+          "district": "Champhai"
+        }
+      }
+    ],
+    "primaryPoint": {
+      "longitude": 93.39,
+      "latitude": 23.36,
+      "precision": "district"
+    },
+    "parties": [
+      {
+        "actorId": "mizoram-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "in-gov",
+        "role": "state"
+      },
+      {
+        "actorId": "myanmar-junta",
+        "role": "state"
+      },
+      {
+        "actorId": "chin-zo",
+        "role": "victim-community"
+      },
+      {
+        "actorId": "yma",
+        "role": "ally"
+      }
+    ],
+    "peoples": [
+      {
+        "name": "Chin / Zo",
+        "kind": "tribe"
+      },
+      {
+        "name": "Mizo",
+        "kind": "tribe",
+        "role": "host community"
+      }
+    ],
+    "harm": {
+      "refugees": {
+        "min": 9247,
+        "max": 40000,
+        "unit": "persons",
+        "of": "civilian",
+        "contested": true,
+        "sources": [
+          {
+            "title": "Mizoram sheltering over 9,000 coup-hit Myanmar nationals",
+            "creator": "Deccan Herald / PTI",
+            "year": 2021,
+            "url": "https://www.deccanherald.com/india/mizoram-sheltering-over-9000-coup-hit-myanmar-nationals-sparks-debate-on-refugee-policy-998131.html",
+            "note": "CID, 15 June 2021: 9,247 Myanmar nationals in ten districts; Champhai 4,156. Chief Minister Zoramthanga refused the Centre’s deportation instruction."
+          },
+          {
+            "title": "Myanmar refugee count drops in Mizoram",
+            "creator": "The Times of India",
+            "year": 2024,
+            "url": "https://timesofindia.indiatimes.com/city/guwahati/myanmar-refugee-count-drops-in-mizoram/articleshow/116607828.cms",
+            "note": "32,794 as of 18 December 2024, of whom 16,892 in 127 camps."
+          },
+          {
+            "title": "How is Mizoram handling the refugee crisis?",
+            "creator": "The Hindu",
+            "year": 2025,
+            "url": "https://www.thehindu.com/news/national/mizoram/how-is-mizoram-handling-the-refugee-crisis/article69805112.ece",
+            "note": "Mizoram houses more than 40,000 shelter-seekers from Myanmar, Bangladesh, and Manipur combined."
+          }
+        ],
+        "note": "The 40,000 figure in some 2024–25 reports mixes Myanmar Chin with Bawm from the CHT and Kuki-Zo IDPs from Manipur. The Myanmar-only band used here is about 9,000 in mid-2021 to the low-to-mid thirty thousands later."
+      }
+    },
+    "relations": [
+      {
+        "kind": "related",
+        "targetId": "manipur-2023"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mizoram sheltering over 9,000 coup-hit Myanmar nationals",
+        "creator": "Deccan Herald",
+        "year": 2021,
+        "url": "https://www.deccanherald.com/india/mizoram-sheltering-over-9000-coup-hit-myanmar-nationals-sparks-debate-on-refugee-policy-998131.html"
+      },
+      {
+        "title": "How is Mizoram handling the refugee crisis?",
+        "creator": "The Hindu",
+        "year": 2025,
+        "url": "https://www.thehindu.com/news/national/mizoram/how-is-mizoram-handling-the-refugee-crisis/article69805112.ece"
+      }
+    ],
+    "confidence": "medium",
+    "visualization": {
+      "pulse": true
+    },
+    "status": "published"
+  }
+]

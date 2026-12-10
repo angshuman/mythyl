@@ -67,5 +67,11 @@
     "label": "Integration",
     "color": "#9a937e",
     "hint": "Princely-state annexation"
+  },
+  {
+    "id": "migration",
+    "label": "Migration",
+    "color": "#7d6e8a",
+    "hint": "Refugees, expulsion, and forced relocation"
   }
 ]

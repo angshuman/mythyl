@@ -31,6 +31,7 @@
         { "title": "Uppsala Conflict Data Program", "url": "https://ucdp.uu.se/" },
         { "title": "ACLED", "url": "https://acleddata.com/" },
         { "title": "South Asia Terrorism Portal", "url": "https://www.satp.org/" },
+        { "title": "UNHCR", "url": "https://www.unhcr.org/" },
         { "title": "Press Information Bureau", "url": "https://www.pib.gov.in/" }
       ]
     },

@@ -1,0 +1,455 @@
+[
+  {
+    "id": "punjab-august-1947",
+    "conflictId": "partition-1947",
+    "name": "Punjab, August 1947",
+    "kind": "displacement",
+    "time": {
+      "year": 1947,
+      "month": 8,
+      "precision": "month"
+    },
+    "place": {
+      "name": "Attari–Wagah, Punjab",
+      "longitude": 74.573,
+      "latitude": 31.605,
+      "precision": "theater",
+      "admin": {
+        "country": "India",
+        "state": "Punjab",
+        "district": "Amritsar"
+      }
+    },
+    "summary": "Independence came on 14–15 August; the Radcliffe award on the 17th. Columns of Hindus and Sikhs moved east, Muslims west. Trains were attacked. About 15 million people crossed the new line. Death counts for the fortnight are not stored as a single integer.",
+    "sides": [
+      {
+        "label": "Hindu and Sikh columns",
+        "role": "unclear",
+        "kind": "civilian"
+      },
+      {
+        "label": "Muslim columns",
+        "role": "unclear",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "civilian",
+        "sideLabel": "civilians on both sides of the Punjab line",
+        "contested": true,
+        "note": "Campaign holds the published death band. This day-span is the crossing, not a body count."
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "BBC",
+        "headline": "Partition: Why was British India divided 75 years ago?",
+        "year": 2022,
+        "url": "https://www.bbc.com/news/world-south-asia-62467438",
+        "excerpt": "About 15 million people travelled, often hundreds of miles, to cross the new frontiers. Between 200,000 and one million people are estimated to have been killed or died of disease in refugee camps.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "delhi-september-1947",
+    "conflictId": "partition-1947",
+    "name": "Delhi, September 1947",
+    "kind": "displacement",
+    "time": {
+      "year": 1947,
+      "month": 9,
+      "precision": "month"
+    },
+    "place": {
+      "name": "Delhi",
+      "longitude": 77.209,
+      "latitude": 28.614,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Delhi"
+      }
+    },
+    "summary": "In September 1947 Delhi turned on its Muslims. Hindu and Sikh refugees from West Punjab filled the city. Muslim families were driven toward Purana Qila and Humayun’s Tomb, and toward Pakistan. The capital became both a killing ground and a camp.",
+    "sides": [
+      {
+        "label": "Hindu and Sikh crowds, some incoming refugees",
+        "role": "attacker",
+        "kind": "civilian"
+      },
+      {
+        "label": "Delhi Muslims",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [
+      {
+        "of": "civilian",
+        "sideLabel": "Muslims in Delhi",
+        "contested": true,
+        "note": "City-wide death counts are not agreed. Displacement into the fort camps is documented."
+      }
+    ],
+    "reports": [
+      {
+        "outlet": "The New Yorker",
+        "headline": "The Great Divide",
+        "year": 2015,
+        "url": "https://www.newyorker.com/magazine/2015/06/29/the-great-divide-books-dalrymple",
+        "excerpt": "By 1948, as the great migration drew to a close, more than fifteen million people had been uprooted, and between one and two million were dead.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "khenzimane-1959",
+    "conflictId": "tibetan-refugees-1959",
+    "name": "Dalai Lama crosses at Khenzimane",
+    "kind": "displacement",
+    "time": {
+      "year": 1959,
+      "month": 3,
+      "day": 31,
+      "precision": "day"
+    },
+    "place": {
+      "name": "Khenzimane, Tawang",
+      "longitude": 91.72,
+      "latitude": 27.79,
+      "precision": "village",
+      "admin": {
+        "country": "India",
+        "state": "Arunachal Pradesh",
+        "district": "Tawang"
+      }
+    },
+    "summary": "On 31 March 1959 the Fourteenth Dalai Lama crossed the McMahon Line at Khenzimane and was received by the Assistant Political Officer, Tawang, and a detachment of Assam Rifles at Chuthangmu. Nehru had already been asked for asylum. More than 85,000 Tibetans followed in the years after.",
+    "sides": [
+      {
+        "label": "Dalai Lama and Tibetan refugees",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "tibetan-refugees"
+      },
+      {
+        "label": "Assam Rifles / Government of India",
+        "role": "defender",
+        "kind": "state-forces",
+        "actorId": "in-assam-rifles"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Wire",
+        "headline": "1959: The Year the Dalai Lama and Thousands of Tibetan Refugees Fled to Arunachal",
+        "year": 2017,
+        "url": "https://thewire.in/culture/1959-the-year-the-dalai-lama-and-thousands-of-tibetan-refugees-fled-to-arunachal",
+        "excerpt": "On March 31, 1959, the Dalai Lama fought his way through the snow to reach Chutangmu, a tiny Assam Rifles outpost near Tawang, to request asylum in India.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "nefa-chakma-1964",
+    "conflictId": "chakma-hajong",
+    "name": "NEFA settlement of Chakmas and Hajongs",
+    "kind": "displacement",
+    "time": {
+      "year": 1964,
+      "precision": "year",
+      "note": "Settlement ran 1964–69."
+    },
+    "place": {
+      "name": "Diyun, Changlang",
+      "longitude": 96.14,
+      "latitude": 27.54,
+      "precision": "district",
+      "admin": {
+        "country": "India",
+        "state": "Arunachal Pradesh",
+        "district": "Changlang"
+      }
+    },
+    "summary": "India moved 2,748 Chakma and Hajong families — 14,888 people — from the Chittagong Hill Tracts into NEFA between 1964 and 1969, after the Kaptai dam and later persecution in East Pakistan. They were registered as refugees and then rehabilitated. Citizenship applications are still open.",
+    "sides": [
+      {
+        "label": "Chakma and Hajong families",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "chakma-hajong"
+      },
+      {
+        "label": "Government of India",
+        "role": "unclear",
+        "kind": "state-forces",
+        "actorId": "in-gov"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Indian Express",
+        "headline": "How Chakmas and Hajongs settled in North East, why Arunachal worries about citizenship",
+        "year": 2017,
+        "url": "https://indianexpress.com/article/explained/how-chakmas-and-hajongs-settled-in-north-east-why-arunachal-worries-about-citizenship-4851866/",
+        "excerpt": "Altogether 14,888 persons of 2,748 families were settled in NEFA in 1964-69.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "petrapole-1971",
+    "conflictId": "bangladesh-1971-refugees",
+    "name": "East Bengal influx, 1971",
+    "kind": "displacement",
+    "time": {
+      "year": 1971,
+      "month": 5,
+      "precision": "month",
+      "note": "Searchlight began 25 March. By late spring the camps were a mass."
+    },
+    "place": {
+      "name": "Bongaon / Petrapole",
+      "longitude": 88.82,
+      "latitude": 23.04,
+      "precision": "district",
+      "admin": {
+        "country": "India",
+        "state": "West Bengal",
+        "district": "North 24 Parganas"
+      }
+    },
+    "summary": "From 25 March 1971, East Pakistanis crossed into West Bengal, Tripura, Meghalaya, and Assam. UNHCR later called the flight of ten million the most dramatic exodus of the century. A Government of India table for 1 December 1971 counted 9,899,305 in and outside camps.",
+    "sides": [
+      {
+        "label": "East Bengali refugees",
+        "role": "target",
+        "kind": "civilian"
+      },
+      {
+        "label": "Pakistan Army (East Pakistan)",
+        "role": "attacker",
+        "kind": "foreign-forces",
+        "actorId": "pk-gov"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "UNHCR",
+        "headline": "History of UNHCR",
+        "url": "https://www.unhcr.org/history-unhcr",
+        "excerpt": "The flight of 10 million Bengalis to India in 1971 was the most dramatic exodus of the 20th century. UNHCR acted as focal point for a vast relief operation.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ppv-1967",
+    "conflictId": "mizo-grouping",
+    "name": "Protected and Progressive Villages",
+    "kind": "displacement",
+    "time": {
+      "year": 1967,
+      "month": 1,
+      "day": 14,
+      "precision": "day"
+    },
+    "place": {
+      "name": "Vairengte–Aizawl highway",
+      "longitude": 92.76,
+      "latitude": 24.2,
+      "precision": "region",
+      "admin": {
+        "country": "India",
+        "state": "Mizoram"
+      }
+    },
+    "summary": "On 14 January 1967 the first Protected and Progressive Villages were ordered along the Silchar–Aizawl–Lunglei road. Villages were emptied on a day’s notice and often burned. By 1970, 236,162 people — about 82 per cent of the Mizo Hills — had been grouped.",
+    "sides": [
+      {
+        "label": "Indian Army",
+        "role": "attacker",
+        "kind": "state-forces",
+        "actorId": "in-army"
+      },
+      {
+        "label": "Mizo villagers",
+        "role": "target",
+        "kind": "civilian"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Mahanirban Calcutta Research Group",
+        "headline": "A Study of Refugees in Mizoram",
+        "year": 2011,
+        "url": "https://mcrg.ac.in/PP46.pdf",
+        "excerpt": "Grouping of villages in the Mizo Hills during 1967-70 had affected a population of 236,162. Out of a total population of 318,093 in 1970 a total of 236,162 or 82 per cent were moved.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mandapam-1983",
+    "conflictId": "sri-lanka-tamil-refugees",
+    "name": "Mandapam, after Black July",
+    "kind": "displacement",
+    "time": {
+      "year": 1983,
+      "month": 7,
+      "day": 24,
+      "precision": "day"
+    },
+    "place": {
+      "name": "Mandapam camp, Ramanathapuram",
+      "longitude": 79.12,
+      "latitude": 9.28,
+      "precision": "village",
+      "admin": {
+        "country": "India",
+        "state": "Tamil Nadu",
+        "district": "Ramanathapuram"
+      }
+    },
+    "summary": "Black July in Colombo began on 24 July 1983. The first of four waves of Sri Lankan Tamils crossed to Tamil Nadu. Mandapam, once a transit for indentured plantation labour going the other way, became the reception camp. Phase I, to the end of 1987, is officially 134,053 people.",
+    "sides": [
+      {
+        "label": "Sri Lankan Tamils",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "sri-lankan-tamils"
+      },
+      {
+        "label": "Government of Tamil Nadu",
+        "role": "defender",
+        "kind": "state-forces",
+        "actorId": "tn-gov"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "The Hindu",
+        "headline": "A story of displacement to one of empowerment",
+        "year": 2024,
+        "url": "https://www.thehindu.com/opinion/op-ed/a-story-of-displacement-to-one-of-empowerment/article68308770.ece",
+        "excerpt": "Since 1983, 3,34,797 Sri Lankan Tamils have sought refuge in Tamil Nadu. They came in four phases that coincided with the escalation of conflict in Sri Lanka since 1983: 1,34,054 from 1983-87.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rohingya-2017-india",
+    "conflictId": "rohingya-india",
+    "name": "Rohingya in India, 2017",
+    "kind": "displacement",
+    "time": {
+      "year": 2017,
+      "month": 8,
+      "day": 25,
+      "precision": "day",
+      "note": "Myanmar’s clearance operations began 25 August. The Union’s Supreme Court affidavit followed in September."
+    },
+    "place": {
+      "name": "Hyderabad",
+      "longitude": 78.51,
+      "latitude": 17.35,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Telangana",
+        "district": "Hyderabad"
+      }
+    },
+    "summary": "From 25 August 2017, Myanmar’s operations in Rakhine drove some 700,000 Rohingya into Bangladesh. A smaller population was already in India, in Hyderabad, Jammu, Delhi, and Mewat. The Union told the Supreme Court that about 40,000 were in the country and that it could deport them. UNHCR’s registered figure was about 16,500.",
+    "sides": [
+      {
+        "label": "Rohingya",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "rohingya"
+      },
+      {
+        "label": "Union of India",
+        "role": "unclear",
+        "kind": "state-forces",
+        "actorId": "in-gov"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Oneindia",
+        "headline": "India can’t deport Rohingya refugees, says UNHCR",
+        "year": 2017,
+        "url": "https://www.oneindia.com/india/india-can-t-deport-rohingya-refugees-says-unhcr-2547871.html",
+        "excerpt": "The Centre in its affidavit to the apex court stated that there are some 43,000 Rohingya refugees in India currently. But the UNHCR says only 16,500 are registered with it.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "champhai-2021",
+    "conflictId": "myanmar-chin-2021",
+    "name": "Chin flight into Champhai",
+    "kind": "displacement",
+    "time": {
+      "year": 2021,
+      "month": 6,
+      "day": 15,
+      "precision": "day"
+    },
+    "place": {
+      "name": "Champhai",
+      "longitude": 93.326,
+      "latitude": 23.456,
+      "precision": "city",
+      "admin": {
+        "country": "India",
+        "state": "Mizoram",
+        "district": "Champhai"
+      }
+    },
+    "summary": "On 15 June 2021 Mizoram police recorded 9,247 Myanmar nationals in ten districts, 4,156 of them in Champhai. The Chin state chief minister had crossed the night before. Chief Minister Zoramthanga had already refused the Centre’s instruction to push the arrivals back, calling them ethnic Mizo kin.",
+    "sides": [
+      {
+        "label": "Chin / Zo refugees",
+        "role": "target",
+        "kind": "civilian",
+        "actorId": "chin-zo"
+      },
+      {
+        "label": "Government of Mizoram",
+        "role": "defender",
+        "kind": "state-forces",
+        "actorId": "mizoram-gov"
+      }
+    ],
+    "casualties": [],
+    "reports": [
+      {
+        "outlet": "Deccan Herald",
+        "headline": "Mizoram sheltering over 9,000 coup-hit Myanmar nationals, sparks debate on refugee policy",
+        "year": 2021,
+        "url": "https://www.deccanherald.com/india/mizoram-sheltering-over-9000-coup-hit-myanmar-nationals-sparks-debate-on-refugee-policy-998131.html",
+        "excerpt": "Mizoram Chief Minister Zoramthanga refused to comply with the Centre’s directive, saying it was his responsibility to take care of the ethnic Chin refugees as they are ethnically Mizo brethren.",
+        "stance": "independent"
+      }
+    ],
+    "confidence": "high"
+  }
+]

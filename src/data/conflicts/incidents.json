@@ -2470,9 +2470,9 @@
   },
   {
     "id": "pandit-exodus-1990",
-    "conflictId": "kashmir-insurgency",
+    "conflictId": "kashmiri-pandit-exodus",
     "name": "Kashmiri Pandit exodus",
-    "kind": "other",
+    "kind": "displacement",
     "time": {
       "year": 1990,
       "month": 1,

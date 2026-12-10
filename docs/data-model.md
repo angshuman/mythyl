@@ -19,7 +19,7 @@ page. Map colour is `Conflict.family` → `families.json`. Scale is marker size.
 ## Must-have groups
 
 1. **Identity** — id, slug, name, aliases, summary, narrative, status, confidence
-2. **Scale and type** — small/medium/large + rationale (size); `family` legend type (colour: naxal, naga, bodo, northeast, kashmir, punjab, communal, external, interstate, integration); stacked types; theaters; northeast flag; two-sided / one-sided; internal / external / mixed / transnational
+2. **Scale and type** — small/medium/large + rationale (size); `family` legend type (colour: naxal, naga, bodo, northeast, kashmir, punjab, communal, environment, external, interstate, integration, migration); stacked types; theaters; northeast flag; two-sided / one-sided; internal / external / mixed / transnational
 3. **Time** — fuzzy dates (day/month/year/decade), circa, ongoing, phases, nested events
 4. **Place** — primary WGS84 point with precision; locations[] as point/polygon/admin; admin hierarchy; disputed; bbox/geometry for zoom
 5. **Actors** — reusable actor table; roles; splinter/merge/parent; external support (sanctuary, arms, training, funds) marked contested

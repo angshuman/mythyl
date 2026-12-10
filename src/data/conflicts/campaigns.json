@@ -778,6 +778,10 @@
       {
         "kind": "related",
         "targetId": "naga-insurgency"
+      },
+      {
+        "kind": "related",
+        "targetId": "mizo-grouping"
       }
     ],
     "sources": [
@@ -1931,6 +1935,10 @@
       {
         "kind": "related",
         "targetId": "kargil-1999"
+      },
+      {
+        "kind": "related",
+        "targetId": "kashmiri-pandit-exodus"
       }
     ],
     "sources": [

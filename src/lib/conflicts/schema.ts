@@ -75,7 +75,8 @@ export type ConflictFamily =
   | "punjab"
   | "communal"
   | "environment"
-  | "external";
+  | "external"
+  | "migration";
 
 export type FamilyDef = {
   id: ConflictFamily;
@@ -107,6 +108,7 @@ export type ConflictType =
   | "peace-operation"
   | "agitation-with-violence"
   | "resource-conflict"
+  | "forced-migration"
   | "other";
 
 export type ResourceStake =
@@ -369,6 +371,7 @@ export type IncidentKind =
   | "clash"
   | "siege"
   | "kidnapping"
+  | "displacement"
   | "other";
 
 export type SideKind =
@@ -505,6 +508,7 @@ export const THEATERS = [
   "communal",
   "environment",
   "integration",
+  "migration",
   "west-india",
   "south-india",
 ] as const;
@@ -554,7 +558,7 @@ export const FIELD_GROUPS: {
     fields: [
       { name: "scale (small / medium / large)", need: "Map encoding. Recodable; rationale is stored." },
       { name: "types[]", need: "War, insurgency, riot, pogrom, operation, terror attack can stack." },
-      { name: "family", need: "Legend type and map color: naxal, naga, bodo, northeast, kashmir, punjab, communal, external, interstate, integration." },
+      { name: "family", need: "Legend type and map color: naxal, naga, bodo, northeast, kashmir, punjab, communal, external, interstate, integration, migration." },
       { name: "theaters[]", need: "kashmir, northeast, naxal, communal, interstate…" },
       { name: "northeast", need: "Fast filter for the Northeast section." },
       { name: "direction", need: "Two-sided war vs one-sided killing vs a crowd." },

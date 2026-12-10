@@ -1,0 +1,164 @@
+[
+  {
+    "id": "unhcr",
+    "name": "UNHCR",
+    "aliases": [
+      "United Nations High Commissioner for Refugees",
+      "UN Refugee Agency"
+    ],
+    "kind": "peace-force"
+  },
+  {
+    "id": "cta",
+    "name": "Central Tibetan Administration",
+    "aliases": [
+      "Tibetan government-in-exile"
+    ],
+    "kind": "ethnic-group",
+    "ethnicity": [
+      "Tibetan"
+    ]
+  },
+  {
+    "id": "tibetan-refugees",
+    "name": "Tibetan refugees",
+    "kind": "ethnic-group",
+    "ethnicity": [
+      "Tibetan"
+    ],
+    "religion": [
+      "Buddhist"
+    ]
+  },
+  {
+    "id": "chakma-hajong",
+    "name": "Chakma and Hajong settlers",
+    "kind": "tribe",
+    "tribes": [
+      "Chakma",
+      "Hajong"
+    ],
+    "religion": [
+      "Buddhist",
+      "Hindu"
+    ]
+  },
+  {
+    "id": "bd-gov",
+    "name": "Bangladesh",
+    "aliases": [
+      "East Pakistan",
+      "Pakistan (East)"
+    ],
+    "kind": "foreign-state"
+  },
+  {
+    "id": "sl-gov",
+    "name": "Sri Lanka",
+    "aliases": [
+      "Ceylon"
+    ],
+    "kind": "foreign-state"
+  },
+  {
+    "id": "myanmar-junta",
+    "name": "Myanmar",
+    "aliases": [
+      "Burma",
+      "Tatmadaw",
+      "State Administration Council"
+    ],
+    "kind": "foreign-state"
+  },
+  {
+    "id": "yma",
+    "name": "Young Mizo Association",
+    "aliases": [
+      "YMA"
+    ],
+    "kind": "civilian-crowd",
+    "ethnicity": [
+      "Mizo"
+    ]
+  },
+  {
+    "id": "mizoram-gov",
+    "name": "Government of Mizoram",
+    "kind": "state",
+    "parentId": "in-gov"
+  },
+  {
+    "id": "tn-gov",
+    "name": "Government of Tamil Nadu",
+    "kind": "state",
+    "parentId": "in-gov"
+  },
+  {
+    "id": "kashmiri-pandits",
+    "name": "Kashmiri Pandits",
+    "kind": "religious-community",
+    "religion": [
+      "Hindu"
+    ],
+    "ethnicity": [
+      "Kashmiri"
+    ]
+  },
+  {
+    "id": "rohingya",
+    "name": "Rohingya",
+    "kind": "ethnic-group",
+    "ethnicity": [
+      "Rohingya"
+    ],
+    "religion": [
+      "Muslim"
+    ]
+  },
+  {
+    "id": "chin-zo",
+    "name": "Chin / Zo refugees",
+    "kind": "tribe",
+    "tribes": [
+      "Chin",
+      "Zo",
+      "Mizo"
+    ]
+  },
+  {
+    "id": "sri-lankan-tamils",
+    "name": "Sri Lankan Tamils",
+    "kind": "ethnic-group",
+    "ethnicity": [
+      "Tamil"
+    ],
+    "language": [
+      "Tamil"
+    ]
+  },
+  {
+    "id": "hindu-sikh-refugees",
+    "name": "Hindu and Sikh Partition refugees",
+    "kind": "religious-community",
+    "religion": [
+      "Hindu",
+      "Sikh"
+    ]
+  },
+  {
+    "id": "muslim-partition-refugees",
+    "name": "Muslim Partition refugees",
+    "kind": "religious-community",
+    "religion": [
+      "Muslim"
+    ]
+  },
+  {
+    "id": "aapsu",
+    "name": "All Arunachal Pradesh Students' Union",
+    "aliases": [
+      "AAPSU"
+    ],
+    "kind": "civilian-crowd"
+  }
+]

@@ -463,6 +463,7 @@ function ConflictBody({
 }) {
   const papers = reportsForConflict(conflict.id);
   const killed = conflict.harm?.killed;
+  const moved = conflict.harm?.displaced ?? conflict.harm?.refugees;
 
   return (
     <aside className="map-card" aria-live="polite" data-locked={locked ? "true" : "false"}>
@@ -503,6 +504,16 @@ function ConflictBody({
               ? `${killed.min.toLocaleString("en-IN")}–${killed.max.toLocaleString("en-IN")} killed`
               : "deaths contested"}
           {killed.contested ? " · figures contested" : ""}
+        </p>
+      ) : null}
+      {moved ? (
+        <p className={styles.killed}>
+          {moved.best != null
+            ? `about ${moved.best.toLocaleString("en-IN")} ${moved.unit === "households" ? "households" : "people"} displaced`
+            : moved.min != null && moved.max != null
+              ? `${moved.min.toLocaleString("en-IN")}–${moved.max.toLocaleString("en-IN")} ${moved.unit === "households" ? "households" : "people"} displaced`
+              : "displacement contested"}
+          {moved.contested ? " · figures contested" : ""}
         </p>
       ) : null}
       {conflict.peoples.length > 0 ? (
