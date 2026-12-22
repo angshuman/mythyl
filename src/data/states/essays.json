@@ -50,13 +50,23 @@
     ]
   },
   {
+    "id": "longrun",
+    "title": "Fifty years of prices and prosperity",
+    "kicker": "1975–2025",
+    "color": "#e85d4c",
+    "paragraphs": [
+      "The national panel on this page is an all-India reading, not a state choropleth. Cost of living is the World Bank consumer price index FP.CPI.TOTL (2010=100), which the Bank takes from IMF International Financial Statistics: a linked national CPI across India’s changes of base. From 1975 to 2025 that index rises from 8.02 to 233.06, 29.0 times. Nominal GDP per person, NY.GDP.PCAP.CN in current rupees, rises from ₹1,394 to ₹2,35,929, 169 times. Real GDP per person, NY.GDP.PCAP.KN in constant rupees with inflation removed, rises from ₹33,198 to ₹2,21,811, 6.7 times, with a 2020 Covid dip to 4.8 times the 1975 level. Each line is set to 1× in 1975 and drawn on a log scale, so equal vertical distances are equal multiples.",
+      "These three series are not the map. Prices and Food prices on the choropleth are MOSPI’s 2012=100 combined state CPI from 2011. Income is MOSPI per-capita NSDP, compiled in RBI Handbook Table 10 at 2011–12 prices from 2011, with all-India NNI as the dashed national reference. GDP per person is not NSDP. The World Bank linked CPI is not the MOSPI 2012=100 index. The atlas does not splice one onto the other. Real GDP per person is inflation-adjusted output per head, not household income."
+    ]
+  },
+  {
     "id": "reading",
     "title": "How to read this atlas",
     "kicker": "Method",
     "color": "#9a937e",
     "paragraphs": [
-      "Income is the default choropleth: per-capita NSDP at 2011–12 prices. Survival — infant mortality — is the second layer. Extreme and LMI are poverty: Tendulkar people on the map for 2004, 2009 and 2011; 2022 and 2023 are grey because there is no published state table at the World Bank lines. Pick a year on the reading grid. Click a state for the year-scaled charts; India, Escape, a second click on the same state, or a click on the sea returns the whole country. Diamonds on the chart are events that fall in those years. Hover or tap a diamond, or a row in the list under the chart, for the name and a short note. Union, state and local mark the political scale of the fact, not a death count.",
-      "A rank in 2023 without a slope is a postcard; the right-hand chart is the slope. On a phone the numbers and the plot sit in a sheet, with India always on the toolbar. Sources sit on every series point, and on poverty the older Tendulkar sources and the newer World Bank sources are listed separately. Where a number is missing, the field is omitted. This page does not invent a death toll for communal riots, for Bhopal, or for Covid-19, and it does not invent a 2022 state poverty table."
+      "Income is the default choropleth: per-capita NSDP at 2011–12 prices. Survival — infant mortality — is the second layer. Prices and Food prices are MOSPI combined CPI, 2012=100, from 2011. Extreme and LMI are poverty: Tendulkar people on the map for 2004, 2009 and 2011; 2022 and 2023 are grey because there is no published state table at the World Bank lines. Pick a year on the reading grid. Click a state for the year-scaled charts; India, Escape, a second click on the same state, or a click on the sea returns the whole country. Diamonds on the chart are events that fall in those years. Hover or tap a diamond, or a row in the list under the chart, for the name and a short note. Union, state and local mark the political scale of the fact, not a death count.",
+      "A rank in 2023 without a slope is a postcard; the right-hand chart is the slope. Below the map, 50 years of prices and prosperity is a separate all-India World Bank / IMF IFS panel, 1975–2025, each series set to 1× in 1975. It is not spliced onto the MOSPI state CPI or the RBI constant-price NSDP charts. On a phone the numbers and the plot sit in a sheet, with India always on the toolbar. Sources sit on every series point, and on poverty the older Tendulkar sources and the newer World Bank sources are listed separately. Where a number is missing, the field is omitted. This page does not invent a death toll for communal riots, for Bhopal, or for Covid-19, and it does not invent a 2022 state poverty table."
     ]
   }
 ]

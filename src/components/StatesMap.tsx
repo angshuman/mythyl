@@ -668,7 +668,11 @@ export function StatesMap() {
       <div className="map-stage">
         <header className="map-head">
           <div className="map-head-top">
-            <p className="map-kicker">States · {YEAR_MIN}–{YEAR_MAX}</p>
+            <p className="map-kicker">
+              States · {YEAR_MIN}–{YEAR_MAX}
+              {" · "}
+              <a href="#fifty">50 years of prices and prosperity</a>
+            </p>
             <h1>Income, survival, poverty, and power</h1>
             <em className="map-tools-count">
               {STATES.length} units · {visibleEvents.length} events
@@ -980,6 +984,12 @@ export function StatesMap() {
                   yLabel="Extreme poverty rate · Tendulkar vs World Bank $3.00"
                   height={compactUi ? 68 : 86}
                 />
+              ) : null}
+              {indiaMode ? (
+                <p className="state-longrun-link">
+                  Separate national chart, 1975–2025: World Bank / IMF IFS, not spliced to MOSPI CPI or RBI NSDP.{" "}
+                  <a href="#fifty">50 years of prices and prosperity</a>
+                </p>
               ) : null}
               {cpiOn ? (
                 <>

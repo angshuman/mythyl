@@ -488,7 +488,235 @@
   border-top: 0;
 }
 
+.map-page[data-atlas="states"] .map-kicker a,
+.map-page[data-atlas="states"] .map-card-summary a,
+.map-page[data-atlas="states"] .state-longrun-link a {
+  color: var(--paper);
+  text-decoration: underline;
+  text-decoration-color: rgba(231, 220, 200, 0.35);
+  text-underline-offset: 0.18em;
+}
+
+.state-longrun-link {
+  margin: 0.35rem 0 0.15rem;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--paper-dim);
+}
+
+.map-page[data-atlas="states"] .state-panel .map-card-summary {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--paper-dim);
+}
+
+#fifty {
+  scroll-margin-top: 4.2rem;
+}
+
+.longrun h2 {
+  max-width: 18ch;
+}
+
+.longrun-lede {
+  margin: 0 0 1.6rem;
+  max-width: 42rem;
+}
+
+.longrun-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.4rem;
+  margin: 0 0 1.8rem;
+}
+
+.longrun-kpi {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.85rem 1rem;
+  align-items: start;
+  padding: 0.15rem 0 0.15rem 0.9rem;
+  border-left: 2px solid var(--rule);
+}
+
+.longrun-kpi[data-series="cpi"] {
+  border-left-color: #e85d4c;
+}
+
+.longrun-kpi[data-series="nominal"] {
+  border-left-color: #e7dcc8;
+}
+
+.longrun-kpi[data-series="real"] {
+  border-left-color: #e3b23c;
+}
+
+.longrun .longrun-kpi-value {
+  margin: 0;
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--paper);
+}
+
+.longrun .longrun-kpi[data-series="cpi"] .longrun-kpi-value {
+  color: #e85d4c;
+}
+
+.longrun .longrun-kpi[data-series="real"] .longrun-kpi-value {
+  color: #e3b23c;
+}
+
+.longrun-kpi h3 {
+  margin: 0 0 0.2rem;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--paper);
+}
+
+.longrun-kpi p {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.longrun-kpi p span {
+  display: block;
+  color: var(--paper-dim);
+}
+
+.longrun-chart {
+  margin: 0 0 1.4rem;
+}
+
+.longrun-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.2rem;
+  margin: 0 0 0.7rem;
+  font-size: 0.72rem;
+  color: var(--paper-dim);
+}
+
+.longrun-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.longrun-legend i {
+  display: block;
+  width: 1.35rem;
+  height: 0;
+  border-top: 2px solid currentColor;
+}
+
+.longrun-legend span[data-series="nominal"] {
+  color: #e7dcc8;
+}
+
+.longrun-legend span[data-series="nominal"] i {
+  border-top-style: dashed;
+}
+
+.longrun-legend span[data-series="cpi"] {
+  color: #e85d4c;
+}
+
+.longrun-legend span[data-series="real"] {
+  color: #e3b23c;
+}
+
+.longrun-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: pan-y;
+  cursor: crosshair;
+}
+
+.longrun-tick,
+.longrun-scale,
+.longrun-anno,
+.longrun-end-sub {
+  fill: rgba(231, 220, 200, 0.58);
+  font-size: 12px;
+}
+
+.longrun-scale,
+.longrun-anno,
+.longrun-end-sub {
+  font-size: 11px;
+}
+
+.longrun-end {
+  font-size: 15px;
+  font-weight: 500;
+}
+
 @media (max-width: 800px) {
+  .longrun-tick,
+  .longrun-scale,
+  .longrun-anno,
+  .longrun-end-sub {
+    font-size: 13px;
+  }
+
+  .longrun-end {
+    font-size: 14px;
+  }
+}
+
+.longrun-readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0.55rem 0 0;
+  font-size: 0.78rem;
+  color: var(--paper-dim);
+}
+
+.longrun-readout b {
+  color: var(--paper);
+  font-weight: 500;
+}
+
+.longrun-note {
+  max-width: 52rem;
+  font-size: 0.86rem !important;
+}
+
+.longrun-sources {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.longrun-sources a {
+  color: var(--paper-dim);
+  text-decoration: underline;
+  text-decoration-color: rgba(231, 220, 200, 0.28);
+  text-underline-offset: 0.16em;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 800px) {
+  .longrun-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .longrun h2 {
+    max-width: none;
+  }
+
   .map-page[data-atlas="states"] {
     overflow-x: clip;
     max-width: 100%;
