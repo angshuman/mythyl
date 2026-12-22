@@ -7,6 +7,26 @@ type Film = (typeof FILMS)[number];
 
 const FILMS = [
   {
+    id: "raj",
+    title: "Colonial violence in India",
+    kicker: "Map tour",
+    span: "3m 10s",
+    src: "/video/raj.mp4",
+    poster: "/video/raj.jpg",
+    href: "/raj",
+    lede: "Conquest, famine, massacre, and resistance, from Plassey to Partition.",
+  },
+  {
+    id: "extraction",
+    title: "Colonial extraction in India",
+    kicker: "Map tour",
+    span: "2m 18s",
+    src: "/video/extraction.mp4",
+    poster: "/video/extraction.jpg",
+    href: "/raj",
+    lede: "Opium, salt, tea, coal, jute, cotton, gold, and grain, priced in today's dollars.",
+  },
+  {
     id: "conflicts",
     title: "Armed conflict in India",
     kicker: "Map tour",

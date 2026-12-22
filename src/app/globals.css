@@ -33,7 +33,9 @@ html::-webkit-scrollbar,
 body::-webkit-scrollbar,
 .map-card::-webkit-scrollbar,
 .map-rail-chips::-webkit-scrollbar,
-.years-drawer-inner::-webkit-scrollbar {
+.years-drawer-inner::-webkit-scrollbar,
+.film-modal-side::-webkit-scrollbar,
+.landing-film::-webkit-scrollbar {
   width: 9px;
   height: 9px;
 }
@@ -42,7 +44,9 @@ html::-webkit-scrollbar-track,
 body::-webkit-scrollbar-track,
 .map-card::-webkit-scrollbar-track,
 .map-rail-chips::-webkit-scrollbar-track,
-.years-drawer-inner::-webkit-scrollbar-track {
+.years-drawer-inner::-webkit-scrollbar-track,
+.film-modal-side::-webkit-scrollbar-track,
+.landing-film::-webkit-scrollbar-track {
   background: #070806;
 }
 
@@ -50,7 +54,9 @@ html::-webkit-scrollbar-thumb,
 body::-webkit-scrollbar-thumb,
 .map-card::-webkit-scrollbar-thumb,
 .map-rail-chips::-webkit-scrollbar-thumb,
-.years-drawer-inner::-webkit-scrollbar-thumb {
+.years-drawer-inner::-webkit-scrollbar-thumb,
+.film-modal-side::-webkit-scrollbar-thumb,
+.landing-film::-webkit-scrollbar-thumb {
   background: rgba(231, 220, 200, 0.28);
   border-radius: 99px;
   border: 2px solid #070806;
@@ -60,7 +66,9 @@ html::-webkit-scrollbar-thumb:hover,
 body::-webkit-scrollbar-thumb:hover,
 .map-card::-webkit-scrollbar-thumb:hover,
 .map-rail-chips::-webkit-scrollbar-thumb:hover,
-.years-drawer-inner::-webkit-scrollbar-thumb:hover {
+.years-drawer-inner::-webkit-scrollbar-thumb:hover,
+.film-modal-side::-webkit-scrollbar-thumb:hover,
+.landing-film::-webkit-scrollbar-thumb:hover {
   background: rgba(231, 220, 200, 0.48);
 }
 
@@ -162,8 +170,13 @@ a {
 
 .landing-film {
   min-width: 0;
+  min-height: 0;
   padding: 0.1rem 0 0.2rem 0.95rem;
   border-left: 1px solid var(--rule);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(231, 220, 200, 0.34) #070806;
 }
 
 .film-list {
@@ -273,6 +286,7 @@ a {
 .film-modal {
   width: min(94vw, 68rem);
   max-width: 68rem;
+  max-height: 92svh;
   margin: auto;
   padding: 0;
   overflow: hidden;
@@ -289,10 +303,12 @@ a {
 
 .film-modal-body {
   display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(14rem, 0.7fr);
+  grid-template-columns: minmax(0, 1.55fr) minmax(16.5rem, 0.78fr);
   gap: 1rem 1.15rem;
   padding: 0.85rem;
   align-items: start;
+  max-height: 92svh;
+  min-height: 0;
 }
 
 .film-modal-stage {
@@ -314,6 +330,22 @@ a {
 
 .film-modal-side {
   min-width: 0;
+  min-height: 0;
+  max-height: calc(92svh - 1.7rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(231, 220, 200, 0.34) #070806;
+}
+
+.film-modal-side .film-row {
+  grid-template-columns: 6.75rem minmax(0, 1fr);
+  gap: 0.6rem;
+}
+
+.film-modal-side .film-list li + li {
+  margin-top: 0.62rem;
+  padding-top: 0.62rem;
 }
 
 .film-modal-head {
@@ -715,6 +747,21 @@ a {
     grid-template-columns: minmax(0, 1fr);
     max-height: 88svh;
     overflow: auto;
+  }
+
+  .landing .film-modal-side {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .landing .film-modal-side .film-row {
+    grid-template-columns: 9.4rem minmax(0, 1fr);
+    gap: 0.8rem;
+  }
+
+  .landing .film-modal-side .film-list li + li {
+    margin-top: 0.9rem;
+    padding-top: 0.9rem;
   }
 
   .landing .gallery {
