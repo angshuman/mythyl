@@ -135,6 +135,29 @@ export type CpiBundle = {
   allIndia?: CpiPoint[];
 };
 
+export type LongRunPoint = {
+  year: number;
+  value: number;
+};
+
+export type LongRunSeries = {
+  id: string;
+  name: string;
+  unit: string;
+  points: LongRunPoint[];
+};
+
+export type LongRunBundle = {
+  span: string;
+  indexYear: number;
+  lastUpdated: string;
+  comparability: string;
+  sources: SourceRef[];
+  cpi: LongRunSeries;
+  nominalGdpPerCapita: LongRunSeries;
+  realGdpPerCapita: LongRunSeries;
+};
+
 export type StatesMeta = {
   span: string;
   attribution: string;

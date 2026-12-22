@@ -2,6 +2,7 @@ import essayRows from "@/data/states/essays.json";
 import eventRows from "@/data/states/events.json";
 import metaRow from "@/data/states/meta.json";
 import cpiRow from "@/data/states/cpi.json";
+import longRunRow from "@/data/states/longrun.json";
 import povertyRow from "@/data/states/poverty.json";
 import stateRows from "@/data/states/states.json";
 import unionRows from "@/data/states/union.json";
@@ -10,6 +11,8 @@ import type {
   PartyFamily,
   CpiBundle,
   CpiPoint,
+  LongRunBundle,
+  LongRunPoint,
   PovertyBundle,
   PovertyPoint,
   SeriesPoint,
@@ -29,6 +32,7 @@ export const ESSAYS = essayRows as StateEssay[];
 export const META = metaRow as StatesMeta;
 export const POVERTY = povertyRow as PovertyBundle;
 export const CPI = cpiRow as CpiBundle;
+export const LONGRUN = longRunRow as LongRunBundle;
 
 export const YEAR_MIN = 1947;
 export const YEAR_MAX = 2025;
@@ -511,6 +515,38 @@ export function colorForCpi(value: number, min: number, max: number): string {
 
 export function formatCpiIndex(value: number): string {
   return value.toLocaleString("en-IN", { maximumFractionDigits: 1 });
+}
+
+export function formatMultiple(value: number): string {
+  if (value >= 100) return `${Math.round(value)}×`;
+  return `${value.toLocaleString("en-IN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}×`;
+}
+
+export function formatLongRunCpi(value: number): string {
+  return value.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function indexedSeries(points: LongRunPoint[], indexYear: number): { year: number; value: number; raw: number }[] {
+  const base = points.find((point) => point.year === indexYear)?.value;
+  if (base == null || base === 0) return [];
+  return points.map((point) => ({ year: point.year, value: point.value / base, raw: point.value }));
+}
+
+export const LONGRUN_CPI = indexedSeries(LONGRUN.cpi.points, LONGRUN.indexYear);
+export const LONGRUN_NOMINAL = indexedSeries(LONGRUN.nominalGdpPerCapita.points, LONGRUN.indexYear);
+export const LONGRUN_REAL = indexedSeries(LONGRUN.realGdpPerCapita.points, LONGRUN.indexYear);
+
+export function longRunAt(year: number) {
+  const cpi = LONGRUN_CPI.find((point) => point.year === year);
+  const nominal = LONGRUN_NOMINAL.find((point) => point.year === year);
+  const real = LONGRUN_REAL.find((point) => point.year === year);
+  if (!cpi || !nominal || !real) return null;
+  return { year, cpi, nominal, real };
+}
+
+export function longRunEnd() {
+  const last = LONGRUN.cpi.points[LONGRUN.cpi.points.length - 1]?.year ?? LONGRUN.indexYear;
+  return longRunAt(last);
 }
 
 export function formatAxisCpi(value: number): string {

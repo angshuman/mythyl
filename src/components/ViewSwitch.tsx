@@ -2,18 +2,31 @@
 
 import { useEffect, useRef, useState } from "react";
 
-type View = "map" | "years" | "essays";
+type View = "map" | "years" | "fifty" | "essays";
 
-export function ViewSwitch() {
+export function ViewSwitch({ fifty = false }: { fifty?: boolean }) {
   const [at, setAt] = useState<View>("map");
+  const [hasFifty, setHasFifty] = useState(fifty);
   const pinUntil = useRef(0);
 
   useEffect(() => {
-    let io: IntersectionObserver | null = null;
     let tries = 0;
+    const marker = 108;
+    const sync = () => {
+      if (Date.now() < pinUntil.current) return;
+      const order: View[] = ["map", "years", "fifty", "essays"];
+      let next: View = "map";
+      for (const id of order) {
+        const node = document.getElementById(id);
+        if (!node) continue;
+        if (node.getBoundingClientRect().top <= marker) next = id;
+      }
+      setAt(next);
+    };
     const timer = window.setInterval(() => {
       const map = document.getElementById("map");
       const years = document.getElementById("years");
+      const fifty = document.getElementById("fifty");
       const essays = document.getElementById("essays");
       tries += 1;
       if (!map || !years || !essays) {
@@ -21,25 +34,15 @@ export function ViewSwitch() {
         return;
       }
       window.clearInterval(timer);
-      io = new IntersectionObserver(
-        (entries) => {
-          if (Date.now() < pinUntil.current) return;
-          const visible = entries
-            .filter((entry) => entry.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-          if (!visible?.target.id) return;
-          const id = visible.target.id;
-          setAt(id === "years" ? "years" : id === "essays" ? "essays" : "map");
-        },
-        { threshold: [0.08, 0.25, 0.5], rootMargin: "-10% 0px -45% 0px" },
-      );
-      io.observe(map);
-      io.observe(years);
-      io.observe(essays);
+      setHasFifty(Boolean(fifty));
+      sync();
+      window.addEventListener("scroll", sync, { passive: true });
+      window.addEventListener("resize", sync);
     }, 50);
     return () => {
       window.clearInterval(timer);
-      io?.disconnect();
+      window.removeEventListener("scroll", sync);
+      window.removeEventListener("resize", sync);
     };
   }, []);
 
@@ -56,6 +59,11 @@ export function ViewSwitch() {
       <a href="#years" className={at === "years" ? "on" : ""} onClick={() => jump("years")}>
         Years
       </a>
+      {hasFifty ? (
+        <a href="#fifty" className={at === "fifty" ? "on" : ""} onClick={() => jump("fifty")}>
+          50 years
+        </a>
+      ) : null}
       <a href="#essays" className={at === "essays" ? "on" : ""} onClick={() => jump("essays")}>
         Essays
       </a>

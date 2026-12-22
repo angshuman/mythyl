@@ -1,6 +1,17 @@
-import { ESSAYS, EVENTS, STATES, formatPeople, poorCountOf } from "@/lib/states";
+import {
+  ESSAYS,
+  EVENTS,
+  STATES,
+  formatMultiple,
+  formatPeople,
+  longRunAt,
+  longRunEnd,
+  poorCountOf,
+} from "@/lib/states";
 
 export function StatesEssays() {
+  const longRunEndPoint = longRunEnd();
+  const covid = longRunAt(2020);
   return (
     <div id="essays">
       {ESSAYS.map((essay) => {
@@ -14,6 +25,23 @@ export function StatesEssays() {
                     .filter((s) => poorCountOf(s, 2011) != null)
                     .sort((a, b) => (poorCountOf(b, 2011) ?? 0) - (poorCountOf(a, 2011) ?? 0))
                     .slice(0, 8)
+              : essay.id === "longrun"
+                ? [
+                    { id: "lr-1975", name: "Each series set to 1×", year: 1975 },
+                    { id: "lr-1991", name: "1991 reforms", year: 1991 },
+                    {
+                      id: "lr-2020",
+                      name: covid ? `Covid-19 · real GDP ${formatMultiple(covid.real.value)}` : "Covid-19",
+                      year: 2020,
+                    },
+                    {
+                      id: "lr-2025",
+                      name: longRunEndPoint
+                        ? `Cost of living ${formatMultiple(longRunEndPoint.cpi.value)} · nominal ${formatMultiple(longRunEndPoint.nominal.value)} · real ${formatMultiple(longRunEndPoint.real.value)}`
+                        : "2025",
+                      year: 2025,
+                    },
+                  ]
               : EVENTS.filter((event) =>
                   essay.id === "reorganisation"
                     ? event.kind === "demographic" || event.id.includes("reorgan") || event.id.includes("telangana") || event.id.includes("jk")

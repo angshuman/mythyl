@@ -1,0 +1,671 @@
+{
+  "span": "1975–2025",
+  "indexYear": 1975,
+  "lastUpdated": "2026-12-16",
+  "comparability": "All-India long-run national series from World Bank World Development Indicators, API vintage lastupdated 2026-12-16. Cost of living is FP.CPI.TOTL, consumer price index (2010=100), sourced by the Bank from IMF International Financial Statistics — a linked national CPI across India’s base changes. Nominal GDP per person is NY.GDP.PCAP.CN, current rupees. Real GDP per person is NY.GDP.PCAP.KN, constant local-currency units with inflation removed; in this vintage the 2022 current and constant figures match, so the constant series is expressed in 2022 rupees. Each plotted line is that series divided by its own 1975 value. These three national series are not spliced to MOSPI’s 2012=100 state/UT CPI on the Prices and Food prices layers, and they are not spliced to RBI Handbook Table 10 constant-price NSDP or all-India NNI on the Income layer. GDP per person is not NSDP or NNI. Household income is not plotted.",
+  "sources": [
+    {
+      "title": "World Bank WDI: Consumer price index (2010=100), FP.CPI.TOTL, India",
+      "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN",
+      "year": 2026
+    },
+    {
+      "title": "World Bank API: FP.CPI.TOTL, India (IMF International Financial Statistics)",
+      "url": "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL?format=json",
+      "year": 2026
+    },
+    {
+      "title": "World Bank WDI: GDP per capita (current LCU), NY.GDP.PCAP.CN, India",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CN?locations=IN",
+      "year": 2026
+    },
+    {
+      "title": "World Bank API: NY.GDP.PCAP.CN, India",
+      "url": "https://api.worldbank.org/v2/country/IND/indicator/NY.GDP.PCAP.CN?format=json",
+      "year": 2026
+    },
+    {
+      "title": "World Bank WDI: GDP per capita (constant LCU), NY.GDP.PCAP.KN, India",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KN?locations=IN",
+      "year": 2026
+    },
+    {
+      "title": "World Bank API: NY.GDP.PCAP.KN, India",
+      "url": "https://api.worldbank.org/v2/country/IND/indicator/NY.GDP.PCAP.KN?format=json",
+      "year": 2026
+    }
+  ],
+  "cpi": {
+    "id": "FP.CPI.TOTL",
+    "name": "Consumer price index (2010 = 100)",
+    "unit": "2010=100",
+    "points": [
+      {
+        "year": 1975,
+        "value": 8.02310184746565
+      },
+      {
+        "year": 1976,
+        "value": 7.41062245381335
+      },
+      {
+        "year": 1977,
+        "value": 8.02625769777356
+      },
+      {
+        "year": 1978,
+        "value": 8.22876409284698
+      },
+      {
+        "year": 1979,
+        "value": 8.74517527238275
+      },
+      {
+        "year": 1980,
+        "value": 9.73740928469919
+      },
+      {
+        "year": 1981,
+        "value": 11.0142316437707
+      },
+      {
+        "year": 1982,
+        "value": 11.8833363334912
+      },
+      {
+        "year": 1983,
+        "value": 13.2936603505447
+      },
+      {
+        "year": 1984,
+        "value": 14.3995476077688
+      },
+      {
+        "year": 1985,
+        "value": 15.1996475603979
+      },
+      {
+        "year": 1986,
+        "value": 16.5265343439128
+      },
+      {
+        "year": 1987,
+        "value": 17.9810554239696
+      },
+      {
+        "year": 1988,
+        "value": 19.6683027001421
+      },
+      {
+        "year": 1989,
+        "value": 21.0596935101847
+      },
+      {
+        "year": 1990,
+        "value": 22.9490075793462
+      },
+      {
+        "year": 1991,
+        "value": 26.1320914258645
+      },
+      {
+        "year": 1992,
+        "value": 29.2124945523448
+      },
+      {
+        "year": 1993,
+        "value": 31.0607370914258
+      },
+      {
+        "year": 1994,
+        "value": 34.2438214116532
+      },
+      {
+        "year": 1995,
+        "value": 37.7452131691141
+      },
+      {
+        "year": 1996,
+        "value": 41.1336584557082
+      },
+      {
+        "year": 1997,
+        "value": 44.0805774514448
+      },
+      {
+        "year": 1998,
+        "value": 49.912807674088
+      },
+      {
+        "year": 1999,
+        "value": 52.2436461392704
+      },
+      {
+        "year": 2000,
+        "value": 54.3383216485078
+      },
+      {
+        "year": 2001,
+        "value": 56.3919261013737
+      },
+      {
+        "year": 2002,
+        "value": 58.815172903837
+      },
+      {
+        "year": 2003,
+        "value": 61.0535954523921
+      },
+      {
+        "year": 2004,
+        "value": 63.353638086215
+      },
+      {
+        "year": 2005,
+        "value": 66.0438512553291
+      },
+      {
+        "year": 2006,
+        "value": 69.8720985315016
+      },
+      {
+        "year": 2007,
+        "value": 74.3249644718143
+      },
+      {
+        "year": 2008,
+        "value": 80.5305542396967
+      },
+      {
+        "year": 2009,
+        "value": 89.2941733775461
+      },
+      {
+        "year": 2010,
+        "value": 100
+      },
+      {
+        "year": 2011,
+        "value": 108.911793364833
+      },
+      {
+        "year": 2012,
+        "value": 119.235538897083
+      },
+      {
+        "year": 2013,
+        "value": 131.18041028234
+      },
+      {
+        "year": 2014,
+        "value": 139.924446113916
+      },
+      {
+        "year": 2015,
+        "value": 146.790501522573
+      },
+      {
+        "year": 2016,
+        "value": 154.054013105393
+      },
+      {
+        "year": 2017,
+        "value": 159.18119775209
+      },
+      {
+        "year": 2018,
+        "value": 165.451068899504
+      },
+      {
+        "year": 2019,
+        "value": 171.621576003377
+      },
+      {
+        "year": 2020,
+        "value": 182.988822584425
+      },
+      {
+        "year": 2021,
+        "value": 192.378724699014
+      },
+      {
+        "year": 2022,
+        "value": 205.266241146234
+      },
+      {
+        "year": 2023,
+        "value": 216.862025027426
+      },
+      {
+        "year": 2024,
+        "value": 227.603278134168
+      },
+      {
+        "year": 2025,
+        "value": 233.063138328863
+      }
+    ]
+  },
+  "nominalGdpPerCapita": {
+    "id": "NY.GDP.PCAP.CN",
+    "name": "GDP per capita (current LCU)",
+    "unit": "current ₹",
+    "points": [
+      {
+        "year": 1975,
+        "value": 1393.9329391615
+      },
+      {
+        "year": 1976,
+        "value": 1466.96396775133
+      },
+      {
+        "year": 1977,
+        "value": 1623.33553083787
+      },
+      {
+        "year": 1978,
+        "value": 1718.26319741986
+      },
+      {
+        "year": 1979,
+        "value": 1841.03585229376
+      },
+      {
+        "year": 1980,
+        "value": 2139.5505521336
+      },
+      {
+        "year": 1981,
+        "value": 2455.25687141291
+      },
+      {
+        "year": 1982,
+        "value": 2682.92306966192
+      },
+      {
+        "year": 1983,
+        "value": 3052.3810382392
+      },
+      {
+        "year": 1984,
+        "value": 3340.79284369467
+      },
+      {
+        "year": 1985,
+        "value": 3682.58458728297
+      },
+      {
+        "year": 1986,
+        "value": 4026.43197888111
+      },
+      {
+        "year": 1987,
+        "value": 4473.36772541875
+      },
+      {
+        "year": 1988,
+        "value": 5189.66130504109
+      },
+      {
+        "year": 1989,
+        "value": 5830.43222759394
+      },
+      {
+        "year": 1990,
+        "value": 6660.43592595328
+      },
+      {
+        "year": 1991,
+        "value": 7492.24804769078
+      },
+      {
+        "year": 1992,
+        "value": 8430.034572297
+      },
+      {
+        "year": 1993,
+        "value": 9499.78264970873
+      },
+      {
+        "year": 1994,
+        "value": 10918.0792432695
+      },
+      {
+        "year": 1995,
+        "value": 12554.2160276981
+      },
+      {
+        "year": 1996,
+        "value": 14237.4874461106
+      },
+      {
+        "year": 1997,
+        "value": 15466.3362862119
+      },
+      {
+        "year": 1998,
+        "value": 17398.2307482259
+      },
+      {
+        "year": 1999,
+        "value": 19150.5694508236
+      },
+      {
+        "year": 2000,
+        "value": 20227.2398904959
+      },
+      {
+        "year": 2001,
+        "value": 21479.2282947401
+      },
+      {
+        "year": 2002,
+        "value": 22709.6658321128
+      },
+      {
+        "year": 2003,
+        "value": 25004.6796650546
+      },
+      {
+        "year": 2004,
+        "value": 28048.9060638783
+      },
+      {
+        "year": 2005,
+        "value": 31455.7819496882
+      },
+      {
+        "year": 2006,
+        "value": 36275.0921688939
+      },
+      {
+        "year": 2007,
+        "value": 41141.8553214485
+      },
+      {
+        "year": 2008,
+        "value": 45649.5656539855
+      },
+      {
+        "year": 2009,
+        "value": 51948.412516071
+      },
+      {
+        "year": 2010,
+        "value": 61395.9412459773
+      },
+      {
+        "year": 2011,
+        "value": 69268.6002101573
+      },
+      {
+        "year": 2012,
+        "value": 77768.1348036296
+      },
+      {
+        "year": 2013,
+        "value": 86689.8115553104
+      },
+      {
+        "year": 2014,
+        "value": 95010.1044052209
+      },
+      {
+        "year": 2015,
+        "value": 103701.95654975
+      },
+      {
+        "year": 2016,
+        "value": 114526.093534386
+      },
+      {
+        "year": 2017,
+        "value": 125693.739916614
+      },
+      {
+        "year": 2018,
+        "value": 137486.224326747
+      },
+      {
+        "year": 2019,
+        "value": 144731.131372099
+      },
+      {
+        "year": 2020,
+        "value": 141550.303245675
+      },
+      {
+        "year": 2021,
+        "value": 166859.94569124
+      },
+      {
+        "year": 2022,
+        "value": 183643.715246374
+      },
+      {
+        "year": 2023,
+        "value": 202168.843659984
+      },
+      {
+        "year": 2024,
+        "value": 219158.726893312
+      },
+      {
+        "year": 2025,
+        "value": 235928.744413528
+      }
+    ]
+  },
+  "realGdpPerCapita": {
+    "id": "NY.GDP.PCAP.KN",
+    "name": "GDP per capita (constant LCU)",
+    "unit": "constant ₹",
+    "points": [
+      {
+        "year": 1975,
+        "value": 33197.6261207835
+      },
+      {
+        "year": 1976,
+        "value": 32964.9985426577
+      },
+      {
+        "year": 1977,
+        "value": 34532.252409372
+      },
+      {
+        "year": 1978,
+        "value": 35673.9132867193
+      },
+      {
+        "year": 1979,
+        "value": 33028.1843671675
+      },
+      {
+        "year": 1980,
+        "value": 34422.1292135446
+      },
+      {
+        "year": 1981,
+        "value": 35642.1797004034
+      },
+      {
+        "year": 1982,
+        "value": 36030.1828937191
+      },
+      {
+        "year": 1983,
+        "value": 37762.064114225
+      },
+      {
+        "year": 1984,
+        "value": 38295.8381283904
+      },
+      {
+        "year": 1985,
+        "value": 39380.8563121075
+      },
+      {
+        "year": 1986,
+        "value": 40320.3824268024
+      },
+      {
+        "year": 1987,
+        "value": 40973.9559740347
+      },
+      {
+        "year": 1988,
+        "value": 43919.214074685
+      },
+      {
+        "year": 1989,
+        "value": 45502.9515080731
+      },
+      {
+        "year": 1990,
+        "value": 46969.7465879659
+      },
+      {
+        "year": 1991,
+        "value": 46448.2503895115
+      },
+      {
+        "year": 1992,
+        "value": 47962.1825452898
+      },
+      {
+        "year": 1993,
+        "value": 49196.7720593777
+      },
+      {
+        "year": 1994,
+        "value": 51410.909787818
+      },
+      {
+        "year": 1995,
+        "value": 54202.8835078513
+      },
+      {
+        "year": 1996,
+        "value": 57141.9055435636
+      },
+      {
+        "year": 1997,
+        "value": 58298.3119366354
+      },
+      {
+        "year": 1998,
+        "value": 60716.8144087162
+      },
+      {
+        "year": 1999,
+        "value": 64842.5474041595
+      },
+      {
+        "year": 2000,
+        "value": 66079.5033290962
+      },
+      {
+        "year": 2001,
+        "value": 67983.4828390974
+      },
+      {
+        "year": 2002,
+        "value": 69302.8420196064
+      },
+      {
+        "year": 2003,
+        "value": 73465.0318579999
+      },
+      {
+        "year": 2004,
+        "value": 77946.3732542868
+      },
+      {
+        "year": 2005,
+        "value": 82761.1432759595
+      },
+      {
+        "year": 2006,
+        "value": 88044.3475179266
+      },
+      {
+        "year": 2007,
+        "value": 93372.43937165
+      },
+      {
+        "year": 2008,
+        "value": 94879.5961451982
+      },
+      {
+        "year": 2009,
+        "value": 100869.733921564
+      },
+      {
+        "year": 2010,
+        "value": 107860.811224701
+      },
+      {
+        "year": 2011,
+        "value": 111917.177549517
+      },
+      {
+        "year": 2012,
+        "value": 116413.189791596
+      },
+      {
+        "year": 2013,
+        "value": 122207.889108415
+      },
+      {
+        "year": 2014,
+        "value": 129618.551968797
+      },
+      {
+        "year": 2015,
+        "value": 138323.3027382
+      },
+      {
+        "year": 2016,
+        "value": 147969.896434309
+      },
+      {
+        "year": 2017,
+        "value": 156198.7761706
+      },
+      {
+        "year": 2018,
+        "value": 164465.002405353
+      },
+      {
+        "year": 2019,
+        "value": 169064.689858906
+      },
+      {
+        "year": 2020,
+        "value": 157753.465764739
+      },
+      {
+        "year": 2021,
+        "value": 171621.469574922
+      },
+      {
+        "year": 2022,
+        "value": 183643.715246374
+      },
+      {
+        "year": 2023,
+        "value": 195361.602957427
+      },
+      {
+        "year": 2024,
+        "value": 207558.65219931
+      },
+      {
+        "year": 2025,
+        "value": 221810.675697346
+      }
+    ]
+  }
+}
