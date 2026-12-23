@@ -1,0 +1,22 @@
+{
+  "span": "1947–now (stub atlas)",
+  "attribution": "Mine points and series are illustrative stubs until the research layer lands.",
+  "comparability": "Production and employment series are not spliced across method changes. Accident counts follow published registers where cited.",
+  "sources": [
+    {
+      "title": "Ministry of Coal — Annual Report",
+      "url": "https://coal.gov.in/",
+      "year": 2024
+    },
+    {
+      "title": "Indian Bureau of Mines — Mineral production",
+      "url": "https://ibm.gov.in/",
+      "year": 2024
+    },
+    {
+      "title": "DGMS — accident statistics",
+      "url": "https://dgs.dnisc.in/",
+      "year": 2023
+    }
+  ]
+}

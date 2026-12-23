@@ -1,0 +1,7 @@
+[
+  { "id": "coal", "label": "Coal", "color": "#4a4a4a" },
+  { "id": "metal", "label": "Metallic", "color": "#c47a3a" },
+  { "id": "fuel", "label": "Oil & gas", "color": "#5a7a9a" },
+  { "id": "industrial", "label": "Industrial", "color": "#7eb8a0" },
+  { "id": "other", "label": "Other", "color": "#b8a88a" }
+]

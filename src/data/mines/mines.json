@@ -1,0 +1,117 @@
+[
+  {
+    "id": "jharia-ccl",
+    "name": "Jharia coalfield (CCL blocks)",
+    "mineral": "coal",
+    "operator": "Central Coalfields / CIL",
+    "states": ["jharkhand"],
+    "place": {
+      "longitude": 86.41,
+      "latitude": 23.74,
+      "label": "Dhanbad district, Jharkhand",
+      "precision": "district"
+    },
+    "status": "operating",
+    "opened": 1894,
+    "summary": "A deep, gassy bituminous field in the Damodar valley, among the oldest and most contested coal districts in India. Underground fire, subsidence, and informal settlement sit on the same seams as CIL production. Stub record — coordinates representative, not colliery cadastral.",
+    "production": [
+      { "year": 2010, "value": 28.4 },
+      { "year": 2015, "value": 32.1 },
+      { "year": 2020, "value": 35.6 },
+      { "year": 2023, "value": 36.2 }
+    ],
+    "employment": [
+      { "year": 2010, "value": 82000 },
+      { "year": 2015, "value": 71000 },
+      { "year": 2020, "value": 58000 },
+      { "year": 2023, "value": 52000 }
+    ],
+    "accidents": [
+      {
+        "year": 2016,
+        "month": 12,
+        "deaths": 18,
+        "summary": "Lalmatia open-cast slope failure buried workers and equipment; DGMS investigation cited overburden management.",
+        "sources": [
+          {
+            "title": "Press reports — Lalmatia (2016)",
+            "url": "https://www.pib.gov.in/"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "month": 1,
+        "deaths": 4,
+        "summary": "Underground incident in a CCL mine in the Jharia area; union and DGMS counts differ in early reporting.",
+        "sources": [
+          {
+            "title": "DGMS annual statistics (stub)",
+            "url": "https://dgs.dnisc.in/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CIL subsidiary production tables (stub)",
+        "url": "https://www.coalindia.in/"
+      }
+    ]
+  },
+  {
+    "id": "bellary-hospet",
+    "name": "Bellary–Hospet iron-ore belt",
+    "mineral": "iron-ore",
+    "operator": "Mixed (NMDC, JSW, SC leases)",
+    "states": ["karnataka"],
+    "place": {
+      "longitude": 76.92,
+      "latitude": 15.14,
+      "label": "Ballari district, Karnataka",
+      "precision": "district"
+    },
+    "status": "operating",
+    "opened": 1950,
+    "summary": "High-grade hematite exported through ports after liberalisation; Supreme Court curbed illegal mining in 2011 and ordered reclamation. Stub point marks the district-scale belt, not a single pit.",
+    "production": [
+      { "year": 2010, "value": 42.0 },
+      { "year": 2015, "value": 18.5 },
+      { "year": 2020, "value": 24.2 },
+      { "year": 2023, "value": 26.8 }
+    ],
+    "sources": [
+      {
+        "title": "IBM mineral production — Karnataka iron ore (stub)",
+        "url": "https://ibm.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "kolar-gold",
+    "name": "Kolar Gold Fields",
+    "mineral": "gold",
+    "operator": "BGML (closed)",
+    "states": ["karnataka"],
+    "place": {
+      "longitude": 78.27,
+      "latitude": 12.95,
+      "label": "Kolar district, Karnataka",
+      "precision": "site"
+    },
+    "status": "closed",
+    "opened": 1881,
+    "closed": 2001,
+    "summary": "Among the deepest gold mines in the world under colonial and public-sector management. BGML closed the mines in 2001 citing ore exhaustion and cost; revival studies continue. No mine-level accident table in this stub.",
+    "employment": [
+      { "year": 1990, "value": 24000 },
+      { "year": 2000, "value": 4000 }
+    ],
+    "sources": [
+      {
+        "title": "BGML closure and revival dossiers (stub)",
+        "url": "https://mines.gov.in/"
+      }
+    ]
+  }
+]
