@@ -853,11 +853,7 @@ export function MinesMap() {
                         <ul>
                           {group.mines.map((mine) => (
                             <li key={mine.id}>
-                              <button
-                                type="button"
-                                data-on={selectedMine?.id === mine.id ? "true" : "false"}
-                                onClick={() => openMine(mine)}
-                              >
+                              <button type="button" onClick={() => openMine(mine)}>
                                 {mine.name}
                                 <span>
                                   {STATUS_LABEL[mine.status]}
