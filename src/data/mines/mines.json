@@ -3,7 +3,9 @@
     "id": "gevra-ocp",
     "name": "Gevra open-cast project",
     "mineral": "coal",
-    "states": ["chhattisgarh"],
+    "states": [
+      "chhattisgarh"
+    ],
     "operator": "South Eastern Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -30,7 +32,9 @@
     "id": "kusmunda-ocp",
     "name": "Kusmunda open-cast mine",
     "mineral": "coal",
-    "states": ["chhattisgarh"],
+    "states": [
+      "chhattisgarh"
+    ],
     "operator": "South Eastern Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -52,7 +56,9 @@
     "id": "jharia-bccl",
     "name": "Jharia coalfield (BCCL mines)",
     "mineral": "coal",
-    "states": ["jharkhand"],
+    "states": [
+      "jharkhand"
+    ],
     "operator": "Bharat Coking Coal (Coal India)",
     "status": "operating",
     "place": {
@@ -80,7 +86,9 @@
     "id": "piparwar-ocp",
     "name": "Piparwar open-cast mine",
     "mineral": "coal",
-    "states": ["jharkhand"],
+    "states": [
+      "jharkhand"
+    ],
     "operator": "Central Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -102,21 +110,53 @@
     "id": "rajmahal-ocp",
     "name": "Rajmahal open-cast project",
     "mineral": "coal",
-    "states": ["jharkhand"],
+    "states": [
+      "jharkhand"
+    ],
     "operator": "Eastern Coalfields (Coal India)",
     "status": "operating",
     "place": {
-      "longitude": 87.25,
-      "latitude": 25.03,
-      "label": "Rajmahal, Sahebganj district, Jharkhand",
+      "longitude": 87.375,
+      "latitude": 25.037,
+      "label": "Rajmahal (Lalmatia), Godda district, Jharkhand",
       "precision": "site"
     },
-    "summary": "ECL’s Rajmahal basin project in the Rajmahal coalfield, developed as a major open-cast source for eastern India power plants.",
+    "summary": "ECL’s Rajmahal open-cast complex in the Rajmahal coalfield, Godda district, worked as Lalmatia and adjoining pits for eastern power plants. On 29 December 2016 an overburden dump at the Lalmatia working slid into the pit; a DGMS court of inquiry recorded twenty-three deaths. Production had been contracted to a private operator.",
     "sources": [
       {
         "title": "Coal India — ECL profile",
         "url": "https://www.coalindia.in/subsidiaries/ecl",
         "year": 2025
+      },
+      {
+        "title": "DGMS — Court of Inquiry report, Rajmahal Opencast Mines (Lalmatia), 29 December 2016",
+        "url": "https://www.dgms.net/Rajmahal%20Court%20of%20Enquiry%20Report.pdf",
+        "year": 2019
+      }
+    ],
+    "accidents": [
+      {
+        "year": 2016,
+        "month": 12,
+        "deaths": 23,
+        "summary": "On 29 December 2016 the overburden dump at Lalmatia open-cast (Rajmahal OCP) failed and buried men and machines in the pit. The DGMS court of inquiry under the Mines Act recorded twenty-three deaths. Contemporary reports described an unprecedented slide of several million cubic metres of dump material.",
+        "sources": [
+          {
+            "title": "DGMS — Court of Inquiry report, accident of 29 December 2016 at Rajmahal Opencast Mines, ECL",
+            "url": "https://www.dgms.net/Rajmahal%20Court%20of%20Enquiry%20Report.pdf",
+            "year": 2019
+          },
+          {
+            "title": "The Hindu — 11 dead, over 50 trapped as Jharkhand coal mine caves in",
+            "url": "https://www.thehindu.com/news/national/11-dead-over-50-trapped-as-Jharkhand-coal-mine-caves-in/article16963260.ece",
+            "year": 2016
+          },
+          {
+            "title": "Mongabay — Grief, anger and fear after the Lalmatia coal-mining disaster",
+            "url": "https://news.mongabay.com/2017/02/grief-anger-and-fear-in-the-aftermath-of-a-deadly-coal-mining-disaster-in-jharkhand-state-india/",
+            "year": 2017
+          }
+        ]
       }
     ]
   },
@@ -124,7 +164,9 @@
     "id": "talcher-mcl",
     "name": "Talcher coalfield (MCL mines)",
     "mineral": "coal",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "Mahanadi Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -151,7 +193,9 @@
     "id": "ib-valley-mcl",
     "name": "IB Valley coalfield (MCL)",
     "mineral": "coal",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "Mahanadi Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -173,7 +217,10 @@
     "id": "singrauli-ncl",
     "name": "Singrauli coalfield (NCL mines)",
     "mineral": "coal",
-    "states": ["madhya-pradesh", "uttar-pradesh"],
+    "states": [
+      "madhya-pradesh",
+      "uttar-pradesh"
+    ],
     "operator": "Northern Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -195,7 +242,9 @@
     "id": "ramagundam-sccl",
     "name": "Ramagundam–Singareni collieries",
     "mineral": "coal",
-    "states": ["telangana"],
+    "states": [
+      "andhra-pradesh"
+    ],
     "operator": "Singareni Collieries (SCCL)",
     "status": "operating",
     "place": {
@@ -222,7 +271,9 @@
     "id": "wardha-wcl",
     "name": "Wardha Valley coalfield (WCL)",
     "mineral": "coal",
-    "states": ["maharashtra"],
+    "states": [
+      "maharashtra"
+    ],
     "operator": "Western Coalfields (Coal India)",
     "status": "operating",
     "place": {
@@ -242,10 +293,805 @@
     ]
   },
   {
+    "id": "chinakuri",
+    "name": "Chinakuri colliery",
+    "mineral": "coal",
+    "states": [
+      "west-bengal"
+    ],
+    "operator": "Eastern Coalfields (Coal India); mine developer Innovative Mining Projects Pvt Ltd (from 2022)",
+    "status": "operating",
+    "place": {
+      "longitude": 86.873,
+      "latitude": 23.687,
+      "label": "Chinakuri, Kulti, Paschim Bardhaman district, West Bengal",
+      "precision": "site",
+      "geocodeNote": "Sodepur Area pits north of the Damodar; workings extend south of the river. EPA CMM pre-feasibility places the Chinakuri block at 23°41′N, 86°52′E."
+    },
+    "summary": "Underground colliery in the Raniganj coalfield, Sodepur Area of Eastern Coalfields, among India’s deepest gassy mines. Pits 1 and 2, then of the Bengal Coal Company, exploded on 19 February 1958 and killed about 175–176 miners; the toll was disputed in Parliament. On 13 December 2026 a suspected methane blast in Chinakuri No. 3, worked under a private mine-developer contract since December 2022, killed at least 42 in the second shift. By 21 December The Hindu still listed 42 located bodies, 36 recovered, and men missing in flooded workings; unions alleged a higher count. The mine was suspended pending inquiry.",
+    "accidents": [
+      {
+        "year": 1958,
+        "month": 2,
+        "deaths": 176,
+        "summary": "On 19 February 1958 an explosion in Chinakuri pits 1 and 2, then owned by the Bengal Coal Company, followed a methane (firedamp) outburst from a seam below the one being worked. Further explosions and fire led the workings to be sealed and later flooded. Government disaster lists give 176 dead; a later Hindu account notes that the toll was disputed in Parliament as about 175.",
+        "sources": [
+          {
+            "title": "The Hindu — What does the Chinakuri tragedy reveal about the state of mine safety in India?",
+            "url": "https://www.thehindu.com/news/national/what-does-the-chinakuri-tragedy-reveal-about-the-state-of-mine-safety-in-india-explained/article71837981.ece",
+            "year": 2026
+          },
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          },
+          {
+            "title": "Reuters — India’s deadliest coal mine accidents",
+            "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+            "year": 2026
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "month": 12,
+        "deaths": 42,
+        "summary": "On the evening of 13 December 2026, during the second shift, an explosion suspected to be methane tore through Chinakuri No. 3 near Asansol. By 21 December The Hindu put the toll at 42 located bodies, of which 36 had been recovered; six remained in flooded workings and about twenty workers were still unaccounted for. Unions alleged a higher missing count. ECL owns the mine; Innovative Mining Projects Pvt Ltd has operated it under a revenue-sharing contract since December 2022. Production was suspended pending a court of inquiry.",
+        "sources": [
+          {
+            "title": "The Hindu — What does the Chinakuri tragedy reveal about the state of mine safety in India?",
+            "url": "https://www.thehindu.com/news/national/what-does-the-chinakuri-tragedy-reveal-about-the-state-of-mine-safety-in-india-explained/article71837981.ece",
+            "year": 2026
+          },
+          {
+            "title": "The Hindu — West Bengal coal mine blast: one more body recovered, death toll remains 42",
+            "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece",
+            "year": 2026
+          },
+          {
+            "title": "Frontline — Chinakuri coal mine blast: 42 dead, safety questions mount",
+            "url": "https://frontline.thehindu.com/news/chinakuri-coal-mine-blast-west-bengal/article71830509.ece",
+            "year": 2026
+          },
+          {
+            "title": "Al Jazeera — India’s latest coal tragedy: why do its miners keep getting trapped?",
+            "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Hindu — What does the Chinakuri tragedy reveal about the state of mine safety in India?",
+        "url": "https://www.thehindu.com/news/national/what-does-the-chinakuri-tragedy-reveal-about-the-state-of-mine-safety-in-india-explained/article71837981.ece",
+        "year": 2026
+      },
+      {
+        "title": "U.S. EPA — Pre-feasibility study for coal mine methane recovery at Chinakuri, Sodepur Area, ECL",
+        "url": "https://www.epa.gov/sites/default/files/2017-03/documents/chinakuri_sodepur_cmm_pre-feas.pdf",
+        "year": 2015
+      },
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      },
+      {
+        "title": "The Hindu — West Bengal coal mine blast: one more body recovered, death toll remains 42",
+        "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "poidih",
+    "name": "Poidih colliery",
+    "mineral": "coal",
+    "states": [
+      "west-bengal"
+    ],
+    "operator": "Eastern Coalfields (Coal India)",
+    "status": "unknown",
+    "place": {
+      "longitude": 86.86,
+      "latitude": 23.695,
+      "label": "Poidih, Sodepur Area, Paschim Bardhaman district, West Bengal",
+      "precision": "coalfield",
+      "geocodeNote": "Sodepur Area colliery in the Raniganj field, west of Chinakuri; plotted at the Sodepur cluster, not a surveyed pit collar."
+    },
+    "summary": "Raniganj-field colliery in ECL’s Sodepur Area. On 18 December 1936 an underground gas explosion killed 209 people, one of the earliest industrial-scale mine disasters recorded in Bengal and still among India’s deadliest.",
+    "accidents": [
+      {
+        "year": 1936,
+        "deaths": 209,
+        "summary": "On 18 December 1936 an underground gas explosion at Poidih in the Raniganj coalfield killed 209 people, including the manager and a large number of women workers. Reuters and The Hindu list it among India’s deadliest coal-mine accidents.",
+        "sources": [
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          },
+          {
+            "title": "Reuters — India’s deadliest coal mine accidents",
+            "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+            "year": 2026
+          },
+          {
+            "title": "The Federal — Asansol mine tragedy: 10 deadliest coal mine disasters in Indian history (Poidih, 18 December 1936)",
+            "url": "https://thefederal.com/category/news/asansol-mine-tragedy-10-deadliest-coal-mine-disasters-in-indian-history-266375",
+            "year": 2026
+          }
+        ],
+        "month": 12
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      },
+      {
+        "title": "Reuters — India’s deadliest coal mine accidents",
+        "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+        "year": 2026
+      },
+      {
+        "title": "The Federal — Asansol mine tragedy: 10 deadliest coal mine disasters in Indian history (Poidih, 18 December 1936)",
+        "url": "https://thefederal.com/category/news/asansol-mine-tragedy-10-deadliest-coal-mine-disasters-in-indian-history-266375",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "new-kenda",
+    "name": "New Kenda colliery",
+    "mineral": "coal",
+    "states": [
+      "west-bengal"
+    ],
+    "operator": "Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 87.162,
+      "latitude": 23.666,
+      "label": "New Kenda, Jamuria, Paschim Bardhaman district, West Bengal",
+      "precision": "site"
+    },
+    "summary": "Underground and later mixed workings in ECL’s Kenda Area of the Raniganj coalfield. On 25 January 1994 a fire in the Dobrana seam’s main intake near the downcast shaft filled the workings with smoke and carbon monoxide; 55 miners died. Down to Earth and later disaster lists treat it as the worst Indian mine-fire of that century.",
+    "accidents": [
+      {
+        "year": 1994,
+        "month": 1,
+        "deaths": 55,
+        "summary": "On 25 January 1994 a fire broke out in the Dobrana seam at New Kenda, close to the downcast shaft. Smoke and noxious gases spread through the workings. All 55 miners who did not get out died, most of carbon monoxide poisoning. Rescue teams and apparatus had to be brought from distant depots.",
+        "sources": [
+          {
+            "title": "Down to Earth — Safety undermined (New Kenda, 25 January 1994)",
+            "url": "https://www.downtoearth.org.in/environment/safety-undermined-29513",
+            "year": 1994
+          },
+          {
+            "title": "UPI — All 55 miners trapped in mine fire in India dead",
+            "url": "https://www.upi.com/Archives/1994/01/27/All-55-miners-trapped-in-mine-fire-in-India-dead/7384759646800/",
+            "year": 1994
+          },
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Down to Earth — Safety undermined (New Kenda fire)",
+        "url": "https://www.downtoearth.org.in/environment/safety-undermined-29513",
+        "year": 1994
+      },
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "jhanjra",
+    "name": "Jhanjra underground mine",
+    "mineral": "coal",
+    "states": [
+      "west-bengal"
+    ],
+    "operator": "Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 87.313,
+      "latitude": 23.665,
+      "label": "Jhanjra, Paschim Bardhaman district, West Bengal",
+      "precision": "site"
+    },
+    "summary": "ECL’s largest underground mine in the Raniganj coalfield, a mechanised longwall project in the Jhanjra Area. Global Energy Monitor records 2023 output of about 2.7 million tonnes against a capacity of around 3.5–4 million tonnes a year.",
+    "sources": [
+      {
+        "title": "Global Energy Monitor — Jhanjra Coal Mine",
+        "url": "https://www.gem.wiki/Jhanjra_coal_mine",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sonepur-bazari",
+    "name": "Sonepur Bazari open-cast mine",
+    "mineral": "coal",
+    "states": [
+      "west-bengal"
+    ],
+    "operator": "Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 87.212,
+      "latitude": 23.691,
+      "label": "Sonepur–Bazari, Paschim Bardhaman district, West Bengal",
+      "precision": "site"
+    },
+    "summary": "The principal open-cast pit of ECL’s Sonepur Bazari Area in the eastern Raniganj coalfield. The project was approved in 1995; later environmental statements list it among Cluster 12 mines with a rated capacity of 8 million tonnes a year and higher expansion studies.",
+    "sources": [
+      {
+        "title": "Global Energy Monitor — Cluster No. 12 (ECL), Sonepur Bazari",
+        "url": "https://www.gem.wiki/Cluster_No._12_%28ECL%29",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "chasnala",
+    "name": "Chasnala colliery",
+    "mineral": "coal",
+    "states": [
+      "jharkhand"
+    ],
+    "operator": "Steel Authority of India (IISCO collieries)",
+    "status": "operating",
+    "place": {
+      "longitude": 86.45,
+      "latitude": 23.659,
+      "label": "Chasnala, Dhanbad district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "SAIL/IISCO coking-coal colliery on the eastern edge of the Jharia coalfield, south of Dhanbad. On 27 December 1975 an explosion and the collapse of a barrier into a waterlogged abandoned working flooded the pit; 375 miners died. It remains India’s deadliest coal-mine disaster. A Dhanbad court in 2012 convicted two surviving IISCO officials; the sentences were one year in prison and a fine of ₹5,000.",
+    "accidents": [
+      {
+        "year": 1975,
+        "month": 12,
+        "deaths": 375,
+        "summary": "On 27 December 1975 water from an adjoining abandoned, waterlogged working burst into Chasnala after an explosion or the failure of a thin barrier. Hindu and Reuters disaster lists give 375 dead. A DGMS court of inquiry followed; IIT (ISM) later summarised the findings as an incorrect survey plan, a wrongly placed ventilation connection, management violation of the law, and laxity by DGMS in granting permission.",
+        "sources": [
+          {
+            "title": "The Indian Express — 50 years before West Bengal, how India’s worst mining disaster caused 375 deaths in Chasnala",
+            "url": "https://indianexpress.com/article/explained/mining-disaster-west-bengal-worst-india-charnala-cause-history-11007311/",
+            "year": 2026
+          },
+          {
+            "title": "India Today — Only one year jail for flooded coal pit massacre",
+            "url": "https://www.indiatoday.in/india/east/story/only-one-year-jail-for-flooded-coal-pit-massacre-96399-2012-03-18",
+            "year": 2012
+          },
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Indian Express — India’s worst mining disaster at Chasnala",
+        "url": "https://indianexpress.com/article/explained/mining-disaster-west-bengal-worst-india-charnala-cause-history-11007311/",
+        "year": 2026
+      },
+      {
+        "title": "SAIL — brief summary of Chasnalla Colliery (environment-clearance annexure)",
+        "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/0_0_01_Feb_2015_1936207101Annexure-Briefsummaryofproject.pdf",
+        "year": 2015
+      },
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "dhori",
+    "name": "Dhori colliery",
+    "mineral": "coal",
+    "states": [
+      "jharkhand"
+    ],
+    "operator": "Central Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 85.96,
+      "latitude": 23.78,
+      "label": "Dhori, East Bokaro coalfield, Bokaro district, Jharkhand",
+      "precision": "site",
+      "geocodeNote": "Dhori Area of CCL in the East Bokaro field near Bermo; plotted at the Area cluster."
+    },
+    "summary": "East Bokaro colliery, now under Central Coalfields’ Dhori Area. On 28 May 1965 a coal-dust explosion during a shift change killed 268 people and wrecked the pithead. Hindu and Reuters lists place it as India’s second-deadliest coal-mine disaster after Chasnala.",
+    "accidents": [
+      {
+        "year": 1965,
+        "month": 5,
+        "deaths": 268,
+        "summary": "In May 1965 a coal-dust explosion ripped through Dhori in the Bokaro–Ramgarh belt of present-day Jharkhand, killing 268 people. The blast occurred during a shift change. Underground gas accumulations were cited as a likely trigger.",
+        "sources": [
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          },
+          {
+            "title": "Reuters — India’s deadliest coal mine accidents",
+            "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      },
+      {
+        "title": "Reuters — India’s deadliest coal mine accidents",
+        "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "gaslitand",
+    "name": "Gaslitand colliery",
+    "mineral": "coal",
+    "states": [
+      "jharkhand"
+    ],
+    "operator": "Bharat Coking Coal (Coal India)",
+    "status": "unknown",
+    "place": {
+      "longitude": 86.32,
+      "latitude": 23.8,
+      "label": "Gaslitand, Dhanbad district, Jharkhand",
+      "precision": "district",
+      "geocodeNote": "Katras–Gaslitand cluster on the Katri; district-level point pending a surveyed pit collar."
+    },
+    "summary": "Jharia-field colliery beside the Katri. From 26–29 September 1995 river water breached into the mine; 64 miners died. Twenty years after Chasnala, it was another major inundation in the same coalfield.",
+    "accidents": [
+      {
+        "year": 1995,
+        "month": 9,
+        "deaths": 64,
+        "summary": "In late September 1995 water from the Katri breached into Gaslitand colliery in Dhanbad. The Hindu’s disaster list records 64 miners dead between 26 and 29 September.",
+        "sources": [
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "bagdigi",
+    "name": "Bagdigi colliery",
+    "mineral": "coal",
+    "states": [
+      "jharkhand"
+    ],
+    "operator": "Bharat Coking Coal (Coal India)",
+    "status": "unknown",
+    "place": {
+      "longitude": 86.426,
+      "latitude": 23.708,
+      "label": "Bagdigi, Lodna, Dhanbad district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "Lodna-area colliery in the Jharia coalfield. In February 2001 a routine blast broke an underground barrier into an upper waterlogged seam and drowned 29 workers; one miner, Salim Ansari, survived in an air pocket.",
+    "accidents": [
+      {
+        "year": 2001,
+        "month": 2,
+        "deaths": 29,
+        "summary": "Water flooded Bagdigi in February 2001 after a dynamite blast broke a barrier separating the workings from an upper waterlogged seam. Twenty-nine workers died. The Hindu records one survivor, Salim Ansari, pulled from an air pocket.",
+        "sources": [
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          },
+          {
+            "title": "Reuters — India’s deadliest coal mine accidents",
+            "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      },
+      {
+        "title": "Reuters — India’s deadliest coal mine accidents",
+        "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "bhatdih",
+    "name": "Bhatdih colliery",
+    "mineral": "coal",
+    "states": [
+      "jharkhand"
+    ],
+    "operator": "Bharat Coking Coal (Coal India)",
+    "status": "unknown",
+    "place": {
+      "longitude": 86.25,
+      "latitude": 23.717,
+      "label": "Bhatdih (Bhatdee), Dhanbad district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "Degree-III gassy underground colliery in Dhanbad. An explosion at Mine 17 in September 2006 killed 50 miners. The Hindu’s account names methane ignition with coal dust and carbon monoxide, and lists ventilation gaps, unused tunnels, old wiring, weak dust suppression and improper explosives among the contributing factors.",
+    "accidents": [
+      {
+        "year": 2006,
+        "month": 9,
+        "deaths": 50,
+        "summary": "An underground explosion in September 2006 at Mine 17 of Bhatdih colliery, a third-degree gassy mine, killed 50 miners. Reuters dates the blast to September 2006 at Bhatdee in eastern Jharkhand.",
+        "sources": [
+          {
+            "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+            "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+            "year": 2026
+          },
+          {
+            "title": "Reuters — India’s deadliest coal mine accidents",
+            "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+        "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "year": 2026
+      },
+      {
+        "title": "Reuters — India’s deadliest coal mine accidents",
+        "url": "https://www.reuters.com/world/india/indias-deadliest-coal-mine-accidents-2026-12-15/",
+        "year": 2026
+      }
+    ]
+  },
+  {
+    "id": "dipka-ocp",
+    "name": "Dipka open-cast mine",
+    "mineral": "coal",
+    "states": [
+      "chhattisgarh"
+    ],
+    "operator": "South Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 82.72,
+      "latitude": 22.34,
+      "label": "Dipka, Korba district, Chhattisgarh",
+      "precision": "site",
+      "geocodeNote": "Korba-basin pit adjoining Gevra–Kusmunda; plotted in the SECL Korba cluster."
+    },
+    "summary": "SECL open-cast mine in the Hasdeo/Korba coalfield, worked with Gevra and Kusmunda as one of Coal India’s largest opencast complexes. Listed here so the Korba basin is not only Gevra and Kusmunda.",
+    "sources": [
+      {
+        "title": "Coal India — SECL subsidiary overview",
+        "url": "https://www.coalindia.in/subsidiaries/secl",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "anjan-hill",
+    "name": "Anjan Hill mine",
+    "mineral": "coal",
+    "states": [
+      "chhattisgarh"
+    ],
+    "operator": "South Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 82.322,
+      "latitude": 23.179,
+      "label": "Anjan Hill, Chirimiri, Korea district, Chhattisgarh",
+      "precision": "site",
+      "geocodeNote": "Midpoint of the Anjan Hill opencast EIA box (23°09′54″–23°11′37″N, 82°17′40″–82°20′55″E), Chirimiri Area."
+    },
+    "summary": "Underground (later mixed) colliery in SECL’s Chirimiri Area of the Korea coalfield. On 6 May 2010 a methane and coal-dust explosion during a repair of a detected gas leak killed 14 people, including the deputy general manager of operations, and injured dozens. A DGMS court of inquiry and a Rajya Sabha annexure record the same toll. Chirimiri itself has been worked since the 1930s.",
+    "accidents": [
+      {
+        "year": 2010,
+        "month": 5,
+        "deaths": 14,
+        "injured": 31,
+        "summary": "On 6 May 2010 at about 11:30 a.m. an explosion at Anjan Hill Mine, Chirimiri Area, SECL, killed 14 persons, inflicted serious injuries on 5 and minor injuries on 26. Work had been suspended after a gas leak; a technical team and rescue workers were at the mine mouth when methane, carbon monoxide and coal dust erupted. The DGMS court of inquiry and a Rajya Sabha reply list the 14 dead by name.",
+        "sources": [
+          {
+            "title": "DGMS — Report of the Court of Inquiry of Anjan Hill Mine of M/s SECL (6 May 2010)",
+            "url": "http://www.dgms.net/Report%20Of%20Court%20of%20Inquiry%20of%20Anjan%20Hill%20Mine%20of%20Ms%20SECL%20.pdf",
+            "year": 2011
+          },
+          {
+            "title": "Rajya Sabha Unstarred Question — Anjan Hill blast, 14 dead (annexure)",
+            "url": "https://sansad.in/getFile/annex/220/Au11.pdf?source=pqars",
+            "year": 2010
+          },
+          {
+            "title": "The Hindu — Methane leak may have been the culprit (Chirimiri, Anjan Hill)",
+            "url": "https://www.thehindu.com/news/states/Methane-leak-may-have-been-the-culprit/article16299169.ece",
+            "year": 2010
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "DGMS — Report of the Court of Inquiry of Anjan Hill Mine of M/s SECL",
+        "url": "http://www.dgms.net/Report%20Of%20Court%20of%20Inquiry%20of%20Anjan%20Hill%20Mine%20of%20Ms%20SECL%20.pdf",
+        "year": 2011
+      },
+      {
+        "title": "Chhattisgarh Environment Conservation Board — Anjan Hill Opencast executive summary (coordinates)",
+        "url": "https://www.enviscecb.org/759/English.pdf",
+        "year": 2025
+      },
+      {
+        "title": "The Hindu — Methane leak may have been the culprit",
+        "url": "https://www.thehindu.com/news/states/Methane-leak-may-have-been-the-culprit/article16299169.ece",
+        "year": 2010
+      }
+    ]
+  },
+  {
+    "id": "jitpur",
+    "name": "Jitpur (Noonodih–Jitpur) colliery",
+    "mineral": "coal",
+    "states": [
+      "jharkhand"
+    ],
+    "operator": "Steel Authority of India (IISCO collieries)",
+    "status": "operating",
+    "place": {
+      "longitude": 86.394,
+      "latitude": 23.715,
+      "label": "Jitpur–Noonudih, Dhanbad district, Jharkhand",
+      "precision": "site",
+      "geocodeNote": "SAIL environment-clearance box 23°42′32″–23°43′14″N, 86°23′05″–86°24′14″E, eastern Jharia field."
+    },
+    "summary": "SAIL/IISCO underground coking-coal colliery on the southern fringe of the Jharia coalfield, 15 km from Dhanbad, adjoining Tata’s Jamadoba pits. On 18 March 1973 a firedamp explosion in the Noonodih–Jitpur workings killed 48 miners after ventilation was interrupted. The R. C. Dutt court of inquiry held the IISCO management in default; two years later the same company suffered the Chasnala inundation.",
+    "accidents": [
+      {
+        "year": 1973,
+        "month": 3,
+        "deaths": 48,
+        "summary": "On 18 March 1973 a firedamp explosion at Noonodih–Jitpur colliery, IISCO, Dhanbad, killed 48 miners. The Gazette court of inquiry (R. C. Dutt) found the ventilation fan had been stopped in a gassy mine. The Indian Express and the Times of India, recalling the disaster beside Chasnala, both give 48 dead.",
+        "sources": [
+          {
+            "title": "The Indian Express — 50 years before West Bengal, how India’s worst mining disaster caused 375 deaths in Chasnala (Jitpur 1973, 48 dead)",
+            "url": "https://indianexpress.com/article/explained/mining-disaster-west-bengal-worst-india-charnala-cause-history-11007311/",
+            "year": 2026
+          },
+          {
+            "title": "Times of India — Tragedies galore in Jharkhand mines (Jitpur 1973, 48 miners)",
+            "url": "https://timesofindia.indiatimes.com/city/ranchi/tragedies-galore-in-jharkhand-mines/articleshow/56262601.cms",
+            "year": 2016
+          },
+          {
+            "title": "Gazette of India — Court of inquiry, explosion of 18 March 1973 at Noonodih–Jitpur Colliery",
+            "url": "https://archive.org/details/in.gazette.central.w.1973-09-01.57412",
+            "year": 1973
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAIL — brief summary of Jitpur Colliery (environment-clearance annexure, coordinates)",
+        "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/0_0_02_Feb_2015_1056244001Annexure-Briefsummaryofproject.pdf",
+        "year": 2015
+      },
+      {
+        "title": "The Indian Express — Chasnala explained (Jitpur 1973)",
+        "url": "https://indianexpress.com/article/explained/mining-disaster-west-bengal-worst-india-charnala-cause-history-11007311/",
+        "year": 2026
+      },
+      {
+        "title": "Gazette of India — Court of inquiry, Noonodih–Jitpur, 18 March 1973",
+        "url": "https://archive.org/details/in.gazette.central.w.1973-09-01.57412",
+        "year": 1973
+      }
+    ]
+  },
+  {
+    "id": "neyveli-lignite",
+    "name": "Neyveli lignite mines (Mine I, IA and II)",
+    "mineral": "coal",
+    "states": [
+      "tamil-nadu"
+    ],
+    "operator": "NLC India Limited",
+    "status": "operating",
+    "place": {
+      "longitude": 79.504,
+      "latitude": 11.571,
+      "label": "Neyveli, Cuddalore district, Tamil Nadu",
+      "precision": "coalfield",
+      "geocodeNote": "Global Energy Monitor site for Neyveli Mine I (11.571182, 79.503738); Mine IA and Mine II lie in the same Cuddalore lignite field."
+    },
+    "summary": "NLC India’s pit-head lignite complex in Cuddalore district, the country’s principal lignite field. Mine I exposed the seam in 1961 and began regular mining in May 1962; Mine II was sanctioned in 1978 and began lignite production in March 1985. NLC lists rated capacities of 8, 7 and 13 million tonnes a year for Mines I, IA and II, feeding pit-head stations including TPS-II (1,470 MW) and the 1,000 MW Neyveli New Thermal Power Station.",
+    "sources": [
+      {
+        "title": "NLC India — Current projects (Mine I, Mine IA, Mine II)",
+        "url": "https://www.nlcindia.in/website/en/aboutus/nlcilprojects/currentprojects.html",
+        "year": 2026
+      },
+      {
+        "title": "Global Energy Monitor — Neyveli I Coal Mine (lignite, coordinates and 2024 output)",
+        "url": "https://www.gem.wiki/Neyveli_I_Coal_Mine",
+        "year": 2026
+      },
+      {
+        "title": "Coal Controller’s Organisation — Lignite mine statistics",
+        "url": "https://www.coalcontroller.gov.in/lignite-mine-statistics",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kolar-gold",
+    "name": "Kolar gold fields (Champion Reef)",
+    "mineral": "gold",
+    "states": [
+      "karnataka"
+    ],
+    "operator": "Bharat Gold Mines Limited (closed)",
+    "status": "closed",
+    "place": {
+      "longitude": 78.266,
+      "latitude": 12.959,
+      "label": "Champion Reef, Kolar Gold Fields, Kolar district, Karnataka",
+      "precision": "site",
+      "geocodeNote": "PorterGeo location 12°57′31″N, 78°15′57″E for the Kolar gold field / Champion Reef belt."
+    },
+    "summary": "Archaean gold field in the Kolar schist belt of the Dharwar Craton, worked from the 1880s as Champion, Mysore and Nundydroog mines. PorterGeo, following the Geological Survey of India, records more than 800 tonnes of gold over about 120 years, with Champion Reef reaching some 3,200 m. Bharat Gold Mines Limited closed the underground operation in 2001 after grades and costs made deep mining unviable; Hutti remains the country’s operating primary gold mine.",
+    "sources": [
+      {
+        "title": "PorterGeo — Kolar Gold Field (Champion, Mysore, Nundydroog; closure 2001)",
+        "url": "https://portergeo.com.au/database/mineinfo.php?mineid=mn501",
+        "year": 1999
+      },
+      {
+        "title": "Rajya Sabha Unstarred Question 2031 — Re-extracting gold from Kolar gold mines (BGML closure)",
+        "url": "https://datais.info/rajyasabha/question/Re+extracting+gold+from+Kolar+gold+mines/3967254369c8a6d43cd9041eac2416093eb7d289/",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "id": "tikak-margherita",
+    "name": "Tikak colliery (Makum / Margherita)",
+    "mineral": "coal",
+    "states": [
+      "assam"
+    ],
+    "operator": "North Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 95.734,
+      "latitude": 27.283,
+      "label": "Tikak, Margherita, Tinsukia district, Assam",
+      "precision": "site",
+      "geocodeNote": "Global Energy Monitor site for Tikak Colliery (27.283288, 95.733648), Makum coalfield."
+    },
+    "summary": "Open-cast workings of Coal India’s North Eastern Coalfields in the Makum coalfield around Margherita, Tinsukia. Assam Company and later AR&T opened Ledo, Tikak, Namdang, Baragolai, Tipong and Tirap from the 1880s; CIL took the leases after nationalisation and manages NEC directly. Most Margherita pits closed around 2020 for clearance and dump-land constraints; Tikak reopened in March 2022. Coal India reports 0.20 million tonnes from NEC in 2025-26.",
+    "series": [
+      {
+        "year": 2025,
+        "periodLabel": "FY 2025-26 (Coal India, NEC total)",
+        "output": 0.2,
+        "outputUnit": "Mt",
+        "sources": [
+          {
+            "title": "Coal India — Production (company-wise, NEC 0.20 Mt, 2025-26)",
+            "url": "https://www.coalindia.in/departments/production/",
+            "year": 2026
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Coal India — Production (NEC 0.20 Mt, 2025-26)",
+        "url": "https://www.coalindia.in/departments/production/",
+        "year": 2026
+      },
+      {
+        "title": "Global Energy Monitor — Tikak Colliery",
+        "url": "https://www.gem.wiki/Tikak_Colliery",
+        "year": 2026
+      },
+      {
+        "title": "The Sentinel — Margherita’s collieries sink into oblivion (Tikak reopening, six NEC pits)",
+        "url": "https://www.sentinelassam.com/topheadlines/margheritas-collieries-sink-into-oblivion-push-workers-to-the-brink-658046",
+        "year": 2023
+      }
+    ]
+  },
+  {
+    "id": "bicholim",
+    "name": "Bicholim iron ore mine",
+    "mineral": "iron_ore",
+    "states": [
+      "goa"
+    ],
+    "operator": "Vedanta Limited (Sesa Goa)",
+    "status": "operating",
+    "place": {
+      "longitude": 73.916,
+      "latitude": 15.605,
+      "label": "Bicholim, North Goa district, Goa",
+      "precision": "site",
+      "geocodeNote": "Global Energy Monitor exact point 15.605424, 73.916491; IBM MCDR inspection of 7 March 2025 lists the lease at Lamgao, Bicholim."
+    },
+    "summary": "Haematite open-cast mine of Vedanta’s Sesa Goa iron-ore division at Bicholim in North Goa. The Supreme Court had halted Goa mining in 2018; IBM’s March 2025 inspection records the present lease as executed and opened in March 2024, with iron ore the granted mineral. The pit is one of the named Goan iron-ore assets returned to production after the ban.",
+    "sources": [
+      {
+        "title": "Indian Bureau of Mines — MCDR inspection, Bicholim mine, Vedanta Limited (7 March 2025)",
+        "url": "https://ibm.gov.in/writereaddata/files/1750070455684ff4b75540eMCDR_07.03.2025_Bicholim_Vedanta.pdf",
+        "year": 2025
+      },
+      {
+        "title": "Global Energy Monitor — Vedanta Bicholim Mine",
+        "url": "https://www.gem.wiki/Vedanta_Bicholim_Mine",
+        "year": 2026
+      }
+    ]
+  },
+  {
     "id": "bailadila-14",
     "name": "Bailadila iron ore mines (Deposit 14)",
     "mineral": "iron_ore",
-    "states": ["chhattisgarh"],
+    "states": [
+      "chhattisgarh"
+    ],
     "operator": "NMDC",
     "status": "operating",
     "place": {
@@ -282,7 +1128,9 @@
     "id": "bailadila-11b",
     "name": "Bailadila iron ore mines (Deposit 11B)",
     "mineral": "iron_ore",
-    "states": ["chhattisgarh"],
+    "states": [
+      "chhattisgarh"
+    ],
     "operator": "NMDC",
     "status": "operating",
     "place": {
@@ -304,7 +1152,9 @@
     "id": "kiriburu-meghahatuburu",
     "name": "Kiriburu and Meghahatuburu iron ore mines",
     "mineral": "iron_ore",
-    "states": ["jharkhand"],
+    "states": [
+      "jharkhand"
+    ],
     "operator": "Steel Authority of India (Raw Materials Division)",
     "status": "operating",
     "place": {
@@ -331,7 +1181,9 @@
     "id": "noamundi",
     "name": "Noamundi iron ore mine",
     "mineral": "iron_ore",
-    "states": ["jharkhand"],
+    "states": [
+      "jharkhand"
+    ],
     "operator": "Tata Steel",
     "status": "operating",
     "place": {
@@ -353,7 +1205,9 @@
     "id": "joda-east",
     "name": "Joda East iron ore mine",
     "mineral": "iron_ore",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "Tata Steel",
     "status": "operating",
     "place": {
@@ -390,7 +1244,9 @@
     "id": "donimalai",
     "name": "Donimalai iron ore mine",
     "mineral": "iron_ore",
-    "states": ["karnataka"],
+    "states": [
+      "karnataka"
+    ],
     "operator": "NMDC",
     "status": "operating",
     "place": {
@@ -412,7 +1268,9 @@
     "id": "bolani",
     "name": "Bolani iron ore mines",
     "mineral": "iron_ore",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "Steel Authority of India",
     "status": "operating",
     "place": {
@@ -434,7 +1292,9 @@
     "id": "panchpatmali",
     "name": "Panchpatmali bauxite mine",
     "mineral": "bauxite",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "National Aluminium Company (NALCO)",
     "status": "operating",
     "place": {
@@ -476,7 +1336,9 @@
     "id": "lanjigarh",
     "name": "Lanjigarh refinery captive bauxite (Niyamgiri lease context)",
     "mineral": "bauxite",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "Vedanta Aluminium",
     "status": "operating",
     "place": {
@@ -498,7 +1360,9 @@
     "id": "gumgaon",
     "name": "Gumgaon manganese mine",
     "mineral": "manganese",
-    "states": ["maharashtra"],
+    "states": [
+      "maharashtra"
+    ],
     "operator": "MOIL",
     "status": "operating",
     "place": {
@@ -520,7 +1384,9 @@
     "id": "balaghat",
     "name": "Balaghat manganese mine",
     "mineral": "manganese",
-    "states": ["madhya-pradesh"],
+    "states": [
+      "madhya-pradesh"
+    ],
     "operator": "MOIL",
     "status": "operating",
     "place": {
@@ -542,7 +1408,9 @@
     "id": "malanjkhand",
     "name": "Malanjkhand copper project",
     "mineral": "copper",
-    "states": ["madhya-pradesh"],
+    "states": [
+      "madhya-pradesh"
+    ],
     "operator": "Hindustan Copper",
     "status": "operating",
     "place": {
@@ -564,7 +1432,9 @@
     "id": "khetri",
     "name": "Khetri copper belt mines",
     "mineral": "copper",
-    "states": ["rajasthan"],
+    "states": [
+      "rajasthan"
+    ],
     "operator": "Hindustan Copper",
     "status": "operating",
     "place": {
@@ -587,7 +1457,9 @@
     "id": "surda",
     "name": "Surda copper mine",
     "mineral": "copper",
-    "states": ["jharkhand"],
+    "states": [
+      "jharkhand"
+    ],
     "operator": "Hindustan Copper",
     "status": "operating",
     "place": {
@@ -609,7 +1481,9 @@
     "id": "hutti-gold",
     "name": "Hutti gold mines",
     "mineral": "gold",
-    "states": ["karnataka"],
+    "states": [
+      "karnataka"
+    ],
     "operator": "Hutti Gold Mines Company (Karnataka government)",
     "status": "operating",
     "place": {
@@ -636,7 +1510,9 @@
     "id": "sukinda-chromite",
     "name": "Sukinda chromite mines",
     "mineral": "chromite",
-    "states": ["odisha"],
+    "states": [
+      "orissa"
+    ],
     "operator": "Tata Steel Mining",
     "status": "operating",
     "place": {
@@ -659,7 +1535,9 @@
     "id": "rampura-agucha",
     "name": "Rampura Agucha lead–zinc mine",
     "mineral": "lead_zinc",
-    "states": ["rajasthan"],
+    "states": [
+      "rajasthan"
+    ],
     "operator": "Hindustan Zinc",
     "status": "operating",
     "place": {
@@ -681,7 +1559,9 @@
     "id": "gotan-limestone",
     "name": "Gotan limestone mine (cluster)",
     "mineral": "limestone",
-    "states": ["rajasthan"],
+    "states": [
+      "rajasthan"
+    ],
     "operator": "Multiple cement producers",
     "status": "operating",
     "place": {

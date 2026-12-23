@@ -1,7 +1,7 @@
 {
-  "span": "1990–2024 (stub atlas)",
-  "attribution": "Mine points and DGMS safety tables are illustrative stubs until the research layer lands.",
-  "comparability": "Production and employment come from mine `series` when present. Fatality series follow DGMS annual statistics; coal and non-coal sectors are not merged.",
+  "span": "1936–2026 (named mines; DGMS safety 2015–2024)",
+  "attribution": "Named coal, metal and industrial mines with sourced pit-level accidents where DGMS or the press name a site. State fatality series remain DGMS/Lok Sabha returns; they are not merged with the accident register.",
+  "comparability": "Production and employment come from mine `series` when present. Fatality series follow DGMS annual statistics unless a mine has named accidents; coal and non-coal sectors are not merged. Death counts are the figure in the cited source, never averaged across reports.",
   "minerals": [
     { "id": "coal", "label": "Coal" },
     { "id": "iron_ore", "label": "Iron ore" },
@@ -29,6 +29,11 @@
       "title": "DGMS — accident statistics",
       "url": "https://dgs.dnisc.in/",
       "year": 2023
+    },
+    {
+      "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
+      "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+      "year": 2026
     }
   ]
 }

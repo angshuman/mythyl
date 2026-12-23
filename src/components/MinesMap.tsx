@@ -15,6 +15,8 @@ if (typeof window !== "undefined") {
 }
 
 import {
+  ACCIDENT_RED,
+  ACCIDENT_YEAR_MAX,
   CHART_MAX,
   CHART_MIN,
   META,
@@ -22,26 +24,34 @@ import {
   MINERAL_GROUPS,
   MINES,
   SAFETY_STATE,
+  STATUS_LABEL,
+  accidentEvents,
+  atlasStats,
   atYear,
   deathTimelinePoints,
   employmentPoints,
   formatDeaths,
   formatOutput,
   formatThousands,
+  hasAccidents,
   latest,
+  latestEmployment,
+  latestOutput,
   mineralColor,
   mineralGroup,
   mineralLabel,
   mineAccidents,
   outputUnit,
   productionPoints,
+  type MineAccidentEvent,
   type MineMineralCategory,
   type MineRecord,
   type MineralGroup,
 } from "@/lib/mines";
 import { INDIA_BOUNDS, INDIA_CENTER, INDIA_FIT_PADDING } from "@/lib/geo";
-import { STATES, stateByGeo, stateById, type IndianState } from "@/lib/states";
+import { stateByGeo, stateById, type IndianState } from "@/lib/states";
 import { SeriesChart, type ChartMark } from "./SeriesChart";
+import { MinesTimeline } from "./MinesTimeline";
 
 function prefersQuietMotion(): boolean {
   return window.matchMedia("(max-width: 800px), (prefers-reduced-motion: reduce)").matches;
@@ -93,8 +103,8 @@ function flyToState(map: MapLibreMap, state: IndianState) {
     zoom: Math.max(map.getZoom(), quiet ? 4.7 : 5.4),
     duration: quiet ? 0 : 700,
     padding: quiet
-      ? { top: 16, bottom: 220, left: 16, right: 16 }
-      : { top: 28, bottom: 28, left: 28, right: 220 },
+      ? { top: 16, bottom: 28, left: 16, right: 16 }
+      : { top: 28, bottom: 28, left: 28, right: 28 },
   });
 }
 
@@ -114,8 +124,20 @@ function accidentMarks(mine: MineRecord | null): ChartMark[] {
     year: row.year,
     label: row.deaths != null ? String(row.deaths) : "·",
     summary: row.summary,
-    color: "#c47a3a",
+    color: ACCIDENT_RED,
   }));
+}
+
+function flyToMine(map: MapLibreMap, mine: MineRecord) {
+  const quiet = prefersQuietMotion();
+  map.easeTo({
+    center: [mine.place.longitude, mine.place.latitude],
+    zoom: Math.max(map.getZoom(), 5.8),
+    duration: quiet ? 0 : 700,
+    padding: quiet
+      ? { top: 16, bottom: 88, left: 16, right: 16 }
+      : { top: 28, bottom: 140, left: 28, right: 28 },
+  });
 }
 
 export function MinesMap() {
@@ -136,6 +158,7 @@ export function MinesMap() {
   selectedStateRef.current = selectedState;
   const [hovered, setHovered] = useState<MineRecord | null>(null);
   const [hoveredState, setHoveredState] = useState<IndianState | null>(null);
+  const [selectedAccident, setSelectedAccident] = useState<MineAccidentEvent | null>(null);
   const [mapError, setMapError] = useState<string | null>(null);
   const [compactUi, setCompactUi] = useState(false);
   const hoveredRef = useRef<MineRecord | null>(null);
@@ -153,9 +176,26 @@ export function MinesMap() {
   }, [enabledGroups, enabledMinerals, selectedState]);
 
   const year =
-    latest(productionPoints(selectedMine, selectedState?.id ?? null))?.year ??
-    latest(deathTimelinePoints(selectedMine, selectedState?.id ?? null))?.year ??
+    latest(productionPoints(selectedMine))?.year ??
+    latest(deathTimelinePoints(selectedMine, selectedState?.id ?? null, visible))?.year ??
     CHART_MAX;
+
+  const visibleAccidents = useMemo(() => accidentEvents(visible), [visible]);
+  const stats = useMemo(() => atlasStats(visible), [visible]);
+  const roster = useMemo(
+    () =>
+      MINERAL_DEFS.map((row) => ({
+        ...row,
+        mines: visible.filter((mine) => mine.mineral === row.id),
+      })).filter((row) => row.mines.length > 0),
+    [visible],
+  );
+
+  useEffect(() => {
+    if (selectedAccident && !visibleAccidents.some((row) => row.id === selectedAccident.id)) {
+      setSelectedAccident(null);
+    }
+  }, [selectedAccident, visibleAccidents]);
 
   useEffect(() => {
     if (!rootRef.current || mapRef.current) return;
@@ -277,11 +317,13 @@ export function MinesMap() {
       if (selectedStateRef.current?.id === state.id) {
         setSelectedState(null);
         setSelectedMine(null);
+        setSelectedAccident(null);
         fitCountry(map);
         return;
       }
       setSelectedState(state);
       setSelectedMine(null);
+      setSelectedAccident(null);
       flyToState(map, state);
     });
     map.on("click", (event) => {
@@ -290,6 +332,7 @@ export function MinesMap() {
       if (!selectedRef.current && !selectedStateRef.current) return;
       setSelectedMine(null);
       setSelectedState(null);
+      setSelectedAccident(null);
       fitCountry(map);
     });
 
@@ -323,7 +366,7 @@ export function MinesMap() {
       const id = el.dataset.id ?? "";
       const hot = id === hotId;
       el.classList.toggle("mine-mark-hot", hot);
-      el.style.zIndex = hot ? "24" : "12";
+      el.style.zIndex = hot ? "24" : el.classList.contains("mine-mark-accident") ? "16" : "12";
     }
   }, []);
 
@@ -335,11 +378,15 @@ export function MinesMap() {
     visible.forEach((mine, index) => {
       const el = document.createElement("button");
       el.type = "button";
-      el.className = "mine-mark";
+      const tragic = hasAccidents(mine);
+      el.className = tragic ? "mine-mark mine-mark-accident" : "mine-mark";
       el.dataset.id = mine.id;
-      el.style.setProperty("--dot", mineralColor(mine.mineral));
+      if (tragic && mineAccidents(mine).some((row) => row.year === ACCIDENT_YEAR_MAX)) {
+        el.dataset.pulse = "true";
+      }
+      el.style.setProperty("--dot", tragic ? ACCIDENT_RED : mineralColor(mine.mineral));
       el.style.setProperty("--pop-delay", `${Math.min(index * 0.02, 1.2)}s`);
-      el.title = mine.name;
+      el.title = tragic ? `${mine.name} · named accident` : mine.name;
       el.addEventListener("mouseenter", () => {
         hoveredRef.current = mine;
         setHovered(mine);
@@ -354,20 +401,14 @@ export function MinesMap() {
         click.stopPropagation();
         if (selectedRef.current?.id === mine.id) {
           setSelectedMine(null);
+          setSelectedAccident(null);
           return;
         }
         setSelectedMine(mine);
+        setSelectedAccident(null);
         const host = stateForMine(mine);
         if (host) setSelectedState(host);
-        const quiet = prefersQuietMotion();
-        map.easeTo({
-          center: [mine.place.longitude, mine.place.latitude],
-          zoom: Math.max(map.getZoom(), 5.8),
-          duration: quiet ? 0 : 700,
-          padding: quiet
-            ? { top: 16, bottom: 200, left: 16, right: 16 }
-            : { top: 28, bottom: 140, left: 28, right: 220 },
-        });
+        flyToMine(map, mine);
       });
       const marker = new Marker({ element: el, anchor: "center" })
         .setLngLat([mine.place.longitude, mine.place.latitude])
@@ -406,6 +447,7 @@ export function MinesMap() {
   function showCountry() {
     setSelectedState(null);
     setSelectedMine(null);
+    setSelectedAccident(null);
     const map = mapRef.current;
     if (map) fitCountry(map);
   }
@@ -422,20 +464,40 @@ export function MinesMap() {
   const mineFocus = selectedMine ?? hovered;
   const mineralId = mineFocus?.mineral ?? null;
   const stateId = selectedState?.id ?? null;
-  const prodPoints = productionPoints(selectedMine, stateId);
-  const empPoints = employmentPoints(selectedMine, stateId);
-  const deathPoints = deathTimelinePoints(selectedMine, stateId);
-  const prodNow = atYear(prodPoints, year) ?? latest(prodPoints);
-  const empNow = atYear(empPoints, year) ?? latest(empPoints);
+  const prodPoints = productionPoints(selectedMine);
+  const empPoints = employmentPoints(selectedMine);
+  const deathPoints = deathTimelinePoints(selectedMine, stateId, visible);
+  const mineOutput = selectedMine ? latestOutput(selectedMine) : null;
+  const mineJobs = selectedMine ? latestEmployment(selectedMine) : null;
   const deathNow = atYear(deathPoints, year) ?? latest(deathPoints);
+  const dgmsState = Boolean(stateId && SAFETY_STATE.rows.some((row) => row.stateId === stateId));
   const deathScope = selectedMine?.accidents?.length
-    ? "mine accidents"
-    : stateId && SAFETY_STATE.rows.some((row) => row.stateId === stateId)
+    ? "named pit accidents"
+    : dgmsState
       ? "state fatalities (DGMS)"
-      : "India fatalities (DGMS)";
+      : stateId
+        ? "named pit accidents"
+        : "India fatalities (DGMS)";
   const prodUnit = outputUnit(selectedMine);
   const chartHeight = compactUi ? 72 : 96;
-  const panelSources = META.sources;
+  const panelSources = selectedMine?.sources ?? META.sources;
+  const deathFrom =
+    deathPoints.length && (selectedMine?.accidents?.length || (stateId && !dgmsState))
+      ? Math.min(deathPoints[0].year, CHART_MIN)
+      : CHART_MIN;
+  const deathTo =
+    deathPoints.length && (selectedMine?.accidents?.length || (stateId && !dgmsState))
+      ? Math.max(deathPoints[deathPoints.length - 1].year, CHART_MAX)
+      : CHART_MAX;
+
+  function openMine(mine: MineRecord) {
+    setSelectedMine(mine);
+    setSelectedAccident(null);
+    const host = stateForMine(mine);
+    if (host) setSelectedState(host);
+    const map = mapRef.current;
+    if (map) flyToMine(map, mine);
+  }
 
   return (
     <>
@@ -448,40 +510,10 @@ export function MinesMap() {
           </div>
         </header>
         <div className="map-tools">
-          <div className="map-tools-row mine-state-row">
-            <p className="map-tools-label">State</p>
-            <label className="mine-state-pick">
-              <select
-                className="mine-state-select"
-                value={selectedState?.id ?? ""}
-                onChange={(event) => {
-                  const id = event.target.value;
-                  if (!id) {
-                    showCountry();
-                    return;
-                  }
-                  const state = stateById(id);
-                  if (!state) return;
-                  setSelectedState(state);
-                  setSelectedMine(null);
-                  const map = mapRef.current;
-                  if (map) flyToState(map, state);
-                }}
-                aria-label="Choose a state or union territory"
-              >
-                <option value="">All India</option>
-                {STATES.map((state) => (
-                  <option key={state.id} value={state.id}>
-                    {state.name}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
           <div className="map-tools-row">
             <div className="map-filters">
               <button type="button" className={!selectedState && !selectedMine ? "on" : ""} onClick={showCountry}>
-                India
+                All India
               </button>
               <button
                 type="button"
@@ -565,128 +597,281 @@ export function MinesMap() {
                 <div className="map-strip-head">
                   <div>
                     <p className="map-kicker">
-                      {mineralId ? mineralLabel(mineralId) : "Mine"} · {mineralId ? mineralGroup(mineralId) : ""}
+                      {mineralLabel(selectedMine.mineral)} · {mineralGroup(selectedMine.mineral)}
                     </p>
                     <h2>{selectedMine.name}</h2>
                   </div>
-                  <button type="button" className="card-close" onClick={() => setSelectedMine(null)}>
+                  <button
+                    type="button"
+                    className="card-close"
+                    onClick={() => {
+                      setSelectedMine(null);
+                      setSelectedAccident(null);
+                    }}
+                  >
                     Close
                   </button>
                 </div>
                 <div className="card-meta">
-                  <span>{selectedMine.status}</span>
+                  <span>{STATUS_LABEL[selectedMine.status]}</span>
                   {selectedMine.operator ? <span>{selectedMine.operator}</span> : null}
-                  <span>{selectedMine.place.label}</span>
                 </div>
-                <p className="map-card-summary">{selectedMine.summary}</p>
-                {mineAccidents(selectedMine).length > 0 ? (
-                  <ol className="mine-accidents">
-                    {mineAccidents(selectedMine).map((row) => (
-                      <li key={`${row.year}-${row.summary.slice(0, 24)}`}>
-                        <span>
-                          {row.year}
-                          {row.month ? `-${String(row.month).padStart(2, "0")}` : ""}
-                        </span>
-                        <span>
-                          {row.deaths != null ? `${row.deaths} dead` : "—"}
-                          {row.injured != null ? ` · ${row.injured} injured` : ""}
-                        </span>
-                        <p>{row.summary}</p>
-                      </li>
-                    ))}
-                  </ol>
-                ) : null}
-                <ul className="map-card-sources">
-                  {selectedMine.sources.map((source) => (
-                    <li key={source.url} className="map-card-source">
-                      <a className="map-card-source-link" href={source.url} target="_blank" rel="noreferrer">
-                        {source.title} →
-                      </a>
-                    </li>
-                  ))}
-                </ul>
               </article>
             ) : null}
           </div>
           <article className="state-panel">
             <div className="state-panel-head">
               <div>
-                <p className="map-kicker">{selectedState ? selectedState.region.replace("-", " ") : "Republic"}</p>
+                <p className="map-kicker">
+                  {selectedMine
+                    ? `${mineralLabel(selectedMine.mineral)} · ${mineralGroup(selectedMine.mineral)}`
+                    : selectedState
+                      ? selectedState.region.replace("-", " ")
+                      : "Republic"}
+                </p>
                 <h2>{selectedMine?.name ?? (selectedState ? selectedState.name : "India")}</h2>
               </div>
-              {selectedState ? (
+              {selectedMine ? (
+                <button
+                  type="button"
+                  className="card-close"
+                  onClick={() => {
+                    setSelectedMine(null);
+                    setSelectedAccident(null);
+                  }}
+                >
+                  Close
+                </button>
+              ) : selectedState ? (
                 <button type="button" className="card-close" onClick={showCountry}>
-                  India
+                  All India
                 </button>
               ) : null}
             </div>
             <div className="state-panel-body">
-              <div className="card-meta">
-                {prodNow ? (
-                  <span>
-                    {formatOutput(prodNow.value, prodUnit)} production · {prodNow.year}
-                  </span>
-                ) : (
-                  <span>no production series</span>
-                )}
-                {empNow ? (
-                  <span>
-                    {formatThousands(empNow.value)} employed · {empNow.year}
-                  </span>
-                ) : (
-                  <span>no employment series</span>
-                )}
-                {deathNow ? (
-                  <span>
-                    {formatDeaths(deathNow.value)} · {deathNow.year} ({deathScope})
-                  </span>
-                ) : (
-                  <span>no accident table</span>
-                )}
-              </div>
-              {prodPoints.length > 0 ? (
-                <SeriesChart
-                  points={prodPoints}
-                  highlightYear={year}
-                  fromYear={CHART_MIN}
-                  toYear={CHART_MAX}
-                  color={mineralId ? mineralColor(mineralId) : "#c9a227"}
-                  yFormat={(v) => formatOutput(v, prodUnit)}
-                  readoutFormat={(v) => formatOutput(v, prodUnit)}
-                  yLabel="Production"
-                  height={chartHeight}
-                  listEvents={false}
-                />
-              ) : null}
-              {empPoints.length > 0 ? (
-                <SeriesChart
-                  points={empPoints}
-                  highlightYear={year}
-                  fromYear={CHART_MIN}
-                  toYear={CHART_MAX}
-                  color="#7eb8a0"
-                  yFormat={formatThousands}
-                  readoutFormat={formatThousands}
-                  yLabel="Employment"
-                  height={chartHeight}
-                  listEvents={false}
-                />
-              ) : null}
-              {deathPoints.length > 0 ? (
-                <SeriesChart
-                  points={deathPoints}
-                  marks={accidentMarks(selectedMine)}
-                  highlightYear={year}
-                  fromYear={CHART_MIN}
-                  toYear={CHART_MAX}
-                  color="#c47a3a"
-                  yFormat={(v) => String(v)}
-                  readoutFormat={formatDeaths}
-                  yLabel={`Fatalities (${deathScope})`}
-                  height={chartHeight}
-                  listEvents={Boolean(selectedMine?.accidents?.length)}
-                />
-              ) : null}
+              {selectedMine ? (
+                <>
+                  <div className="card-meta">
+                    <span>{STATUS_LABEL[selectedMine.status]}</span>
+                    {selectedMine.operator ? <span>{selectedMine.operator}</span> : null}
+                    <span>{selectedMine.place.label}</span>
+                    {selectedState ? <span>{selectedState.name}</span> : null}
+                  </div>
+                  <p className="spark-figure">
+                    {mineOutput
+                      ? `${formatOutput(mineOutput.value, mineOutput.unit)} · ${mineOutput.year}`
+                      : mineJobs
+                        ? `${formatThousands(mineJobs.value)} employed · ${mineJobs.year}`
+                        : deathNow
+                          ? `${formatDeaths(deathNow.value)} · ${deathNow.year}`
+                          : `${mineralLabel(selectedMine.mineral)} · ${STATUS_LABEL[selectedMine.status].toLowerCase()}`}
+                  </p>
+                  <p className="map-card-summary mine-panel-copy">{selectedMine.summary}</p>
+                  {mineOutput ? (
+                    <p className="mine-series-note">
+                      Output {formatOutput(mineOutput.value, mineOutput.unit)}
+                      {mineOutput.periodLabel ? ` · ${mineOutput.periodLabel}` : ` · ${mineOutput.year}`}
+                    </p>
+                  ) : null}
+                  {mineJobs ? (
+                    <p className="mine-series-note">
+                      Employment {formatThousands(mineJobs.value)}
+                      {mineJobs.note ? ` · ${mineJobs.note}` : ` · ${mineJobs.year}`}
+                    </p>
+                  ) : null}
+                  {prodPoints.length > 1 ? (
+                    <SeriesChart
+                      points={prodPoints}
+                      highlightYear={year}
+                      fromYear={CHART_MIN}
+                      toYear={CHART_MAX}
+                      color={mineralColor(selectedMine.mineral)}
+                      yFormat={(v) => formatOutput(v, prodUnit)}
+                      readoutFormat={(v) => formatOutput(v, prodUnit)}
+                      yLabel="Production"
+                      height={chartHeight}
+                      listEvents={false}
+                    />
+                  ) : null}
+                  {empPoints.length > 1 ? (
+                    <SeriesChart
+                      points={empPoints}
+                      highlightYear={year}
+                      fromYear={CHART_MIN}
+                      toYear={CHART_MAX}
+                      color="#7eb8a0"
+                      yFormat={formatThousands}
+                      readoutFormat={formatThousands}
+                      yLabel="Employment"
+                      height={chartHeight}
+                      listEvents={false}
+                    />
+                  ) : null}
+                  {mineAccidents(selectedMine).length > 0 ? (
+                    <ol className="mine-accidents">
+                      {mineAccidents(selectedMine).map((row) => (
+                        <li key={`${row.year}-${row.summary.slice(0, 24)}`}>
+                          <span>
+                            {row.year}
+                            {row.month ? `-${String(row.month).padStart(2, "0")}` : ""}
+                          </span>
+                          <span>
+                            {row.deaths != null ? `${row.deaths} dead` : "—"}
+                            {row.injured != null ? ` · ${row.injured} injured` : ""}
+                          </span>
+                          <p>{row.summary}</p>
+                        </li>
+                      ))}
+                    </ol>
+                  ) : null}
+                  {deathPoints.length > 0 ? (
+                    <SeriesChart
+                      points={deathPoints}
+                      marks={accidentMarks(selectedMine)}
+                      highlightYear={year}
+                      fromYear={deathFrom}
+                      toYear={deathTo}
+                      color={ACCIDENT_RED}
+                      yFormat={(v) => String(v)}
+                      readoutFormat={formatDeaths}
+                      yLabel={`Fatalities (${deathScope})`}
+                      height={chartHeight}
+                      listEvents={false}
+                    />
+                  ) : null}
+                  <p className="mine-series-note">
+                    {stats.sites} named {stats.sites === 1 ? "site" : "sites"}
+                    {selectedState ? ` in ${selectedState.name}` : ""} · atlas register, not the DGMS universe
+                  </p>
+                </>
+              ) : (
+                <>
+                  <div className="card-meta">
+                    <span>
+                      {stats.sites} {stats.sites === 1 ? "site" : "sites"}
+                    </span>
+                    {selectedState ? null : (
+                      <span>
+                        {stats.states} {stats.states === 1 ? "state" : "states"}
+                      </span>
+                    )}
+                    {stats.byMineral.map((row) => (
+                      <span key={row.id}>
+                        {row.label} {row.count}
+                      </span>
+                    ))}
+                    {stats.byStatus.map((row) => (
+                      <span key={row.id}>
+                        {row.label} {row.count}
+                      </span>
+                    ))}
+                    {stats.accidents > 0 ? (
+                      <span>
+                        {stats.accidents} named {stats.accidents === 1 ? "accident" : "accidents"}
+                        {stats.accidentDeaths ? ` · ${formatDeaths(stats.accidentDeaths)}` : ""}
+                      </span>
+                    ) : (
+                      <span>no named pit accidents</span>
+                    )}
+                    {deathNow ? (
+                      <span>
+                        {formatDeaths(deathNow.value)} · {deathNow.year} ({deathScope})
+                      </span>
+                    ) : null}
+                  </div>
+                  <p className="spark-figure">
+                    {stats.sites} named {stats.sites === 1 ? "site" : "sites"}
+                    {selectedState ? ` in ${selectedState.name}` : ""}
+                  </p>
+                  <ul className="mine-mix">
+                    {stats.byMineral.map((row) => (
+                      <li key={row.id}>
+                        <i className="swatch" style={{ background: row.color }} />
+                        <span>{row.label}</span>
+                        <b>{row.count}</b>
+                      </li>
+                    ))}
+                  </ul>
+                  {stats.outputs.length > 0 ? (
+                    <ul className="mine-output-list">
+                      {stats.outputs.map((row) => (
+                        <li key={row.mine.id}>
+                          <button type="button" onClick={() => openMine(row.mine)}>
+                            {row.mine.name}
+                          </button>
+                          <span>
+                            {formatOutput(row.value, row.unit)}
+                            {row.periodLabel ? ` · ${row.periodLabel}` : ` · ${row.year}`}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mine-series-note">
+                      No sourced production series on these named sites. Type counts are the atlas register.
+                    </p>
+                  )}
+                  {stats.employment.length > 0 ? (
+                    <ul className="mine-output-list">
+                      {stats.employment.map((row) => (
+                        <li key={row.mine.id}>
+                          <button type="button" onClick={() => openMine(row.mine)}>
+                            {row.mine.name}
+                          </button>
+                          <span>
+                            {formatThousands(row.value)} employed
+                            {row.note ? ` · ${row.note}` : ` · ${row.year}`}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mine-series-note">No sourced employment series on these named sites.</p>
+                  )}
+                  {deathPoints.length > 0 ? (
+                    <SeriesChart
+                      points={deathPoints}
+                      marks={selectedMine ? accidentMarks(selectedMine) : []}
+                      highlightYear={year}
+                      fromYear={deathFrom}
+                      toYear={deathTo}
+                      color={ACCIDENT_RED}
+                      yFormat={(v) => String(v)}
+                      readoutFormat={formatDeaths}
+                      yLabel={`Fatalities (${deathScope})`}
+                      height={chartHeight}
+                      listEvents={false}
+                    />
+                  ) : null}
+                  <div className="mine-roster">
+                    {roster.map((group) => (
+                      <div className="mine-roster-group" key={group.id}>
+                        <p>
+                          <i className="swatch" style={{ background: group.color }} />
+                          {group.label} · {group.mines.length}
+                        </p>
+                        <ul>
+                          {group.mines.map((mine) => (
+                            <li key={mine.id}>
+                              <button
+                                type="button"
+                                data-on={selectedMine?.id === mine.id ? "true" : "false"}
+                                onClick={() => openMine(mine)}
+                              >
+                                {mine.name}
+                                <span>
+                                  {STATUS_LABEL[mine.status]}
+                                  {hasAccidents(mine) ? " · accident" : ""}
+                                </span>
+                              </button>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
               <ul className="map-card-sources">
                 {panelSources.map((source) => (
                   <li key={source.url} className="map-card-source">
@@ -700,6 +885,21 @@ export function MinesMap() {
           </article>
         </div>
       </div>
+      <MinesTimeline
+        events={visibleAccidents}
+        selected={selectedAccident}
+        mineId={selectedMine?.id ?? null}
+        onSelect={(event) => {
+          const mine = event.mine;
+          setSelectedAccident(event);
+          setSelectedMine(mine);
+          const host = stateForMine(mine);
+          if (host) setSelectedState(host);
+          const map = mapRef.current;
+          if (map) flyToMine(map, mine);
+        }}
+        onClose={() => setSelectedAccident(null)}
+      />
     </>
   );
 }

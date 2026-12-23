@@ -7,6 +7,7 @@ import type {
   MineMineralCategory,
   MineRecord,
   MineSeriesPoint,
+  MineStatus,
   MinesMeta,
   MinesSafetyNationalFile,
   MinesSafetyStateFile,
@@ -85,6 +86,45 @@ export function mineAccidents(mine: MineRecord): MineAccident[] {
   return mine.accidents ?? [];
 }
 
+export const ACCIDENT_RED = "#e85d4c";
+
+export type MineAccidentEvent = {
+  id: string;
+  mine: MineRecord;
+  accident: MineAccident;
+};
+
+export function accidentEventId(mineId: string, accident: MineAccident): string {
+  return `${mineId}-${accident.year}-${accident.month ?? 0}`;
+}
+
+export function hasAccidents(mine: MineRecord): boolean {
+  return mineAccidents(mine).length > 0;
+}
+
+export function accidentEvents(mines: readonly MineRecord[] = MINES): MineAccidentEvent[] {
+  const rows: MineAccidentEvent[] = [];
+  for (const mine of mines) {
+    for (const accident of mineAccidents(mine)) {
+      rows.push({
+        id: accidentEventId(mine.id, accident),
+        mine,
+        accident,
+      });
+    }
+  }
+  return rows.sort((a, b) => {
+    if (a.accident.year !== b.accident.year) return a.accident.year - b.accident.year;
+    const months = (a.accident.month ?? 0) - (b.accident.month ?? 0);
+    if (months) return months;
+    return a.mine.name.localeCompare(b.mine.name);
+  });
+}
+
+const ALL_ACCIDENT_YEARS = accidentEvents().map((row) => row.accident.year);
+export const ACCIDENT_YEAR_MIN = ALL_ACCIDENT_YEARS.length ? Math.min(...ALL_ACCIDENT_YEARS) : 1936;
+export const ACCIDENT_YEAR_MAX = ALL_ACCIDENT_YEARS.length ? Math.max(...ALL_ACCIDENT_YEARS) : 2026;
+
 export function safetySectorFor(mine: MineRecord | null): SafetySector | "all" {
   if (!mine) return "all";
   return mine.mineral === "coal" ? "coal" : "non_coal";
@@ -157,30 +197,146 @@ function nationalFatalities(mine: MineRecord | null): ChartPoint[] {
   return rows.map((row) => ({ year: row.year, value: row.fatalities })).sort((a, b) => a.year - b.year);
 }
 
-export function productionPoints(mine: MineRecord | null, _stateId: string | null): ChartPoint[] {
-  if (mine) {
-    const points = seriesOutput(mine);
-    if (points.length) return points;
-  }
-  return [];
+export function productionPoints(mine: MineRecord | null): ChartPoint[] {
+  return mine ? seriesOutput(mine) : [];
 }
 
-export function employmentPoints(mine: MineRecord | null, _stateId: string | null): ChartPoint[] {
-  if (mine) {
-    const points = seriesEmployment(mine);
-    if (points.length) return points;
-  }
-  return [];
+export function employmentPoints(mine: MineRecord | null): ChartPoint[] {
+  return mine ? seriesEmployment(mine) : [];
 }
 
-export function deathTimelinePoints(mine: MineRecord | null, stateId: string | null): ChartPoint[] {
-  if (mine?.accidents?.length) return fatalitiesFromMineAccidents(mine);
+export function namedAccidentPoints(mines: readonly MineRecord[]): ChartPoint[] {
+  const byYear = new Map<number, number>();
+  for (const mine of mines) {
+    for (const row of mineAccidents(mine)) {
+      if (row.deaths == null || row.deaths <= 0) continue;
+      byYear.set(row.year, (byYear.get(row.year) ?? 0) + row.deaths);
+    }
+  }
+  return [...byYear.entries()]
+    .map(([year, value]) => ({ year, value }))
+    .sort((a, b) => a.year - b.year);
+}
+
+export function deathTimelinePoints(
+  mine: MineRecord | null,
+  stateId: string | null,
+  mines: readonly MineRecord[] = MINES,
+): ChartPoint[] {
+  if (mine) return fatalitiesFromMineAccidents(mine);
   const sector = safetySectorFor(mine);
   if (stateId) {
     const statePoints = stateFatalities(stateId, sector);
     if (statePoints.length) return statePoints;
+    return namedAccidentPoints(mines.filter((row) => row.states.includes(stateId)));
   }
   return nationalFatalities(mine);
+}
+
+export const STATUS_LABEL: Record<MineStatus, string> = {
+  operating: "Operating",
+  closed: "Closed",
+  care_and_maintenance: "Care and maintenance",
+  unknown: "Unknown",
+};
+
+const STATUS_ORDER: MineStatus[] = ["operating", "closed", "care_and_maintenance", "unknown"];
+
+export type MineOutputPoint = {
+  mine: MineRecord;
+  year: number;
+  value: number;
+  unit: string;
+  periodLabel?: string;
+};
+
+export type MineEmploymentPoint = {
+  mine: MineRecord;
+  year: number;
+  value: number;
+  note?: string;
+};
+
+export function latestOutput(mine: MineRecord): MineOutputPoint | null {
+  const rows = (mine.series ?? []).filter((row) => row.output != null);
+  const row = latest(rows);
+  if (!row || row.output == null) return null;
+  return {
+    mine,
+    year: row.year,
+    value: row.output,
+    unit: row.outputUnit ?? "Mt",
+    periodLabel: row.periodLabel,
+  };
+}
+
+export function latestEmployment(mine: MineRecord): MineEmploymentPoint | null {
+  const rows = (mine.series ?? []).filter((row) => row.employment != null);
+  const row = latest(rows);
+  if (!row || row.employment == null) return null;
+  return { mine, year: row.year, value: row.employment, note: row.employmentNote };
+}
+
+export type AtlasStats = {
+  sites: number;
+  states: number;
+  byMineral: { id: MineMineralCategory; label: string; color: string; count: number }[];
+  byGroup: { id: MineralGroup; label: string; color: string; count: number }[];
+  byStatus: { id: MineStatus; label: string; count: number }[];
+  accidents: number;
+  accidentDeaths: number;
+  outputs: MineOutputPoint[];
+  employment: MineEmploymentPoint[];
+};
+
+export function atlasStats(mines: readonly MineRecord[]): AtlasStats {
+  const byMineralMap = new Map<MineMineralCategory, number>();
+  const byGroupMap = new Map<MineralGroup, number>();
+  const byStatusMap = new Map<MineStatus, number>();
+  const stateIds = new Set<string>();
+  let accidents = 0;
+  let accidentDeaths = 0;
+  const outputs: MineOutputPoint[] = [];
+  const employment: MineEmploymentPoint[] = [];
+  for (const mine of mines) {
+    for (const id of mine.states) stateIds.add(id);
+    byMineralMap.set(mine.mineral, (byMineralMap.get(mine.mineral) ?? 0) + 1);
+    const group = mineralGroup(mine.mineral);
+    byGroupMap.set(group, (byGroupMap.get(group) ?? 0) + 1);
+    byStatusMap.set(mine.status, (byStatusMap.get(mine.status) ?? 0) + 1);
+    const rows = mineAccidents(mine);
+    accidents += rows.length;
+    for (const row of rows) {
+      if (row.deaths) accidentDeaths += row.deaths;
+    }
+    const output = latestOutput(mine);
+    if (output) outputs.push(output);
+    const jobs = latestEmployment(mine);
+    if (jobs) employment.push(jobs);
+  }
+  return {
+    sites: mines.length,
+    states: stateIds.size,
+    byMineral: MINERAL_DEFS.map((row) => ({
+      id: row.id,
+      label: row.label,
+      color: row.color,
+      count: byMineralMap.get(row.id) ?? 0,
+    })).filter((row) => row.count > 0),
+    byGroup: MINERAL_GROUPS.map((row) => ({
+      ...row,
+      count: byGroupMap.get(row.id) ?? 0,
+    })).filter((row) => row.count > 0),
+    byStatus: STATUS_ORDER.filter((id) => byStatusMap.get(id)).map((id) => ({
+      id,
+      label: STATUS_LABEL[id],
+      count: byStatusMap.get(id) ?? 0,
+    })),
+    accidents,
+    accidentDeaths,
+    outputs,
+    employment,
+  };
 }
 
 export function outputUnit(mine: MineRecord | null): string {
