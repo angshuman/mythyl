@@ -1,116 +1,702 @@
 [
   {
-    "id": "jharia-ccl",
-    "name": "Jharia coalfield (CCL blocks)",
+    "id": "gevra-ocp",
+    "name": "Gevra open-cast project",
     "mineral": "coal",
-    "operator": "Central Coalfields / CIL",
-    "states": ["jharkhand"],
-    "place": {
-      "longitude": 86.41,
-      "latitude": 23.74,
-      "label": "Dhanbad district, Jharkhand",
-      "precision": "district"
-    },
+    "states": ["chhattisgarh"],
+    "operator": "South Eastern Coalfields (Coal India)",
     "status": "operating",
-    "opened": 1894,
-    "summary": "A deep, gassy bituminous field in the Damodar valley, among the oldest and most contested coal districts in India. Underground fire, subsidence, and informal settlement sit on the same seams as CIL production. Stub record — coordinates representative, not colliery cadastral.",
-    "production": [
-      { "year": 2010, "value": 28.4 },
-      { "year": 2015, "value": 32.1 },
-      { "year": 2020, "value": 35.6 },
-      { "year": 2023, "value": 36.2 }
-    ],
-    "employment": [
-      { "year": 2010, "value": 82000 },
-      { "year": 2015, "value": 71000 },
-      { "year": 2020, "value": 58000 },
-      { "year": 2023, "value": 52000 }
-    ],
-    "accidents": [
-      {
-        "year": 2016,
-        "month": 12,
-        "deaths": 18,
-        "summary": "Lalmatia open-cast slope failure buried workers and equipment; DGMS investigation cited overburden management.",
-        "sources": [
-          {
-            "title": "Press reports — Lalmatia (2016)",
-            "url": "https://www.pib.gov.in/"
-          }
-        ]
-      },
-      {
-        "year": 2023,
-        "month": 1,
-        "deaths": 4,
-        "summary": "Underground incident in a CCL mine in the Jharia area; union and DGMS counts differ in early reporting.",
-        "sources": [
-          {
-            "title": "DGMS annual statistics (stub)",
-            "url": "https://dgs.dnisc.in/"
-          }
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "CIL subsidiary production tables (stub)",
-        "url": "https://www.coalindia.in/"
-      }
-    ]
-  },
-  {
-    "id": "bellary-hospet",
-    "name": "Bellary–Hospet iron-ore belt",
-    "mineral": "iron-ore",
-    "operator": "Mixed (NMDC, JSW, SC leases)",
-    "states": ["karnataka"],
     "place": {
-      "longitude": 76.92,
-      "latitude": 15.14,
-      "label": "Ballari district, Karnataka",
-      "precision": "district"
-    },
-    "status": "operating",
-    "opened": 1950,
-    "summary": "High-grade hematite exported through ports after liberalisation; Supreme Court curbed illegal mining in 2011 and ordered reclamation. Stub point marks the district-scale belt, not a single pit.",
-    "production": [
-      { "year": 2010, "value": 42.0 },
-      { "year": 2015, "value": 18.5 },
-      { "year": 2020, "value": 24.2 },
-      { "year": 2023, "value": 26.8 }
-    ],
-    "sources": [
-      {
-        "title": "IBM mineral production — Karnataka iron ore (stub)",
-        "url": "https://ibm.gov.in/"
-      }
-    ]
-  },
-  {
-    "id": "kolar-gold",
-    "name": "Kolar Gold Fields",
-    "mineral": "gold",
-    "operator": "BGML (closed)",
-    "states": ["karnataka"],
-    "place": {
-      "longitude": 78.27,
-      "latitude": 12.95,
-      "label": "Kolar district, Karnataka",
+      "longitude": 82.681,
+      "latitude": 22.346,
+      "label": "Gevra, Korba district, Chhattisgarh",
       "precision": "site"
     },
-    "status": "closed",
-    "opened": 1881,
-    "closed": 2001,
-    "summary": "Among the deepest gold mines in the world under colonial and public-sector management. BGML closed the mines in 2001 citing ore exhaustion and cost; revival studies continue. No mine-level accident table in this stub.",
-    "employment": [
-      { "year": 1990, "value": 24000 },
-      { "year": 2000, "value": 4000 }
+    "summary": "SECL’s flagship Korba open-cast complex in the Hasdeo coalfield. The project is among the highest single-mine coal outputs reported for Coal India subsidiaries in Ministry of Coal annual safety statistics.",
+    "sources": [
+      {
+        "title": "Ministry of Coal — Annual Report 2024-25, Safety in Coal Mines (CIL accident tables)",
+        "url": "https://www.coal.gov.in/sites/default/files/2025-02/chap14AnnualReport2025en2.pdf",
+        "year": 2025
+      },
+      {
+        "title": "Coal India — SECL subsidiary overview",
+        "url": "https://www.coalindia.in/subsidiaries/secl",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kusmunda-ocp",
+    "name": "Kusmunda open-cast mine",
+    "mineral": "coal",
+    "states": ["chhattisgarh"],
+    "operator": "South Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 82.734,
+      "latitude": 22.289,
+      "label": "Kusmunda, Korba district, Chhattisgarh",
+      "precision": "site"
+    },
+    "summary": "Large Korba-basin open-cast mine operated by SECL. DGMS coal statistics volumes list Kusmunda in Korba district employment and output tables for mines under the Mines Act.",
+    "sources": [
+      {
+        "title": "DGMS — Statistics of Mines in India, Vol. I (Coal), 2014 (Korba district mines tables)",
+        "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+        "year": 2014
+      }
+    ]
+  },
+  {
+    "id": "jharia-bccl",
+    "name": "Jharia coalfield (BCCL mines)",
+    "mineral": "coal",
+    "states": ["jharkhand"],
+    "operator": "Bharat Coking Coal (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 86.42,
+      "latitude": 23.74,
+      "label": "Jharia, Dhanbad district, Jharkhand",
+      "precision": "coalfield",
+      "geocodeNote": "Representative point for the Jharia coking-coal cluster; individual BCCL collieries are not all plotted in v1."
+    },
+    "summary": "India’s principal coking-coal belt under BCCL, with underground and open-cast mines around Jharia. The coalfield is fire-prone and densely mined; DGMS returns treat each colliery separately though public narratives often refer to ‘Jharia’ as one place.",
+    "sources": [
+      {
+        "title": "Coal India — BCCL profile",
+        "url": "https://www.coalindia.in/subsidiaries/bccl",
+        "year": 2025
+      },
+      {
+        "title": "DGMS — Statistics of Mines in India, Vol. I (Coal), 2014 (Dhanbad district)",
+        "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+        "year": 2014
+      }
+    ]
+  },
+  {
+    "id": "piparwar-ocp",
+    "name": "Piparwar open-cast mine",
+    "mineral": "coal",
+    "states": ["jharkhand"],
+    "operator": "Central Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 85.52,
+      "latitude": 23.71,
+      "label": "Piparwar, Bokaro district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "CCL open-cast mine in the North Karanpura coalfield, commissioned in the 1990s as a mechanised project feeding power-sector coal demand.",
+    "sources": [
+      {
+        "title": "Coal India — CCL subsidiaries and projects",
+        "url": "https://www.coalindia.in/subsidiaries/ccl",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rajmahal-ocp",
+    "name": "Rajmahal open-cast project",
+    "mineral": "coal",
+    "states": ["jharkhand"],
+    "operator": "Eastern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 87.25,
+      "latitude": 25.03,
+      "label": "Rajmahal, Sahebganj district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "ECL’s Rajmahal basin project in the Rajmahal coalfield, developed as a major open-cast source for eastern India power plants.",
+    "sources": [
+      {
+        "title": "Coal India — ECL profile",
+        "url": "https://www.coalindia.in/subsidiaries/ecl",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "talcher-mcl",
+    "name": "Talcher coalfield (MCL mines)",
+    "mineral": "coal",
+    "states": ["odisha"],
+    "operator": "Mahanadi Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 85.219,
+      "latitude": 20.949,
+      "label": "Talcher, Angul district, Odisha",
+      "precision": "coalfield"
+    },
+    "summary": "MCL’s Talcher–Angul cluster supplies non-coking coal to coastal and interior power stations. IBM and Coal India statistics routinely list Talcher among Odisha’s highest coal outputs.",
+    "sources": [
+      {
+        "title": "Coal India — MCL profile",
+        "url": "https://www.coalindia.in/subsidiaries/mcl",
+        "year": 2025
+      },
+      {
+        "title": "Indian Bureau of Mines — Indian Minerals Yearbook 2024 (Odisha coal narrative)",
+        "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "ib-valley-mcl",
+    "name": "IB Valley coalfield (MCL)",
+    "mineral": "coal",
+    "states": ["odisha"],
+    "operator": "Mahanadi Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 83.903,
+      "latitude": 21.957,
+      "label": "IB Valley, Jharsuguda–Sambalpur belt, Odisha",
+      "precision": "coalfield"
+    },
+    "summary": "Ib Valley mines in western Odisha, operated by MCL, are listed in DGMS district output tables as part of the Jharsuguda/Sambalpur coal belt.",
+    "sources": [
+      {
+        "title": "DGMS — Statistics of Mines in India, Vol. I (Coal), 2014",
+        "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+        "year": 2014
+      }
+    ]
+  },
+  {
+    "id": "singrauli-ncl",
+    "name": "Singrauli coalfield (NCL mines)",
+    "mineral": "coal",
+    "states": ["madhya-pradesh", "uttar-pradesh"],
+    "operator": "Northern Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 82.664,
+      "latitude": 24.199,
+      "label": "Singrauli, Sonbhadra / Singrauli districts",
+      "precision": "coalfield"
+    },
+    "summary": "NCL’s Singrauli basin spans Madhya Pradesh and Uttar Pradesh and feeds several super thermal power stations on the regional grid. Jayant, Nigahi, and Dudhichua are among the named open-cast projects grouped here in v1.",
+    "sources": [
+      {
+        "title": "Coal India — NCL profile",
+        "url": "https://www.coalindia.in/subsidiaries/ncl",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ramagundam-sccl",
+    "name": "Ramagundam–Singareni collieries",
+    "mineral": "coal",
+    "states": ["telangana"],
+    "operator": "Singareni Collieries (SCCL)",
+    "status": "operating",
+    "place": {
+      "longitude": 79.475,
+      "latitude": 18.755,
+      "label": "Ramagundam, Peddapalli district, Telangana",
+      "precision": "coalfield"
+    },
+    "summary": "SCCL’s Ramagundam area collieries are a major source of Telangana power-plant coal. Parliamentary DGMS annexures report a high share of serious coal-mine injuries for Telangana, reflecting SCCL’s employment base rather than a single mine.",
+    "sources": [
+      {
+        "title": "Singareni Collieries — Company overview",
+        "url": "https://scclmines.com/",
+        "year": 2025
+      },
+      {
+        "title": "Lok Sabha Unstarred Question 2836 — coal mine accidents by state (Telangana rows)",
+        "url": "https://indica.akshara.ink/sansad/ls_questions_18_en/2025/lsq%3Als18%3As5%3A2025-08-06%3AU%3A2836%3Aen",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "wardha-wcl",
+    "name": "Wardha Valley coalfield (WCL)",
+    "mineral": "coal",
+    "states": ["maharashtra"],
+    "operator": "Western Coalfields (Coal India)",
+    "status": "operating",
+    "place": {
+      "longitude": 78.98,
+      "latitude": 20.68,
+      "label": "Chandrapur district, Maharashtra",
+      "precision": "coalfield",
+      "geocodeNote": "Centroid of the Wardha Valley coalfield near WCL operations in Chandrapur."
+    },
+    "summary": "WCL mines in Chandrapur and Yavatmal districts supply western India industry and power. DGMS coal statistics tabulate Chandrapur as one of Maharashtra’s principal coal districts.",
+    "sources": [
+      {
+        "title": "Coal India — WCL profile",
+        "url": "https://www.coalindia.in/subsidiaries/wcl",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bailadila-14",
+    "name": "Bailadila iron ore mines (Deposit 14)",
+    "mineral": "iron_ore",
+    "states": ["chhattisgarh"],
+    "operator": "NMDC",
+    "status": "operating",
+    "place": {
+      "longitude": 81.259,
+      "latitude": 18.635,
+      "label": "Kirandul, Dantewada district, Chhattisgarh",
+      "precision": "site"
+    },
+    "summary": "NMDC’s flagship Bailadila mechanised mines in the Bailadila range export and domestic haematite fines and lumps. The Nagarnar steel plant sits on the same ore logistics chain about 100 km north.",
+    "series": [
+      {
+        "year": 2023,
+        "periodLabel": "FY 2023-24 (NMDC production disclosures)",
+        "output": 37.9,
+        "outputUnit": "million tonnes (NMDC company total — Bailadila is majority of Chhattisgarh output)",
+        "sources": [
+          {
+            "title": "NMDC — Annual Report 2023-24 (production chapter)",
+            "url": "https://www.nmdc.co.in/downloads/annual-reports",
+            "year": 2024
+          }
+        ]
+      }
     ],
     "sources": [
       {
-        "title": "BGML closure and revival dossiers (stub)",
-        "url": "https://mines.gov.in/"
+        "title": "NMDC — Bailadila projects",
+        "url": "https://www.nmdc.co.in/bailadila-projects",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bailadila-11b",
+    "name": "Bailadila iron ore mines (Deposit 11B)",
+    "mineral": "iron_ore",
+    "states": ["chhattisgarh"],
+    "operator": "NMDC",
+    "status": "operating",
+    "place": {
+      "longitude": 81.115,
+      "latitude": 18.698,
+      "label": "Bacheli, Dantewada district, Chhattisgarh",
+      "precision": "site"
+    },
+    "summary": "Companion NMDC complex at Bacheli in the same Bailadila range as Kirandul, linked by slurry pipeline and rail to Visakhapatnam port.",
+    "sources": [
+      {
+        "title": "NMDC — Bailadila projects",
+        "url": "https://www.nmdc.co.in/bailadila-projects",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kiriburu-meghahatuburu",
+    "name": "Kiriburu and Meghahatuburu iron ore mines",
+    "mineral": "iron_ore",
+    "states": ["jharkhand"],
+    "operator": "Steel Authority of India (Raw Materials Division)",
+    "status": "operating",
+    "place": {
+      "longitude": 85.278,
+      "latitude": 22.074,
+      "label": "Kiriburu, West Singhbhum district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "SAIL RMD’s linked open-cast mines in the Bonai–Barajamda iron ore belt feed eastern steel plants. IBM yearbooks list Kiriburu among Jharkhand’s major iron ore producers.",
+    "sources": [
+      {
+        "title": "SAIL — Raw Materials Division mines",
+        "url": "https://sail.co.in/en/products/raw-materials-division",
+        "year": 2025
+      },
+      {
+        "title": "Indian Bureau of Mines — Statistical summary, iron ore 2023-24",
+        "url": "https://ibm.gov.in/writereaddata/files/1734335648675fdca0b79dcBrief_summary_of_Minerals_Dec_24.pdf",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "noamundi",
+    "name": "Noamundi iron ore mine",
+    "mineral": "iron_ore",
+    "states": ["jharkhand"],
+    "operator": "Tata Steel",
+    "status": "operating",
+    "place": {
+      "longitude": 85.504,
+      "latitude": 22.158,
+      "label": "Noamundi, West Singhbhum district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "Tata Steel’s captive mine in the Singhbhum ore district, among the oldest large mechanised iron ore operations feeding Jamshedpur.",
+    "sources": [
+      {
+        "title": "Tata Steel — Mines and collieries",
+        "url": "https://www.tatasteel.com/corporate/raw-materials/",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "joda-east",
+    "name": "Joda East iron ore mine",
+    "mineral": "iron_ore",
+    "states": ["odisha"],
+    "operator": "Tata Steel",
+    "status": "operating",
+    "place": {
+      "longitude": 85.393,
+      "latitude": 22.032,
+      "label": "Joda, Keonjhar district, Odisha",
+      "precision": "site"
+    },
+    "summary": "High-grade haematite mine in the Keonjhar–Barbil belt. Odisha accounted for about 55% of India’s iron ore production in 2023-24 per IBM state tables; Joda is one of the named hubs in that belt.",
+    "series": [
+      {
+        "year": 2023,
+        "periodLabel": "2023-24 (state total reference)",
+        "output": 149,
+        "outputUnit": "million tonnes (Odisha state iron ore, all mines)",
+        "sources": [
+          {
+            "title": "IBM — Statistical summary, iron ore Dec 2024",
+            "url": "https://ibm.gov.in/writereaddata/files/1734335648675fdca0b79dcBrief_summary_of_Minerals_Dec_24.pdf",
+            "year": 2024
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tata Steel — Ore mines and quarries",
+        "url": "https://www.tatasteel.com/corporate/raw-materials/",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "donimalai",
+    "name": "Donimalai iron ore mine",
+    "mineral": "iron_ore",
+    "states": ["karnataka"],
+    "operator": "NMDC",
+    "status": "operating",
+    "place": {
+      "longitude": 76.544,
+      "latitude": 15.143,
+      "label": "Donimalai, Ballari district, Karnataka",
+      "precision": "site"
+    },
+    "summary": "NMDC’s Karnataka mine in the Ballari-Hospet iron ore district, reopened after lease disputes in the 2010s and again central to NMDC’s southern production.",
+    "sources": [
+      {
+        "title": "NMDC — Donimalai iron ore mine",
+        "url": "https://www.nmdc.co.in/donimalai-iron-ore-mine",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bolani",
+    "name": "Bolani iron ore mines",
+    "mineral": "iron_ore",
+    "states": ["odisha"],
+    "operator": "Steel Authority of India",
+    "status": "operating",
+    "place": {
+      "longitude": 85.268,
+      "latitude": 22.029,
+      "label": "Bolani, Keonjhar district, Odisha",
+      "precision": "site"
+    },
+    "summary": "SAIL captive mines in Keonjhar district feeding Rourkela and other eastern works.",
+    "sources": [
+      {
+        "title": "SAIL — Raw Materials Division",
+        "url": "https://sail.co.in/en/products/raw-materials-division",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "panchpatmali",
+    "name": "Panchpatmali bauxite mine",
+    "mineral": "bauxite",
+    "states": ["odisha"],
+    "operator": "National Aluminium Company (NALCO)",
+    "status": "operating",
+    "place": {
+      "longitude": 82.919,
+      "latitude": 18.804,
+      "label": "Panchpatmali, Koraput district, Odisha",
+      "precision": "site"
+    },
+    "summary": "NALCO’s captive bauxite mine on the Panchpatmali plateau feeds the Damanjodi refinery and Smelter. IBM yearbooks have historically attributed a large share of national bauxite output to Panchpatmali alone.",
+    "series": [
+      {
+        "year": 2023,
+        "periodLabel": "2023-24 (Odisha state total)",
+        "output": 17.6,
+        "outputUnit": "million tonnes (Odisha bauxite, all mines)",
+        "sources": [
+          {
+            "title": "IBM — Statistical summary, bauxite Dec 2024",
+            "url": "https://ibm.gov.in/writereaddata/files/1734335648675fdca0b79dcBrief_summary_of_Minerals_Dec_24.pdf",
+            "year": 2024
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NALCO — Panchpatmali bauxite mine",
+        "url": "https://nalcoindia.com/bauxite-mines/",
+        "year": 2025
+      },
+      {
+        "title": "IBM — Indian Minerals Yearbook 2014, Bauxite (Panchpatmali share)",
+        "url": "https://ibm.gov.in/writereaddata/files/12172015172623IMYB-2014_Bauxite(Adv).pdf",
+        "year": 2014
+      }
+    ]
+  },
+  {
+    "id": "lanjigarh",
+    "name": "Lanjigarh refinery captive bauxite (Niyamgiri lease context)",
+    "mineral": "bauxite",
+    "states": ["odisha"],
+    "operator": "Vedanta Aluminium",
+    "status": "operating",
+    "place": {
+      "longitude": 83.38,
+      "latitude": 19.72,
+      "label": "Lanjigarh, Kalahandi district, Odisha",
+      "precision": "site"
+    },
+    "summary": "Vedanta’s Lanjigarh alumina refinery relies on bauxite sourced from Odisha leases; proposed mining on Niyamgiri hills was rejected by gram sabhas in 2013. The map point is the refinery and permitted lease geography at Lanjigarh, not Niyamgiri summit.",
+    "sources": [
+      {
+        "title": "Vedanta Aluminium — Lanjigarh refinery",
+        "url": "https://vedantaaluminium.com/operations/lanjigarh-refinery/",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gumgaon",
+    "name": "Gumgaon manganese mine",
+    "mineral": "manganese",
+    "states": ["maharashtra"],
+    "operator": "MOIL",
+    "status": "operating",
+    "place": {
+      "longitude": 79.42,
+      "latitude": 21.312,
+      "label": "Gumgaon, Nagpur district, Maharashtra",
+      "precision": "site"
+    },
+    "summary": "MOIL’s underground manganese mine near Nagpur, among the company’s oldest working deposits in the Nagpur–Bhandara belt.",
+    "sources": [
+      {
+        "title": "MOIL — Operating mines",
+        "url": "https://www.moil.nic.in/operating-mines",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "balaghat",
+    "name": "Balaghat manganese mine",
+    "mineral": "manganese",
+    "states": ["madhya-pradesh"],
+    "operator": "MOIL",
+    "status": "operating",
+    "place": {
+      "longitude": 80.18,
+      "latitude": 21.8,
+      "label": "Balaghat, Madhya Pradesh",
+      "precision": "site"
+    },
+    "summary": "MOIL’s Balaghat mine is one of India’s largest manganese ore producers, feeding domestic steel and battery-grade chemical chains.",
+    "sources": [
+      {
+        "title": "MOIL — Mines at Balaghat",
+        "url": "https://www.moil.nic.in/balaghat-mine",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "malanjkhand",
+    "name": "Malanjkhand copper project",
+    "mineral": "copper",
+    "states": ["madhya-pradesh"],
+    "operator": "Hindustan Copper",
+    "status": "operating",
+    "place": {
+      "longitude": 80.728,
+      "latitude": 22.026,
+      "label": "Malanjkhand, Balaghat district, Madhya Pradesh",
+      "precision": "site"
+    },
+    "summary": "India’s largest open-pit copper mine and concentrator complex, operated by Hindustan Copper in the Balaghat belt.",
+    "sources": [
+      {
+        "title": "Hindustan Copper — Malanjkhand mine",
+        "url": "https://www.hindustancopper.com/Site/MalanjkhandMine",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "khetri",
+    "name": "Khetri copper belt mines",
+    "mineral": "copper",
+    "states": ["rajasthan"],
+    "operator": "Hindustan Copper",
+    "status": "operating",
+    "place": {
+      "longitude": 75.788,
+      "latitude": 28.003,
+      "label": "Khetri, Jhunjhunu district, Rajasthan",
+      "precision": "coalfield",
+      "geocodeNote": "Representative point for HCL’s Khetri–Kolihan underground mines in the Singhana belt."
+    },
+    "summary": "HCL’s Khetri mines in the Proterozoic Delhi–Aravalli copper belt. Rajasthan non-coal DGMS annexures show a high fatal-accident count relative to employment, dominated by small metalliferous and building-material mines as well as HCL operations.",
+    "sources": [
+      {
+        "title": "Hindustan Copper — Khetri copper complex",
+        "url": "https://www.hindustancopper.com/Site/KhetriCopperComplex",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "surda",
+    "name": "Surda copper mine",
+    "mineral": "copper",
+    "states": ["jharkhand"],
+    "operator": "Hindustan Copper",
+    "status": "operating",
+    "place": {
+      "longitude": 86.2,
+      "latitude": 22.77,
+      "label": "Surda, East Singhbhum district, Jharkhand",
+      "precision": "site"
+    },
+    "summary": "Underground copper mine in the Singhbhum shear zone, part of HCL’s Indian Copper Complex at Ghatsila.",
+    "sources": [
+      {
+        "title": "Hindustan Copper — Indian Copper Complex",
+        "url": "https://www.hindustancopper.com/Site/IndianCopperComplex",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "hutti-gold",
+    "name": "Hutti gold mines",
+    "mineral": "gold",
+    "states": ["karnataka"],
+    "operator": "Hutti Gold Mines Company (Karnataka government)",
+    "status": "operating",
+    "place": {
+      "longitude": 76.668,
+      "latitude": 16.201,
+      "label": "Hutti, Raichur district, Karnataka",
+      "precision": "site"
+    },
+    "summary": "India’s longest-worked primary gold mine, operated by HGML in the Hutti–Musi greenstone belt. IBM reported about 28 kg of by-product gold metal from Jharkhand in 2023-24 but Hutti remains the named primary gold mine on the atlas.",
+    "sources": [
+      {
+        "title": "Hutti Gold Mines — Company profile",
+        "url": "https://www.huttigoldmines.com/",
+        "year": 2025
+      },
+      {
+        "title": "Indian Bureau of Mines — Indian Minerals Yearbook 2024 (Jharkhand gold metal note)",
+        "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": "sukinda-chromite",
+    "name": "Sukinda chromite mines",
+    "mineral": "chromite",
+    "states": ["odisha"],
+    "operator": "Tata Steel Mining",
+    "status": "operating",
+    "place": {
+      "longitude": 85.88,
+      "latitude": 21.02,
+      "label": "Sukinda Valley, Jajpur district, Odisha",
+      "precision": "coalfield",
+      "geocodeNote": "Valley representative point; multiple chromite leases operate in Sukinda."
+    },
+    "summary": "Sukinda valley holds a major share of India’s chromite reserves; open-cast chromite mines feed ferrochrome and stainless supply chains.",
+    "sources": [
+      {
+        "title": "Tata Steel Mining — Sukinda operations",
+        "url": "https://tatasteelmining.com/our-operations",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rampura-agucha",
+    "name": "Rampura Agucha lead–zinc mine",
+    "mineral": "lead_zinc",
+    "states": ["rajasthan"],
+    "operator": "Hindustan Zinc",
+    "status": "operating",
+    "place": {
+      "longitude": 74.62,
+      "latitude": 25.85,
+      "label": "Rampura Agucha, Bhilwara district, Rajasthan",
+      "precision": "site"
+    },
+    "summary": "One of the world’s largest integrated lead–zinc open-cast mines, operated by Hindustan Zinc in the Aravalli–Delhi fold belt.",
+    "sources": [
+      {
+        "title": "Hindustan Zinc — Rampura Agucha",
+        "url": "https://www.hzlindia.com/operations/rampura-agucha/",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gotan-limestone",
+    "name": "Gotan limestone mine (cluster)",
+    "mineral": "limestone",
+    "states": ["rajasthan"],
+    "operator": "Multiple cement producers",
+    "status": "operating",
+    "place": {
+      "longitude": 73.75,
+      "latitude": 27.02,
+      "label": "Gotan, Nagaur district, Rajasthan",
+      "precision": "district",
+      "geocodeNote": "District centroid used; Gotan hosts several large captive limestone mines for cement."
+    },
+    "summary": "Gotan in Nagaur is a major cement-grade limestone belt. Rajasthan dominates non-coal DGMS fatal-accident returns in several years because of numerous small stone and mineral mines alongside large zinc and limestone operations.",
+    "sources": [
+      {
+        "title": "Indian Bureau of Mines — Indian Minerals Yearbook 2024 (Rajasthan limestone)",
+        "url": "https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf",
+        "year": 2024
       }
     ]
   }

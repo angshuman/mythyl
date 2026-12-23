@@ -1,7 +1,19 @@
 {
-  "span": "1947–now (stub atlas)",
-  "attribution": "Mine points and series are illustrative stubs until the research layer lands.",
-  "comparability": "Production and employment series are not spliced across method changes. Accident counts follow published registers where cited.",
+  "span": "1990–2024 (stub atlas)",
+  "attribution": "Mine points and DGMS safety tables are illustrative stubs until the research layer lands.",
+  "comparability": "Production and employment come from mine `series` when present. Fatality series follow DGMS annual statistics; coal and non-coal sectors are not merged.",
+  "minerals": [
+    { "id": "coal", "label": "Coal" },
+    { "id": "iron_ore", "label": "Iron ore" },
+    { "id": "bauxite", "label": "Bauxite" },
+    { "id": "manganese", "label": "Manganese" },
+    { "id": "copper", "label": "Copper" },
+    { "id": "chromite", "label": "Chromite" },
+    { "id": "lead_zinc", "label": "Lead & zinc" },
+    { "id": "limestone", "label": "Limestone" },
+    { "id": "gold", "label": "Gold" },
+    { "id": "other_metallic", "label": "Other metallic" }
+  ],
   "sources": [
     {
       "title": "Ministry of Coal — Annual Report",

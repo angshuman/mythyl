@@ -1,0 +1,52 @@
+{
+  "comparability": "Illustrative DGMS national fatality totals until annual tables are compiled for the atlas.",
+  "rows": [
+    {
+      "year": 2010,
+      "scope": "all_mines",
+      "fatalAccidents": 140,
+      "fatalities": 180,
+      "seriousAccidents": 520,
+      "seriouslyInjured": 610,
+      "sources": [{ "title": "DGMS annual statistics (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2020,
+      "scope": "all_mines",
+      "fatalAccidents": 82,
+      "fatalities": 95,
+      "seriousAccidents": 310,
+      "seriouslyInjured": 360,
+      "sources": [{ "title": "DGMS annual statistics (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2023,
+      "scope": "all_mines",
+      "fatalAccidents": 62,
+      "fatalities": 72,
+      "seriousAccidents": 280,
+      "seriouslyInjured": 320,
+      "provisional": true,
+      "sources": [{ "title": "DGMS annual statistics (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2010,
+      "scope": "coal_mines",
+      "fatalAccidents": 98,
+      "fatalities": 128,
+      "seriousAccidents": 360,
+      "seriouslyInjured": 420,
+      "sources": [{ "title": "DGMS coal sector (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2023,
+      "scope": "coal_mines",
+      "fatalAccidents": 44,
+      "fatalities": 52,
+      "seriousAccidents": 190,
+      "seriouslyInjured": 210,
+      "provisional": true,
+      "sources": [{ "title": "DGMS coal sector (stub)", "url": "https://dgs.dnisc.in/" }]
+    }
+  ]
+}

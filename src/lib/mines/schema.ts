@@ -1,36 +1,44 @@
+export type MineMineralCategory =
+  | "coal"
+  | "iron_ore"
+  | "bauxite"
+  | "manganese"
+  | "copper"
+  | "chromite"
+  | "lead_zinc"
+  | "limestone"
+  | "gold"
+  | "other_metallic";
+
+export type MineStatus = "operating" | "closed" | "care_and_maintenance" | "unknown";
+
+export type MinePlacePrecision = "site" | "district" | "coalfield";
+
 export type SourceRef = {
   title: string;
   url: string;
   year?: number;
 };
 
-/** Broad sector — coal, metallic, fuel, minor, industrial minerals, etc. */
-export type MineCategoryId = string;
-
-export type MineCategoryDef = {
-  id: MineCategoryId;
-  label: string;
-  color: string;
-};
-
-export type MineMineralId = string;
-
-export type MineMineralDef = {
-  id: MineMineralId;
-  label: string;
-  category: MineCategoryId;
-  color: string;
-};
-
-export type MineStatus = "operating" | "closed" | "developing" | "unknown";
-
 export type MinePlace = {
   longitude: number;
   latitude: number;
   label: string;
-  precision: "site" | "district" | "block";
+  precision: MinePlacePrecision;
+  geocodeNote?: string;
 };
 
+export type MineSeriesPoint = {
+  year: number;
+  periodLabel?: string;
+  output?: number;
+  outputUnit?: string;
+  employment?: number;
+  employmentNote?: string;
+  sources: SourceRef[];
+};
+
+/** Optional mine-level accidents when DGMS or press name a site. */
 export type MineAccident = {
   year: number;
   month?: number;
@@ -40,25 +48,16 @@ export type MineAccident = {
   sources: SourceRef[];
 };
 
-export type MineTimePoint = {
-  year: number;
-  value: number;
-};
-
 export type MineRecord = {
   id: string;
   name: string;
-  mineral: MineMineralId;
-  operator?: string;
-  /** mythyl `states.json` ids */
+  mineral: MineMineralCategory;
   states: string[];
-  place: MinePlace;
+  operator?: string;
   status: MineStatus;
-  opened?: number;
-  closed?: number;
+  place: MinePlace;
   summary: string;
-  production?: MineTimePoint[];
-  employment?: MineTimePoint[];
+  series?: MineSeriesPoint[];
   accidents?: MineAccident[];
   sources: SourceRef[];
 };
@@ -67,28 +66,42 @@ export type MinesMeta = {
   span: string;
   attribution: string;
   comparability: string;
+  minerals: { id: MineMineralCategory; label: string }[];
   sources: SourceRef[];
 };
 
-export type MinesNationalSeries = {
-  coalProductionMt?: MineTimePoint[];
-  metalOreMt?: MineTimePoint[];
-  miningEmployment?: MineTimePoint[];
-  accidentDeaths?: MineTimePoint[];
+export type SafetySector = "coal" | "non_coal";
+
+export type SafetyStateRow = {
+  year: number;
+  state: string;
+  stateId?: string;
+  sector: SafetySector;
+  fatalAccidents: number;
+  fatalities: number;
+  seriousAccidents: number;
+  seriouslyInjured: number;
+  sources: SourceRef[];
 };
 
-export type MinesStateSeries = {
-  coalProductionMt?: MineTimePoint[];
-  miningEmployment?: MineTimePoint[];
-  accidentDeaths?: MineTimePoint[];
+export type SafetyNationalRow = {
+  year: number;
+  scope: "all_mines" | "coal_mines";
+  fatalAccidents: number;
+  fatalities: number;
+  seriousAccidents: number;
+  seriouslyInjured: number;
+  provisional?: boolean;
+  sources: SourceRef[];
 };
 
-export type MinesStatistics = {
+export type MinesSafetyStateFile = {
   comparability: string;
-  notes?: string;
-  sources: SourceRef[];
-  chartMin: number;
-  chartMax: number;
-  allIndia: MinesNationalSeries;
-  states: Record<string, MinesStateSeries>;
+  years: number[];
+  rows: SafetyStateRow[];
+};
+
+export type MinesSafetyNationalFile = {
+  comparability: string;
+  rows: SafetyNationalRow[];
 };

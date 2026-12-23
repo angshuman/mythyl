@@ -1,0 +1,25 @@
+{
+  "description": "Parliamentary reproduction of DGMS state-wise fatal and serious accident returns (coal Annexure I, non-coal Annexure II), ingested into safety-state.json via scripts/ingest-mines-safety.py",
+  "primarySource": {
+    "title": "Lok Sabha Unstarred Question No. 2836 — Safety of Miners",
+    "url": "https://indica.akshara.ink/sansad/ls_questions_18_en/2025/lsq%3Als18%3As5%3A2025-08-06%3AU%3A2836%3Aen",
+    "answeredOn": "2025-08-06",
+    "officialPdf": "https://sansad.in/"
+  },
+  "secondarySources": [
+    {
+      "title": "Lok Sabha Unstarred Question No. 2309 — Accidents in Mines (national all-mines 2010–2021)",
+      "url": "https://indica.akshara.ink/sansad/ls_questions_17_en/2022/lsq%3Als17%3As9%3A2022-08-01%3AU%3A2309%3Aen"
+    },
+    {
+      "title": "DGMS Statistics of Mines in India Vol. I (Coal) 2014 — Statement 5.1 national coal trend 2000–2014",
+      "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/"
+    }
+  ],
+  "yearsInStateFile": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+  "gaps": [
+    "State-wise splits before 2015 not yet ingested (available in older DGMS volumes and Lok Sabha answers).",
+    "Mine-level accident series not in this drop — only state × sector × year.",
+    "2024 flagged provisional in source."
+  ]
+}

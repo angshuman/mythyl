@@ -1,9 +1,0 @@
-[
-  { "id": "coal", "label": "Coal", "category": "coal", "color": "#6a6a6a" },
-  { "id": "iron-ore", "label": "Iron ore", "category": "metal", "color": "#c47a3a" },
-  { "id": "manganese", "label": "Manganese", "category": "metal", "color": "#9a6a4a" },
-  { "id": "bauxite", "label": "Bauxite", "category": "metal", "color": "#c9a227" },
-  { "id": "gold", "label": "Gold", "category": "metal", "color": "#d4b84a" },
-  { "id": "limestone", "label": "Limestone", "category": "industrial", "color": "#a8b0b8" },
-  { "id": "crude-oil", "label": "Crude oil", "category": "fuel", "color": "#4a6a8a" }
-]
