@@ -546,11 +546,24 @@ a {
     rgba(231, 220, 200, 0.05);
 }
 
+.piece[data-piece="mines"] {
+  background:
+    radial-gradient(900px 280px at 18% -10%, rgba(106, 106, 106, 0.12), transparent 60%),
+    rgba(231, 220, 200, 0.025);
+}
+
+.piece[data-piece="mines"]:hover {
+  background:
+    radial-gradient(900px 280px at 18% -10%, rgba(196, 122, 58, 0.16), transparent 60%),
+    rgba(231, 220, 200, 0.05);
+}
+
 .india-mark,
 .raj-mark,
 .states-mark,
 .works-mark,
-.crops-mark {
+.crops-mark,
+.mines-mark {
   position: relative;
 }
 
@@ -563,7 +576,9 @@ a {
 .works-mark-svg svg,
 .works-mark-dots,
 .crops-mark-svg svg,
-.crops-mark-dots {
+.crops-mark-dots,
+.mines-mark-svg svg,
+.mines-mark-dots {
   width: 100%;
   height: auto;
   display: block;
@@ -573,7 +588,8 @@ a {
 .raj-mark-dots,
 .states-mark-dots,
 .works-mark-dots,
-.crops-mark-dots {
+.crops-mark-dots,
+.mines-mark-dots {
   position: absolute;
   inset: 0;
   overflow: visible;
@@ -632,6 +648,17 @@ a {
   animation: draw-land 2.4s ease forwards;
 }
 
+.mines-mark-svg #fill-states path,
+.mines-mark-svg #fill-northeast path {
+  fill: rgba(196, 122, 58, 0.05);
+  stroke: rgba(106, 106, 106, 0.78);
+  stroke-width: 0.7;
+  stroke-linejoin: round;
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  animation: draw-land 2.4s ease forwards;
+}
+
 .raj-mark-svg #fill-land path {
   fill: rgba(196, 160, 106, 0.07);
   stroke: rgba(196, 160, 106, 0.82);
@@ -652,7 +679,8 @@ a {
 .raj-mark-dots circle,
 .states-mark-dots circle,
 .works-mark-dots circle,
-.crops-mark-dots circle {
+.crops-mark-dots circle,
+.mines-mark-dots circle {
   opacity: 0;
   transform-origin: center;
   animation: pop-dot 0.7s ease forwards;

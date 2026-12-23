@@ -43,5 +43,14 @@
     "title": "Crop production in India",
     "lede": "District choropleth of area, production, and yield for major cereals and cash crops across recent agricultural years.",
     "cover": "crops-mark"
+  },
+  {
+    "id": "mines",
+    "href": "/mines",
+    "kind": "Map",
+    "span": "1990–now",
+    "title": "Mines in India",
+    "lede": "Coal, metal, and industrial mines with production, employment, and DGMS fatality registers by state and nationally.",
+    "cover": "mines-mark"
   }
 ]

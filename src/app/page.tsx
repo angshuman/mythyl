@@ -6,7 +6,9 @@ import { RajMark } from "@/components/RajMark";
 import { StatesMark } from "@/components/StatesMark";
 import { WorksMark } from "@/components/WorksMark";
 import { CropsMark } from "@/components/CropsMark";
+import { MinesMark } from "@/components/MinesMark";
 import { GALLERY, type GalleryPiece } from "@/lib/gallery";
+import { MINES } from "@/lib/mines";
 import { allConflicts } from "@/lib/conflicts";
 import { allConflicts as allRaj, allIncidents as rajDays } from "@/lib/raj";
 import { AG_YEARS, CROPS, districtCount } from "@/lib/crops";
@@ -71,7 +73,15 @@ export default async function Home() {
                               { value: districtCount(), label: "districts" },
                               { value: AG_YEARS.length, label: "ag years" },
                             ]
-                          : []
+                          : piece.id === "mines"
+                            ? [
+                                { value: MINES.length, label: "sites" },
+                                {
+                                  value: MINES.filter((row) => row.status === "operating").length,
+                                  label: "operating",
+                                },
+                              ]
+                            : []
               }
             />
           ))}
@@ -97,6 +107,7 @@ function PieceCard({
         {piece.cover === "states-mark" ? <StatesMark /> : null}
         {piece.cover === "works-mark" ? <WorksMark /> : null}
         {piece.cover === "crops-mark" ? <CropsMark /> : null}
+        {piece.cover === "mines-mark" ? <MinesMark /> : null}
       </div>
       <div className="piece-copy">
         <p className="piece-kicker">
