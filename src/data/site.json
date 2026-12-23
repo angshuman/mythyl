@@ -81,6 +81,16 @@
       ]
     },
     {
+      "id": "mines",
+      "title": "Mines in India",
+      "href": "/mines",
+      "items": [
+        { "title": "Ministry of Coal", "url": "https://coal.gov.in/" },
+        { "title": "Indian Bureau of Mines", "url": "https://ibm.gov.in/" },
+        { "title": "Directorate General of Mines Safety", "url": "https://dgs.dnisc.in/" }
+      ]
+    },
+    {
       "id": "crops",
       "title": "Crop production",
       "href": "/crops",

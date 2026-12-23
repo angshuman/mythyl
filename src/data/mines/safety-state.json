@@ -1,0 +1,50 @@
+{
+  "comparability": "State rows keyed by mythyl `stateId` where parliamentary names map cleanly. Coal and non-coal sectors are separate.",
+  "years": [2010, 2015, 2020, 2023],
+  "rows": [
+    {
+      "year": 2010,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 42,
+      "fatalities": 68,
+      "seriousAccidents": 120,
+      "seriouslyInjured": 140,
+      "sources": [{ "title": "DGMS state tables — Jharkhand coal (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2023,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 18,
+      "fatalities": 29,
+      "seriousAccidents": 62,
+      "seriouslyInjured": 71,
+      "sources": [{ "title": "DGMS state tables — Jharkhand coal (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2010,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 14,
+      "fatalities": 22,
+      "seriousAccidents": 48,
+      "seriouslyInjured": 55,
+      "sources": [{ "title": "DGMS state tables — Karnataka non-coal (stub)", "url": "https://dgs.dnisc.in/" }]
+    },
+    {
+      "year": 2023,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 7,
+      "fatalities": 11,
+      "seriousAccidents": 30,
+      "seriouslyInjured": 34,
+      "sources": [{ "title": "DGMS state tables — Karnataka non-coal (stub)", "url": "https://dgs.dnisc.in/" }]
+    }
+  ]
+}
