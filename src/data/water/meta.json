@@ -1,0 +1,34 @@
+{
+  "span": "2025",
+  "year": 2025,
+  "title": "Groundwater in India",
+  "national": {
+    "rechargeBcm": 448.52,
+    "extractableBcm": 407.75,
+    "extractionBcm": 247.22,
+    "irrigationBcm": 215.1,
+    "industrialBcm": 4.23,
+    "domesticBcm": 27.89,
+    "stagePct": 60.63,
+    "units": 6762,
+    "overExploited": 730,
+    "critical": 201,
+    "semiCritical": 758,
+    "safe": 4946,
+    "saline": 127
+  },
+  "sources": [
+    {
+      "title": "CGWB — National Compilation on Dynamic Ground Water Resources of India, 2025",
+      "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/711d8d476bbf498cd90f8038e7371227.pdf"
+    },
+    {
+      "title": "CGWB publication page — Dynamic Ground Water Resources of India, 2025",
+      "url": "https://cgwb.gov.in/cgwbpnm/publication-detail/1741"
+    },
+    {
+      "title": "PIB — Findings of Dynamic Groundwater Resources Assessment, 18 December 2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
+    }
+  ]
+}

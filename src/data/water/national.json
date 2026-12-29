@@ -1,0 +1,15 @@
+{
+  "note": "National totals as published in CGWB Table 1.1. Years before 2017 follow GEC-97; from 2017 the assessment uses GEC-2015. From 2022 the exercise is annual. Earlier years are printed as whole numbers.",
+  "series": [
+    { "year": 2004, "rechargeBcm": 433, "extractableBcm": 399, "extractionBcm": 231, "stagePct": 58 },
+    { "year": 2009, "rechargeBcm": 431, "extractableBcm": 396, "extractionBcm": 243, "stagePct": 61 },
+    { "year": 2011, "rechargeBcm": 433, "extractableBcm": 398, "extractionBcm": 245, "stagePct": 62 },
+    { "year": 2013, "rechargeBcm": 447, "extractableBcm": 411, "extractionBcm": 253, "stagePct": 62 },
+    { "year": 2017, "rechargeBcm": 432, "extractableBcm": 393, "extractionBcm": 249, "stagePct": 63 },
+    { "year": 2020, "rechargeBcm": 436, "extractableBcm": 398, "extractionBcm": 245, "stagePct": 62 },
+    { "year": 2022, "rechargeBcm": 438, "extractableBcm": 398, "extractionBcm": 239, "stagePct": 60 },
+    { "year": 2023, "rechargeBcm": 449, "extractableBcm": 407, "extractionBcm": 241, "stagePct": 59 },
+    { "year": 2024, "rechargeBcm": 446.9, "extractableBcm": 406.19, "extractionBcm": 245.64, "stagePct": 60.47 },
+    { "year": 2025, "rechargeBcm": 448.52, "extractableBcm": 407.75, "extractionBcm": 247.22, "stagePct": 60.63 }
+  ]
+}

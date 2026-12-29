@@ -1,0 +1,250 @@
+.map-page[data-atlas="water"] {
+  --ink: #0b1214;
+  --small: #3d6d78;
+  --medium: #c4a15a;
+  --large: #c45c4a;
+}
+
+.map-page[data-atlas="water"] .page-nav {
+  background: #0b1214;
+}
+
+.map-page[data-atlas="water"] .map-tools-label {
+  background: #0b1214;
+}
+
+.map-page[data-atlas="water"] .map-tools-row {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.map-page[data-atlas="water"] .map-tools .map-filters {
+  flex-wrap: wrap;
+}
+
+.map-page[data-atlas="water"] .map-tools .map-filters button {
+  padding: 0.36rem 0.72rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  min-height: 2rem;
+}
+
+.map-page[data-atlas="water"] .map-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: #0b1214;
+}
+
+.map-page[data-atlas="water"] .map-shell.state-shell-open {
+  grid-template-columns: minmax(0, 1fr) min(30rem, 44%);
+}
+
+.map-page[data-atlas="water"] .map-shell .map-canvas {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.map-page[data-atlas="water"] .maplibregl-ctrl-bottom-left,
+.map-page[data-atlas="water"] .maplibregl-ctrl-logo,
+.map-page[data-atlas="water"] a.maplibregl-ctrl-logo {
+  display: none !important;
+}
+
+.map-page[data-atlas="water"] .state-panel {
+  background: #0b1214;
+}
+
+.water-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.85rem;
+  align-items: center;
+  color: var(--paper-dim);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+}
+
+.water-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+
+.water-legend i {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 2px;
+}
+
+.water-map,
+.water-map.maplibregl-map {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.water-hover {
+  position: absolute;
+  left: 0.8rem;
+  bottom: 0.8rem;
+  z-index: 2;
+  pointer-events: none;
+  max-width: 16rem;
+}
+
+.water-draft,
+.water-rank,
+.water-series {
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.water-draft li,
+.water-series li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.42rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.82rem;
+  color: var(--paper-dim);
+}
+
+.water-draft b,
+.water-series b {
+  color: var(--paper);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.water-rank li button {
+  display: grid;
+  grid-template-columns: 0.55rem minmax(0, 1fr) auto;
+  gap: 0.55rem;
+  align-items: center;
+  width: 100%;
+  padding: 0.38rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+  color: var(--paper);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.water-rank i {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 2px;
+}
+
+.water-rank b {
+  font-variant-numeric: tabular-nums;
+  color: var(--paper-dim);
+  font-weight: 500;
+}
+
+.water-note {
+  margin: 0.7rem 0 0;
+  color: var(--paper-dim);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.water-series li {
+  display: grid;
+  grid-template-columns: 3.2rem 4.2rem minmax(0, 1fr);
+}
+
+.map-page[data-atlas="water"] .years {
+  background:
+    radial-gradient(1200px 280px at 50% -40px, rgba(106, 168, 196, 0.07), transparent 70%),
+    #070806;
+}
+
+@media (max-width: 800px) {
+  .map-page[data-atlas="water"] .map-stage:has(.state-shell-open) {
+    height: auto;
+    min-height: calc(100svh - 3.1rem);
+  }
+
+  .map-page[data-atlas="water"] .map-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    min-height: 48svh;
+  }
+
+  .map-page[data-atlas="water"] .map-shell.state-shell-open {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(36svh, 40svh) auto;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .map-page[data-atlas="water"] .map-shell .map-canvas {
+    position: relative;
+    inset: auto;
+    grid-row: 1;
+    grid-column: 1;
+    min-height: 36svh;
+    height: 100%;
+  }
+
+  .map-page[data-atlas="water"] .map-shell.state-shell-open .map-canvas {
+    min-height: 36svh;
+    max-height: 40svh;
+  }
+
+  .map-page[data-atlas="water"] .map-shell.state-shell-open .state-panel {
+    position: relative;
+    grid-row: 2;
+    grid-column: 1;
+    z-index: 5;
+    align-self: stretch;
+    width: 100%;
+    height: auto;
+    min-height: 52svh;
+    max-height: none;
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+    background: #0b1214;
+    box-shadow: none;
+    padding: 1.1rem 1.1rem 1.5rem;
+    gap: 0.75rem;
+    overflow: visible;
+  }
+
+  .map-page[data-atlas="water"] .map-shell.state-shell-open .state-panel-body {
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .map-page[data-atlas="water"] .map-shell.state-shell-open .maplibregl-ctrl-bottom-right,
+  .map-page[data-atlas="water"] .map-shell.state-shell-open .maplibregl-ctrl-attrib {
+    display: none;
+  }
+
+  .map-page[data-atlas="water"] .state-panel-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #0b1214;
+    padding: 0.15rem 0 0.55rem;
+    margin: 0 0 0.15rem;
+  }
+
+  .map-page[data-atlas="water"] .water-hover {
+    display: none;
+  }
+}

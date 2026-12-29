@@ -1,0 +1,685 @@
+[
+  {
+    "id": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "geoNames": [
+      "Andhra Pradesh"
+    ],
+    "rechargeBcm": 26.34,
+    "extractableBcm": 25.02,
+    "extractionBcm": 7.88,
+    "irrigationBcm": 6.76,
+    "industrialBcm": 0.14,
+    "domesticBcm": 0.99,
+    "stagePct": 31.51,
+    "category": "safe",
+    "center": {
+      "longitude": 80.65,
+      "latitude": 16.51
+    }
+  },
+  {
+    "id": "arunachal-pradesh",
+    "name": "Arunachal Pradesh",
+    "geoNames": [
+      "Arunachal Pradesh"
+    ],
+    "rechargeBcm": 3.69,
+    "extractableBcm": 3.29,
+    "extractionBcm": 0.01,
+    "irrigationBcm": 0.01,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.01,
+    "stagePct": 0.41,
+    "category": "safe",
+    "center": {
+      "longitude": 93.62,
+      "latitude": 27.1
+    }
+  },
+  {
+    "id": "assam",
+    "name": "Assam",
+    "geoNames": [
+      "Assam"
+    ],
+    "rechargeBcm": 26.36,
+    "extractableBcm": 20.29,
+    "extractionBcm": 2.93,
+    "irrigationBcm": 2.35,
+    "industrialBcm": 0.01,
+    "domesticBcm": 0.57,
+    "stagePct": 14.45,
+    "category": "safe",
+    "center": {
+      "longitude": 92.94,
+      "latitude": 26.2
+    }
+  },
+  {
+    "id": "bihar",
+    "name": "Bihar",
+    "geoNames": [
+      "Bihar"
+    ],
+    "rechargeBcm": 34.51,
+    "extractableBcm": 31.32,
+    "extractionBcm": 14.47,
+    "irrigationBcm": 10.51,
+    "industrialBcm": 0.41,
+    "domesticBcm": 3.55,
+    "stagePct": 46.2,
+    "category": "safe",
+    "center": {
+      "longitude": 85.31,
+      "latitude": 25.61
+    }
+  },
+  {
+    "id": "chhattisgarh",
+    "name": "Chhattisgarh",
+    "geoNames": [
+      "Chhattisgarh"
+    ],
+    "rechargeBcm": 14.3,
+    "extractableBcm": 13.07,
+    "extractionBcm": 6.3,
+    "irrigationBcm": 5.35,
+    "industrialBcm": 0.15,
+    "domesticBcm": 0.79,
+    "stagePct": 48.18,
+    "category": "safe",
+    "center": {
+      "longitude": 81.87,
+      "latitude": 21.28
+    }
+  },
+  {
+    "id": "goa",
+    "name": "Goa",
+    "geoNames": [
+      "Goa"
+    ],
+    "rechargeBcm": 0.38,
+    "extractableBcm": 0.31,
+    "extractionBcm": 0.07,
+    "irrigationBcm": 0.03,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.04,
+    "stagePct": 23.3,
+    "category": "safe",
+    "center": {
+      "longitude": 73.83,
+      "latitude": 15.5
+    }
+  },
+  {
+    "id": "gujarat",
+    "name": "Gujarat",
+    "geoNames": [
+      "Gujarat"
+    ],
+    "rechargeBcm": 27.58,
+    "extractableBcm": 25.61,
+    "extractionBcm": 14.33,
+    "irrigationBcm": 13.25,
+    "industrialBcm": 0.2,
+    "domesticBcm": 0.88,
+    "stagePct": 55.95,
+    "category": "safe",
+    "center": {
+      "longitude": 72.57,
+      "latitude": 23.02
+    }
+  },
+  {
+    "id": "haryana",
+    "name": "Haryana",
+    "geoNames": [
+      "Haryana"
+    ],
+    "rechargeBcm": 10.27,
+    "extractableBcm": 9.3,
+    "extractionBcm": 12.72,
+    "irrigationBcm": 11.42,
+    "industrialBcm": 0.58,
+    "domesticBcm": 0.72,
+    "stagePct": 136.75,
+    "category": "over-exploited",
+    "center": {
+      "longitude": 76.78,
+      "latitude": 29.06
+    }
+  },
+  {
+    "id": "himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "geoNames": [
+      "Himachal Pradesh"
+    ],
+    "rechargeBcm": 1.12,
+    "extractableBcm": 1.01,
+    "extractionBcm": 0.39,
+    "irrigationBcm": 0.19,
+    "industrialBcm": 0.07,
+    "domesticBcm": 0.13,
+    "stagePct": 38.5,
+    "category": "safe",
+    "center": {
+      "longitude": 77.17,
+      "latitude": 31.1
+    }
+  },
+  {
+    "id": "jharkhand",
+    "name": "Jharkhand",
+    "geoNames": [
+      "Jharkhand"
+    ],
+    "rechargeBcm": 6.15,
+    "extractableBcm": 5.63,
+    "extractionBcm": 1.85,
+    "irrigationBcm": 0.94,
+    "industrialBcm": 0.23,
+    "domesticBcm": 0.69,
+    "stagePct": 32.89,
+    "category": "safe",
+    "center": {
+      "longitude": 85.33,
+      "latitude": 23.61
+    }
+  },
+  {
+    "id": "karnataka",
+    "name": "Karnataka",
+    "geoNames": [
+      "Karnataka"
+    ],
+    "rechargeBcm": 19.27,
+    "extractableBcm": 17.41,
+    "extractionBcm": 11.58,
+    "irrigationBcm": 10.16,
+    "industrialBcm": 0.21,
+    "domesticBcm": 1.21,
+    "stagePct": 66.49,
+    "category": "safe",
+    "center": {
+      "longitude": 77.59,
+      "latitude": 12.97
+    }
+  },
+  {
+    "id": "kerala",
+    "name": "Kerala",
+    "geoNames": [
+      "Kerala"
+    ],
+    "rechargeBcm": 5.45,
+    "extractableBcm": 4.93,
+    "extractionBcm": 2.46,
+    "irrigationBcm": 1.18,
+    "industrialBcm": 0.01,
+    "domesticBcm": 1.28,
+    "stagePct": 49.95,
+    "category": "safe",
+    "center": {
+      "longitude": 76.27,
+      "latitude": 9.93
+    }
+  },
+  {
+    "id": "madhya-pradesh",
+    "name": "Madhya Pradesh",
+    "geoNames": [
+      "Madhya Pradesh"
+    ],
+    "rechargeBcm": 36.07,
+    "extractableBcm": 34.15,
+    "extractionBcm": 20.26,
+    "irrigationBcm": 18.27,
+    "industrialBcm": 0.21,
+    "domesticBcm": 1.79,
+    "stagePct": 59.32,
+    "category": "safe",
+    "center": {
+      "longitude": 77.41,
+      "latitude": 23.26
+    }
+  },
+  {
+    "id": "maharashtra",
+    "name": "Maharashtra",
+    "geoNames": [
+      "Maharashtra"
+    ],
+    "rechargeBcm": 33.89,
+    "extractableBcm": 31.99,
+    "extractionBcm": 16.57,
+    "irrigationBcm": 15.13,
+    "industrialBcm": 0.04,
+    "domesticBcm": 1.4,
+    "stagePct": 51.79,
+    "category": "safe",
+    "center": {
+      "longitude": 72.88,
+      "latitude": 19.08
+    }
+  },
+  {
+    "id": "manipur",
+    "name": "Manipur",
+    "geoNames": [
+      "Manipur"
+    ],
+    "rechargeBcm": 0.44,
+    "extractableBcm": 0.4,
+    "extractionBcm": 0.04,
+    "irrigationBcm": 0.017,
+    "industrialBcm": 0.0008,
+    "domesticBcm": 0.02,
+    "stagePct": 9.09,
+    "category": "safe",
+    "center": {
+      "longitude": 93.94,
+      "latitude": 24.82
+    }
+  },
+  {
+    "id": "meghalaya",
+    "name": "Meghalaya",
+    "geoNames": [
+      "Meghalaya"
+    ],
+    "rechargeBcm": 1.84,
+    "extractableBcm": 1.54,
+    "extractionBcm": 0.08,
+    "irrigationBcm": 0.03,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.05,
+    "stagePct": 5.24,
+    "category": "safe",
+    "center": {
+      "longitude": 91.88,
+      "latitude": 25.57
+    }
+  },
+  {
+    "id": "mizoram",
+    "name": "Mizoram",
+    "geoNames": [
+      "Mizoram"
+    ],
+    "rechargeBcm": 0.21,
+    "extractableBcm": 0.19,
+    "extractionBcm": 0.01,
+    "irrigationBcm": 0.0,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.01,
+    "stagePct": 4.03,
+    "category": "safe",
+    "center": {
+      "longitude": 92.72,
+      "latitude": 23.73
+    }
+  },
+  {
+    "id": "nagaland",
+    "name": "Nagaland",
+    "geoNames": [
+      "Nagaland"
+    ],
+    "rechargeBcm": 0.55,
+    "extractableBcm": 0.5,
+    "extractionBcm": 0.02,
+    "irrigationBcm": 0.01,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.02,
+    "stagePct": 4.72,
+    "category": "safe",
+    "center": {
+      "longitude": 94.11,
+      "latitude": 25.67
+    }
+  },
+  {
+    "id": "orissa",
+    "name": "Odisha",
+    "geoNames": [
+      "Orissa"
+    ],
+    "rechargeBcm": 17.44,
+    "extractableBcm": 16.02,
+    "extractionBcm": 7.81,
+    "irrigationBcm": 6.32,
+    "industrialBcm": 0.21,
+    "domesticBcm": 1.28,
+    "stagePct": 48.75,
+    "category": "safe",
+    "center": {
+      "longitude": 85.82,
+      "latitude": 20.3
+    }
+  },
+  {
+    "id": "punjab",
+    "name": "Punjab",
+    "geoNames": [
+      "Punjab"
+    ],
+    "rechargeBcm": 18.6,
+    "extractableBcm": 16.8,
+    "extractionBcm": 26.27,
+    "irrigationBcm": 24.89,
+    "industrialBcm": 0.25,
+    "domesticBcm": 1.12,
+    "stagePct": 156.36,
+    "category": "over-exploited",
+    "center": {
+      "longitude": 75.86,
+      "latitude": 30.9
+    }
+  },
+  {
+    "id": "rajasthan",
+    "name": "Rajasthan",
+    "geoNames": [
+      "Rajasthan"
+    ],
+    "rechargeBcm": 12.87,
+    "extractableBcm": 11.62,
+    "extractionBcm": 17.1,
+    "irrigationBcm": 14.46,
+    "industrialBcm": 0.13,
+    "domesticBcm": 2.51,
+    "stagePct": 147.11,
+    "category": "over-exploited",
+    "center": {
+      "longitude": 75.79,
+      "latitude": 26.91
+    }
+  },
+  {
+    "id": "sikkim",
+    "name": "Sikkim",
+    "geoNames": [
+      "Sikkim"
+    ],
+    "rechargeBcm": 0.24,
+    "extractableBcm": 0.22,
+    "extractionBcm": 0.01,
+    "irrigationBcm": 0.01,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.0,
+    "stagePct": 5.87,
+    "category": "safe",
+    "center": {
+      "longitude": 88.61,
+      "latitude": 27.33
+    }
+  },
+  {
+    "id": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "geoNames": [
+      "Tamil Nadu"
+    ],
+    "rechargeBcm": 22.61,
+    "extractableBcm": 20.46,
+    "extractionBcm": 15.04,
+    "irrigationBcm": 14.15,
+    "industrialBcm": 0.25,
+    "domesticBcm": 0.64,
+    "stagePct": 73.5,
+    "category": "semi-critical",
+    "center": {
+      "longitude": 80.27,
+      "latitude": 13.08
+    }
+  },
+  {
+    "id": "telangana",
+    "name": "Telangana",
+    "geoNames": [],
+    "rechargeBcm": 21.93,
+    "extractableBcm": 19.84,
+    "extractionBcm": 9.26,
+    "irrigationBcm": 8.28,
+    "industrialBcm": 0.4,
+    "domesticBcm": 0.59,
+    "stagePct": 46.69,
+    "category": "safe",
+    "center": {
+      "longitude": 79.0,
+      "latitude": 17.9
+    }
+  },
+  {
+    "id": "tripura",
+    "name": "Tripura",
+    "geoNames": [
+      "Tripura"
+    ],
+    "rechargeBcm": 1.53,
+    "extractableBcm": 1.24,
+    "extractionBcm": 0.12,
+    "irrigationBcm": 0.04,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.09,
+    "stagePct": 10.06,
+    "category": "safe",
+    "center": {
+      "longitude": 91.29,
+      "latitude": 23.83
+    }
+  },
+  {
+    "id": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "geoNames": [
+      "Uttar Pradesh"
+    ],
+    "rechargeBcm": 73.39,
+    "extractableBcm": 66.97,
+    "extractionBcm": 46.89,
+    "irrigationBcm": 41.34,
+    "industrialBcm": 0.37,
+    "domesticBcm": 5.18,
+    "stagePct": 70.0,
+    "category": "safe",
+    "center": {
+      "longitude": 80.95,
+      "latitude": 26.85
+    }
+  },
+  {
+    "id": "uttaranchal",
+    "name": "Uttarakhand",
+    "geoNames": [
+      "Uttaranchal"
+    ],
+    "rechargeBcm": 2.13,
+    "extractableBcm": 1.95,
+    "extractionBcm": 1.05,
+    "irrigationBcm": 0.74,
+    "industrialBcm": 0.13,
+    "domesticBcm": 0.18,
+    "stagePct": 53.92,
+    "category": "safe",
+    "center": {
+      "longitude": 78.03,
+      "latitude": 30.32
+    }
+  },
+  {
+    "id": "west-bengal",
+    "name": "West Bengal",
+    "geoNames": [
+      "West Bengal"
+    ],
+    "rechargeBcm": 25.85,
+    "extractableBcm": 23.5,
+    "extractionBcm": 10.62,
+    "irrigationBcm": 8.98,
+    "industrialBcm": 0.17,
+    "domesticBcm": 1.47,
+    "stagePct": 45.19,
+    "category": "safe",
+    "center": {
+      "longitude": 88.36,
+      "latitude": 22.57
+    }
+  },
+  {
+    "id": "andaman",
+    "name": "Andaman and Nicobar",
+    "geoNames": [
+      "Andaman and Nicobar"
+    ],
+    "rechargeBcm": 0.38,
+    "extractableBcm": 0.35,
+    "extractionBcm": 0.01,
+    "irrigationBcm": 0.0,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.01,
+    "stagePct": 2.27,
+    "category": "safe",
+    "center": {
+      "longitude": 92.73,
+      "latitude": 11.67
+    }
+  },
+  {
+    "id": "chandigarh",
+    "name": "Chandigarh",
+    "geoNames": [
+      "Chandigarh"
+    ],
+    "rechargeBcm": 0.05,
+    "extractableBcm": 0.05,
+    "extractionBcm": 0.03,
+    "irrigationBcm": 0.01,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.02,
+    "stagePct": 67.0,
+    "category": "safe",
+    "center": {
+      "longitude": 76.78,
+      "latitude": 30.73
+    }
+  },
+  {
+    "id": "dnhdd",
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "geoNames": [
+      "Dadra and Nagar Haveli",
+      "Daman and Diu"
+    ],
+    "rechargeBcm": 0.13,
+    "extractableBcm": 0.12,
+    "extractionBcm": 0.05,
+    "irrigationBcm": 0.01,
+    "industrialBcm": 0.02,
+    "domesticBcm": 0.02,
+    "stagePct": 40.45,
+    "category": "safe",
+    "center": {
+      "longitude": 72.92,
+      "latitude": 20.35
+    }
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "geoNames": [
+      "Delhi"
+    ],
+    "rechargeBcm": 0.38,
+    "extractableBcm": 0.35,
+    "extractionBcm": 0.32,
+    "irrigationBcm": 0.08,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.23,
+    "stagePct": 92.1,
+    "category": "critical",
+    "center": {
+      "longitude": 77.21,
+      "latitude": 28.61
+    }
+  },
+  {
+    "id": "jammu-and-kashmir",
+    "name": "Jammu and Kashmir",
+    "geoNames": [
+      "Jammu and Kashmir"
+    ],
+    "rechargeBcm": 2.3,
+    "extractableBcm": 2.07,
+    "extractionBcm": 0.51,
+    "irrigationBcm": 0.13,
+    "industrialBcm": 0.02,
+    "domesticBcm": 0.37,
+    "stagePct": 24.73,
+    "category": "safe",
+    "center": {
+      "longitude": 74.8,
+      "latitude": 34.08
+    }
+  },
+  {
+    "id": "ladakh",
+    "name": "Ladakh",
+    "geoNames": [
+      "Ladakh"
+    ],
+    "rechargeBcm": 0.07,
+    "extractableBcm": 0.06,
+    "extractionBcm": 0.02,
+    "irrigationBcm": 0.0,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.02,
+    "stagePct": 30.93,
+    "category": "safe",
+    "center": {
+      "longitude": 77.58,
+      "latitude": 34.15
+    }
+  },
+  {
+    "id": "lakshadweep",
+    "name": "Lakshadweep",
+    "geoNames": [
+      "Lakshadweep"
+    ],
+    "rechargeBcm": 0.01,
+    "extractableBcm": 0.01,
+    "extractionBcm": 0.0,
+    "irrigationBcm": 0.0,
+    "industrialBcm": 0.0,
+    "domesticBcm": 0.0,
+    "stagePct": 57.79,
+    "category": "safe",
+    "center": {
+      "longitude": 72.64,
+      "latitude": 10.57
+    }
+  },
+  {
+    "id": "puducherry",
+    "name": "Puducherry",
+    "geoNames": [
+      "Puducherry"
+    ],
+    "rechargeBcm": 0.19,
+    "extractableBcm": 0.17,
+    "extractionBcm": 0.13,
+    "irrigationBcm": 0.07,
+    "industrialBcm": 0.01,
+    "domesticBcm": 0.05,
+    "stagePct": 75.98,
+    "category": "semi-critical",
+    "center": {
+      "longitude": 79.83,
+      "latitude": 11.94
+    }
+  }
+]

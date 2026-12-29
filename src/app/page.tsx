@@ -7,6 +7,7 @@ import { StatesMark } from "@/components/StatesMark";
 import { WorksMark } from "@/components/WorksMark";
 import { CropsMark } from "@/components/CropsMark";
 import { MinesMark } from "@/components/MinesMark";
+import { WaterMark } from "@/components/WaterMark";
 import { GALLERY, type GalleryPiece } from "@/lib/gallery";
 import { MINES } from "@/lib/mines";
 import { allConflicts } from "@/lib/conflicts";
@@ -14,6 +15,7 @@ import { allConflicts as allRaj, allIncidents as rajDays } from "@/lib/raj";
 import { AG_YEARS, CROPS, districtCount } from "@/lib/crops";
 import { STATES, EVENTS } from "@/lib/states";
 import { PROJECTS } from "@/lib/works";
+import { META as WATER, UNITS as WATER_UNITS } from "@/lib/water";
 
 export default async function Home() {
   const conflicts = allConflicts();
@@ -73,13 +75,18 @@ export default async function Home() {
                               { value: districtCount(), label: "districts" },
                               { value: AG_YEARS.length, label: "ag years" },
                             ]
-                          : piece.id === "mines"
+                        : piece.id === "mines"
+                          ? [
+                              { value: MINES.length, label: "sites" },
+                              {
+                                value: MINES.filter((row) => row.status === "operating").length,
+                                label: "operating",
+                              },
+                            ]
+                          : piece.id === "water"
                             ? [
-                                { value: MINES.length, label: "sites" },
-                                {
-                                  value: MINES.filter((row) => row.status === "operating").length,
-                                  label: "operating",
-                                },
+                                { value: WATER_UNITS.length, label: "state returns" },
+                                { value: WATER.national.overExploited, label: "units over-exploited" },
                               ]
                             : []
               }
@@ -108,6 +115,7 @@ function PieceCard({
         {piece.cover === "works-mark" ? <WorksMark /> : null}
         {piece.cover === "crops-mark" ? <CropsMark /> : null}
         {piece.cover === "mines-mark" ? <MinesMark /> : null}
+        {piece.cover === "water-mark" ? <WaterMark /> : null}
       </div>
       <div className="piece-copy">
         <p className="piece-kicker">
