@@ -11,14 +11,19 @@ OUT_NATIONAL = ROOT / "src/data/mines/safety-national.json"
 OUT_STATE = ROOT / "src/data/mines/safety-state.json"
 
 LS2836 = {
-    "title": "Lok Sabha Unstarred Question No. 2836 — Safety of Miners (Annexures I & II)",
-    "url": "https://indica.akshara.ink/sansad/ls_questions_18_en/2025/lsq%3Als18%3As5%3A2025-08-06%3AU%3A2836%3Aen",
+    "title": "Lok Sabha Unstarred Question No. 2836 — Safety of Miners (Annexures I & II), 6 August 2025",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
     "year": 2025,
 }
-LS2309 = {
-    "title": "Lok Sabha Unstarred Question No. 2309 — Accidents in Mines (Annexure-I, all mines)",
-    "url": "https://indica.akshara.ink/sansad/ls_questions_17_en/2022/lsq%3Als17%3As9%3A2022-08-01%3AU%3A2309%3Aen",
-    "year": 2022,
+LS4081 = {
+    "title": "Lok Sabha Unstarred Question No. 4081 — Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+    "year": 2026,
+}
+LS744 = {
+    "title": "Lok Sabha Unstarred Question No. 744 — Coal Mine Safety Technology, 4 February 2026",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU744_7dDEiQ.pdf",
+    "year": 2026,
 }
 DGMS_COAL_2014 = {
     "title": "DGMS — Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
@@ -26,6 +31,8 @@ DGMS_COAL_2014 = {
     "year": 2014,
 }
 
+# Join keys match mythyl STATES ids. The atlas draws one Andhra Pradesh polygon;
+# Telangana stays a separate parliamentary name and is folded at read time.
 STATE_ID = {
     "Andhra Pradesh": "andhra-pradesh",
     "Assam": "assam",
@@ -40,13 +47,13 @@ STATE_ID = {
     "Kerala": "kerala",
     "Madhya Pradesh": "madhya-pradesh",
     "Maharashtra": "maharashtra",
-    "Odisha": "odisha",
+    "Odisha": "orissa",
     "Rajasthan": "rajasthan",
     "Tamil Nadu": "tamil-nadu",
     "Telangana": "telangana",
     "Tripura": "tripura",
     "Uttar Pradesh": "uttar-pradesh",
-    "Uttaranchal": "uttarakhand",
+    "Uttaranchal": "uttaranchal",
     "West Bengal": "west-bengal",
 }
 
@@ -131,27 +138,37 @@ COAL_STATE: list[tuple] = [
     (2022, "Telangana", 5, 7, 102, 107),
     (2022, "Uttar Pradesh", 0, 0, 1, 1),
     (2022, "West Bengal", 2, 2, 9, 9),
+    # 2023–2025: later parliamentary return (LS 4081, 12 August 2026).
+    # National coal totals match LS 744 for 2023–24; 2025 in LS 744 was provisional (44/54).
     (2023, "Chhattisgarh", 2, 2, 12, 13),
     (2023, "Gujarat", 0, 0, 2, 2),
     (2023, "Jharkhand", 11, 12, 16, 18),
-    (2023, "Madhya Pradesh", 4, 4, 7, 7),
+    (2023, "Madhya Pradesh", 2, 2, 5, 5),
     (2023, "Maharashtra", 3, 3, 2, 2),
     (2023, "Odisha", 6, 8, 1, 4),
     (2023, "Tamil Nadu", 1, 1, 0, 0),
     (2023, "Telangana", 6, 6, 67, 67),
-    (2023, "Uttar Pradesh", 0, 0, 6, 10),
+    (2023, "Uttar Pradesh", 2, 2, 8, 12),
     (2023, "West Bengal", 5, 5, 4, 7),
     (2024, "Chhattisgarh", 6, 6, 10, 10),
-    (2024, "Gujarat", 1, 1, 0, 0),
-    (2024, "Jharkhand", 3, 3, 5, 6),
-    (2024, "Madhya Pradesh", 9, 11, 4, 9),
+    (2024, "Gujarat", 1, 1, 1, 1),
+    (2024, "Jharkhand", 3, 3, 6, 7),
+    (2024, "Madhya Pradesh", 7, 8, 6, 11),
     (2024, "Maharashtra", 2, 2, 4, 4),
     (2024, "Odisha", 3, 3, 2, 2),
-    (2024, "Rajasthan", 0, 0, 1, 1),
     (2024, "Tamil Nadu", 2, 2, 2, 2),
-    (2024, "Telangana", 7, 8, 89, 89),
-    (2024, "Uttar Pradesh", 1, 1, 0, 0),
+    (2024, "Telangana", 7, 8, 86, 86),
+    (2024, "Uttar Pradesh", 3, 4, 0, 0),
     (2024, "West Bengal", 4, 12, 2, 3),
+    (2025, "Chhattisgarh", 6, 7, 6, 8),
+    (2025, "Gujarat", 0, 0, 1, 1),
+    (2025, "Jharkhand", 15, 22, 12, 16),
+    (2025, "Madhya Pradesh", 4, 6, 9, 10),
+    (2025, "Maharashtra", 2, 2, 7, 7),
+    (2025, "Odisha", 4, 4, 3, 3),
+    (2025, "Telangana", 3, 3, 80, 82),
+    (2025, "Uttar Pradesh", 2, 2, 1, 1),
+    (2025, "West Bengal", 5, 5, 0, 0),
 ]
 
 NONCOAL_STATE: list[tuple] = [
@@ -288,18 +305,32 @@ NONCOAL_STATE: list[tuple] = [
     (2023, "Telangana", 2, 2, 0, 0),
     (2023, "Uttar Pradesh", 3, 3, 0, 1),
     (2024, "Andhra Pradesh", 0, 0, 4, 4),
-    (2024, "Assam", 1, 1, 1, 1),
+    (2024, "Assam", 1, 1, 2, 2),
     (2024, "Chhattisgarh", 1, 1, 3, 3),
-    (2024, "Goa", 0, 0, 1, 1),
     (2024, "Jharkhand", 3, 4, 4, 8),
     (2024, "Karnataka", 5, 6, 4, 9),
     (2024, "Madhya Pradesh", 4, 5, 4, 6),
     (2024, "Maharashtra", 2, 2, 1, 3),
-    (2024, "Odisha", 4, 4, 6, 7),
-    (2024, "Rajasthan", 7, 8, 3, 16),
+    (2024, "Odisha", 4, 4, 7, 8),
+    (2024, "Rajasthan", 7, 8, 2, 15),
     (2024, "Tamil Nadu", 2, 2, 0, 1),
     (2024, "Telangana", 1, 1, 0, 0),
     (2024, "Uttar Pradesh", 3, 6, 0, 0),
+    (2025, "Andhra Pradesh", 4, 12, 3, 9),
+    (2025, "Assam", 2, 2, 3, 4),
+    (2025, "Chhattisgarh", 1, 1, 4, 4),
+    (2025, "Gujarat", 1, 1, 1, 1),
+    (2025, "Jharkhand", 2, 3, 3, 3),
+    (2025, "Karnataka", 7, 7, 3, 9),
+    (2025, "Kerala", 2, 3, 0, 0),
+    (2025, "Madhya Pradesh", 4, 5, 4, 17),
+    (2025, "Maharashtra", 1, 2, 2, 3),
+    (2025, "Odisha", 4, 4, 2, 2),
+    (2025, "Rajasthan", 4, 4, 3, 3),
+    (2025, "Tamil Nadu", 2, 2, 0, 0),
+    (2025, "Tripura", 1, 1, 1, 1),
+    (2025, "Uttar Pradesh", 6, 13, 1, 3),
+    (2025, "West Bengal", 2, 3, 0, 0),
 ]
 
 # DGMS Statistics of Mines India Vol I Coal 2014 — Statement 5.1 (calendar year, coal mines only)
@@ -321,24 +352,10 @@ COAL_NATIONAL_2000_2014 = [
     (2014, 59, 62, 379, 391),
 ]
 
-# LS 2309 — all mines (coal + non-coal), calendar year
-ALL_MINES_NATIONAL = [
-    (2010, 97, 118, 480, 511),
-    (2011, 65, 67, 533, 556),
-    (2012, 79, 83, 536, 548),
-    (2013, 77, 82, 456, 468),
-    (2014, 59, 62, 379, 394),
-    (2015, 54, 55, 302, 316),
-    (2016, 67, 94, 268, 278),
-    (2017, 56, 61, 266, 272),
-    (2018, 49, 62, 266, 280),
-    (2019, 51, 56, 193, 204),
-    (2020, 48, 53, 118, 139),
-    (2021, 43, 51, 188, 195),
-    (2022, 25, 31, 64, 66),  # LS2309 note: upto 30.06.2022 — superseded by full-year rows below when available
-]
+def source_for_year(year: int) -> list[dict]:
+    return [LS4081] if year >= 2023 else [LS2836]
 
-# Full calendar years 2022–2023 from summing LS2836 state tables
+
 def sum_state(rows: list[tuple], year: int) -> tuple[int, int, int, int]:
     fa = ft = sa = si = 0
     for y, _st, a, b, c, d in rows:
@@ -352,46 +369,29 @@ def sum_state(rows: list[tuple], year: int) -> tuple[int, int, int, int]:
 
 def main() -> None:
     state_rows: list[dict] = []
-    src2836 = [LS2836]
     for sector, table in (("coal", COAL_STATE), ("non_coal", NONCOAL_STATE)):
         for year, state, fa, ft, sa, si in table:
-            state_rows.append(
-                {
-                    "year": year,
-                    "state": state,
-                    "stateId": STATE_ID.get(state),
-                    "sector": sector,
-                    "fatalAccidents": fa,
-                    "fatalities": ft,
-                    "seriousAccidents": sa,
-                    "seriouslyInjured": si,
-                    "sources": src2836,
-                }
-            )
+            row = {
+                "year": year,
+                "state": state,
+                "stateId": STATE_ID.get(state),
+                "sector": sector,
+                "fatalAccidents": fa,
+                "fatalities": ft,
+                "seriousAccidents": sa,
+                "seriouslyInjured": si,
+                "sources": source_for_year(year),
+            }
+            state_rows.append(row)
 
     years = sorted({r["year"] for r in state_rows})
     state_file = {
-        "comparability": "Calendar-year returns compiled by DGMS for mines under the Mines Act, 1952, as reproduced in Lok Sabha Unstarred Question 2836 (6 August 2025). Coal and non-coal are separate annexures; state names follow the parliamentary tables. Serious-accident counts include cases defined in the Coal Mines Regulations / Metalliferous Mines Regulations; they are not comparable with media 'disaster' tallies. 2024 rows are marked provisional in the source.",
+        "comparability": "Calendar-year DGMS returns for mines under the Mines Act, 1952. State coal and non-coal rows for 2015–2022 follow Lok Sabha Unstarred Question 2836 (6 August 2025), where 2024 was still marked provisional. Rows for 2023–2025 follow the later Lok Sabha Unstarred Question 4081 (12 August 2026), which revised some 2023–24 state splits while keeping the national coal fatality totals. Coal and non-coal are separate annexures. Odisha is stored as orissa and Uttaranchal as uttaranchal to join the atlas polygons. Telangana stays a parliamentary state name; the map folds it into Andhra Pradesh. Serious-accident counts follow the Coal Mines Regulations / Metalliferous Mines Regulations and are not media disaster tallies. Named pit accidents on the atlas are a separate register and are not added to these returns.",
         "years": years,
         "rows": state_rows,
     }
 
     national_rows: list[dict] = []
-    for year, fa, ft, sa, si in ALL_MINES_NATIONAL:
-        if year == 2022:
-            continue  # partial year in LS2309; use summed 2022 below
-        national_rows.append(
-            {
-                "year": year,
-                "scope": "all_mines",
-                "fatalAccidents": fa,
-                "fatalities": ft,
-                "seriousAccidents": sa,
-                "seriouslyInjured": si,
-                "sources": [LS2309],
-            }
-        )
-
     for year, fa, ft, sa, si in COAL_NATIONAL_2000_2014:
         national_rows.append(
             {
@@ -405,9 +405,32 @@ def main() -> None:
             }
         )
 
-    for year in (2022, 2023, 2024):
+    for year in years:
         coal = sum_state(COAL_STATE, year)
         non = sum_state(NONCOAL_STATE, year)
+        src = source_for_year(year)
+        national_rows.append(
+            {
+                "year": year,
+                "scope": "coal_mines",
+                "fatalAccidents": coal[0],
+                "fatalities": coal[1],
+                "seriousAccidents": coal[2],
+                "seriouslyInjured": coal[3],
+                "sources": src,
+            }
+        )
+        national_rows.append(
+            {
+                "year": year,
+                "scope": "non_coal",
+                "fatalAccidents": non[0],
+                "fatalities": non[1],
+                "seriousAccidents": non[2],
+                "seriouslyInjured": non[3],
+                "sources": src,
+            }
+        )
         national_rows.append(
             {
                 "year": year,
@@ -416,15 +439,14 @@ def main() -> None:
                 "fatalities": coal[1] + non[1],
                 "seriousAccidents": coal[2] + non[2],
                 "seriouslyInjured": coal[3] + non[3],
-                "provisional": year == 2024,
-                "sources": [LS2836],
+                "sources": src,
             }
         )
 
     national_rows.sort(key=lambda r: (r["year"], r["scope"]))
 
     national_file = {
-        "comparability": "National 'all_mines' rows for 2010–2021 follow Lok Sabha Question 2309 (calendar year, coal and non-coal combined). Coal-only national trend for 2000–2014 is Statement 5.1 in DGMS Statistics of Mines in India, Vol. I (Coal), 2014 — not additive with non-coal. Years 2022–2024 on 'all_mines' are sums of the LS2836 state coal and non-coal annexures (2024 provisional). Serious-injury denominators differ between sources; do not merge series without reading the footnotes on each row's source.",
+        "comparability": "Coal-mine national trend for 2000–2014 is Statement 5.1 in DGMS Statistics of Mines in India, Vol. I (Coal), 2014. From 2015, coal, non-coal, and all-mines national rows are sums of the parliamentary state annexures for that year (LS 2836 through 2022; LS 4081 for 2023–2025). Lok Sabha answers titled 'accidents in mines' (for example LS 2309 and LS 3000) print national totals that match the coal series, not coal plus non-coal; those tables are not used as an all-mines series. Do not splice Statement 5.1 coal killed counts onto a later all-mines sum. Serious-injury definitions differ across coal and non-coal regulations.",
         "rows": national_rows,
     }
 

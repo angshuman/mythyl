@@ -85,9 +85,12 @@
       "title": "Mines in India",
       "href": "/mines",
       "items": [
+        { "title": "Lok Sabha Unstarred Question No. 2836 — Safety of Miners, 6 August 2025", "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps" },
+        { "title": "Lok Sabha Unstarred Question No. 4081 — Mine accidents and loss of lives, 12 August 2026", "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf" },
+        { "title": "DGMS — Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1", "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/" },
         { "title": "Ministry of Coal", "url": "https://coal.gov.in/" },
         { "title": "Indian Bureau of Mines", "url": "https://ibm.gov.in/" },
-        { "title": "Directorate General of Mines Safety", "url": "https://dgs.dnisc.in/" }
+        { "title": "Directorate General of Mines Safety", "url": "https://www.dgms.gov.in/" }
       ]
     },
     {

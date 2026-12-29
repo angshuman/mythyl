@@ -1,52 +1,725 @@
 {
-  "comparability": "Illustrative DGMS national fatality totals until annual tables are compiled for the atlas.",
+  "comparability": "Coal-mine national trend for 2000\u20132014 is Statement 5.1 in DGMS Statistics of Mines in India, Vol. I (Coal), 2014. From 2015, coal, non-coal, and all-mines national rows are sums of the parliamentary state annexures for that year (LS 2836 through 2022; LS 4081 for 2023\u20132025). Lok Sabha answers titled 'accidents in mines' (for example LS 2309 and LS 3000) print national totals that match the coal series, not coal plus non-coal; those tables are not used as an all-mines series. Do not splice Statement 5.1 coal killed counts onto a later all-mines sum. Serious-injury definitions differ across coal and non-coal regulations.",
   "rows": [
     {
+      "year": 2000,
+      "scope": "coal_mines",
+      "fatalAccidents": 117,
+      "fatalities": 144,
+      "seriousAccidents": 661,
+      "seriouslyInjured": 679,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "scope": "coal_mines",
+      "fatalAccidents": 105,
+      "fatalities": 141,
+      "seriousAccidents": 667,
+      "seriouslyInjured": 706,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "scope": "coal_mines",
+      "fatalAccidents": 81,
+      "fatalities": 97,
+      "seriousAccidents": 629,
+      "seriouslyInjured": 650,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "scope": "coal_mines",
+      "fatalAccidents": 83,
+      "fatalities": 113,
+      "seriousAccidents": 563,
+      "seriouslyInjured": 578,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "scope": "coal_mines",
+      "fatalAccidents": 87,
+      "fatalities": 96,
+      "seriousAccidents": 962,
+      "seriouslyInjured": 977,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "scope": "coal_mines",
+      "fatalAccidents": 96,
+      "fatalities": 117,
+      "seriousAccidents": 1106,
+      "seriouslyInjured": 1119,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "scope": "coal_mines",
+      "fatalAccidents": 78,
+      "fatalities": 137,
+      "seriousAccidents": 861,
+      "seriouslyInjured": 876,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "scope": "coal_mines",
+      "fatalAccidents": 76,
+      "fatalities": 78,
+      "seriousAccidents": 923,
+      "seriouslyInjured": 940,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "scope": "coal_mines",
+      "fatalAccidents": 80,
+      "fatalities": 93,
+      "seriousAccidents": 686,
+      "seriouslyInjured": 693,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "scope": "coal_mines",
+      "fatalAccidents": 83,
+      "fatalities": 93,
+      "seriousAccidents": 636,
+      "seriouslyInjured": 646,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
       "year": 2010,
+      "scope": "coal_mines",
+      "fatalAccidents": 97,
+      "fatalities": 118,
+      "seriousAccidents": 480,
+      "seriouslyInjured": 488,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "scope": "coal_mines",
+      "fatalAccidents": 65,
+      "fatalities": 67,
+      "seriousAccidents": 533,
+      "seriouslyInjured": 546,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "scope": "coal_mines",
+      "fatalAccidents": 79,
+      "fatalities": 83,
+      "seriousAccidents": 536,
+      "seriouslyInjured": 542,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "scope": "coal_mines",
+      "fatalAccidents": 77,
+      "fatalities": 82,
+      "seriousAccidents": 456,
+      "seriouslyInjured": 457,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "scope": "coal_mines",
+      "fatalAccidents": 59,
+      "fatalities": 62,
+      "seriousAccidents": 379,
+      "seriouslyInjured": 391,
+      "sources": [
+        {
+          "title": "DGMS \u2014 Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1 (coal mines national trend)",
+          "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "year": 2015,
       "scope": "all_mines",
-      "fatalAccidents": 140,
-      "fatalities": 180,
-      "seriousAccidents": 520,
-      "seriouslyInjured": 610,
-      "sources": [{ "title": "DGMS annual statistics (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 99,
+      "fatalities": 103,
+      "seriousAccidents": 337,
+      "seriouslyInjured": 367,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "scope": "coal_mines",
+      "fatalAccidents": 54,
+      "fatalities": 55,
+      "seriousAccidents": 302,
+      "seriouslyInjured": 316,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "scope": "non_coal",
+      "fatalAccidents": 45,
+      "fatalities": 48,
+      "seriousAccidents": 35,
+      "seriouslyInjured": 51,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "scope": "all_mines",
+      "fatalAccidents": 106,
+      "fatalities": 144,
+      "seriousAccidents": 306,
+      "seriouslyInjured": 327,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "scope": "coal_mines",
+      "fatalAccidents": 67,
+      "fatalities": 94,
+      "seriousAccidents": 269,
+      "seriouslyInjured": 279,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "scope": "non_coal",
+      "fatalAccidents": 39,
+      "fatalities": 50,
+      "seriousAccidents": 37,
+      "seriouslyInjured": 48,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "scope": "all_mines",
+      "fatalAccidents": 98,
+      "fatalities": 124,
+      "seriousAccidents": 288,
+      "seriouslyInjured": 311,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "scope": "coal_mines",
+      "fatalAccidents": 56,
+      "fatalities": 61,
+      "seriousAccidents": 266,
+      "seriouslyInjured": 272,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "scope": "non_coal",
+      "fatalAccidents": 42,
+      "fatalities": 63,
+      "seriousAccidents": 22,
+      "seriouslyInjured": 39,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "scope": "all_mines",
+      "fatalAccidents": 94,
+      "fatalities": 113,
+      "seriousAccidents": 291,
+      "seriouslyInjured": 317,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "scope": "coal_mines",
+      "fatalAccidents": 49,
+      "fatalities": 62,
+      "seriousAccidents": 265,
+      "seriouslyInjured": 279,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "scope": "non_coal",
+      "fatalAccidents": 45,
+      "fatalities": 51,
+      "seriousAccidents": 26,
+      "seriouslyInjured": 38,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "scope": "all_mines",
+      "fatalAccidents": 96,
+      "fatalities": 110,
+      "seriousAccidents": 251,
+      "seriouslyInjured": 274,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "scope": "coal_mines",
+      "fatalAccidents": 51,
+      "fatalities": 56,
+      "seriousAccidents": 193,
+      "seriouslyInjured": 204,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "scope": "non_coal",
+      "fatalAccidents": 45,
+      "fatalities": 54,
+      "seriousAccidents": 58,
+      "seriouslyInjured": 70,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
     },
     {
       "year": 2020,
       "scope": "all_mines",
-      "fatalAccidents": 82,
-      "fatalities": 95,
-      "seriousAccidents": 310,
-      "seriouslyInjured": 360,
-      "sources": [{ "title": "DGMS annual statistics (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 88,
+      "fatalities": 103,
+      "seriousAccidents": 141,
+      "seriouslyInjured": 171,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "scope": "coal_mines",
+      "fatalAccidents": 48,
+      "fatalities": 53,
+      "seriousAccidents": 117,
+      "seriouslyInjured": 138,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "scope": "non_coal",
+      "fatalAccidents": 40,
+      "fatalities": 50,
+      "seriousAccidents": 24,
+      "seriouslyInjured": 33,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "scope": "all_mines",
+      "fatalAccidents": 76,
+      "fatalities": 101,
+      "seriousAccidents": 231,
+      "seriouslyInjured": 245,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "scope": "coal_mines",
+      "fatalAccidents": 43,
+      "fatalities": 51,
+      "seriousAccidents": 186,
+      "seriouslyInjured": 193,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "scope": "non_coal",
+      "fatalAccidents": 33,
+      "fatalities": 50,
+      "seriousAccidents": 45,
+      "seriouslyInjured": 52,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "scope": "all_mines",
+      "fatalAccidents": 64,
+      "fatalities": 82,
+      "seriousAccidents": 229,
+      "seriouslyInjured": 255,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "scope": "coal_mines",
+      "fatalAccidents": 24,
+      "fatalities": 28,
+      "seriousAccidents": 181,
+      "seriouslyInjured": 190,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "scope": "non_coal",
+      "fatalAccidents": 40,
+      "fatalities": 54,
+      "seriousAccidents": 48,
+      "seriouslyInjured": 65,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
     },
     {
       "year": 2023,
       "scope": "all_mines",
-      "fatalAccidents": 62,
-      "fatalities": 72,
-      "seriousAccidents": 280,
-      "seriouslyInjured": 320,
-      "provisional": true,
-      "sources": [{ "title": "DGMS annual statistics (stub)", "url": "https://dgs.dnisc.in/" }]
-    },
-    {
-      "year": 2010,
-      "scope": "coal_mines",
-      "fatalAccidents": 98,
-      "fatalities": 128,
-      "seriousAccidents": 360,
-      "seriouslyInjured": 420,
-      "sources": [{ "title": "DGMS coal sector (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 66,
+      "fatalities": 74,
+      "seriousAccidents": 152,
+      "seriouslyInjured": 173,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
     },
     {
       "year": 2023,
       "scope": "coal_mines",
-      "fatalAccidents": 44,
-      "fatalities": 52,
-      "seriousAccidents": 190,
-      "seriouslyInjured": 210,
-      "provisional": true,
-      "sources": [{ "title": "DGMS coal sector (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 38,
+      "fatalities": 41,
+      "seriousAccidents": 117,
+      "seriouslyInjured": 130,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "scope": "non_coal",
+      "fatalAccidents": 28,
+      "fatalities": 33,
+      "seriousAccidents": 35,
+      "seriouslyInjured": 43,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "scope": "all_mines",
+      "fatalAccidents": 71,
+      "fatalities": 89,
+      "seriousAccidents": 150,
+      "seriouslyInjured": 185,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "scope": "coal_mines",
+      "fatalAccidents": 38,
+      "fatalities": 49,
+      "seriousAccidents": 119,
+      "seriouslyInjured": 126,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "scope": "non_coal",
+      "fatalAccidents": 33,
+      "fatalities": 40,
+      "seriousAccidents": 31,
+      "seriouslyInjured": 59,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "scope": "all_mines",
+      "fatalAccidents": 84,
+      "fatalities": 114,
+      "seriousAccidents": 149,
+      "seriouslyInjured": 187,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "scope": "coal_mines",
+      "fatalAccidents": 41,
+      "fatalities": 51,
+      "seriousAccidents": 119,
+      "seriouslyInjured": 128,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "scope": "non_coal",
+      "fatalAccidents": 43,
+      "fatalities": 63,
+      "seriousAccidents": 30,
+      "seriouslyInjured": 59,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
     }
   ]
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MinesEssays } from "@/components/MinesEssays";
 import { MinesMapLoader } from "@/components/MinesMapLoader";
 import { ViewSwitch } from "@/components/ViewSwitch";
 import "../states/states.css";
@@ -20,6 +21,7 @@ export default function MinesPage() {
         <ViewSwitch />
       </div>
       <MinesMapLoader />
+      <MinesEssays />
     </main>
   );
 }

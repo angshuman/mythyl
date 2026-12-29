@@ -1,7 +1,7 @@
 {
-  "span": "1936–2026 (named mines; DGMS safety 2015–2024)",
-  "attribution": "Named coal, metal and industrial mines with sourced pit-level accidents where DGMS or the press name a site. State fatality series remain DGMS/Lok Sabha returns; they are not merged with the accident register.",
-  "comparability": "Production and employment come from mine `series` when present. Fatality series follow DGMS annual statistics unless a mine has named accidents; coal and non-coal sectors are not merged. Death counts are the figure in the cited source, never averaged across reports.",
+  "span": "1936–2026 (named mines; DGMS safety 2000–2025)",
+  "attribution": "Named coal, metal and industrial mines with sourced pit-level accidents where DGMS or the press name a site. State and national fatality series are DGMS calendar-year returns reproduced in Lok Sabha annexures and, for coal 2000–2014, DGMS Statement 5.1. They are not merged with the named-accident register.",
+  "comparability": "Production and employment come from mine series when present. Fatality series follow DGMS: coal Statement 5.1 for 2000–2014; parliamentary state coal and non-coal annexures from 2015. Coal and non-coal sectors are not merged except as an explicit all-mines sum from 2015. Death counts are the figure in the cited source, never averaged across reports. Named pit accidents are a separate register.",
   "minerals": [
     { "id": "coal", "label": "Coal" },
     { "id": "iron_ore", "label": "Iron ore" },
@@ -16,19 +16,24 @@
   ],
   "sources": [
     {
+      "title": "Lok Sabha Unstarred Question No. 2836 — Safety of Miners, 6 August 2025",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+      "year": 2025
+    },
+    {
+      "title": "Lok Sabha Unstarred Question No. 4081 — Mine accidents and loss of lives, 12 August 2026",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+      "year": 2026
+    },
+    {
+      "title": "DGMS — Statistics of Mines in India, Vol. I (Coal), 2014, Statement 5.1",
+      "url": "https://mangalamcoal.com/regulations/circulars/statistics-of-mines-in-india-volume-i-coal-2014/",
+      "year": 2014
+    },
+    {
       "title": "Ministry of Coal — Annual Report",
       "url": "https://coal.gov.in/",
       "year": 2024
-    },
-    {
-      "title": "Indian Bureau of Mines — Mineral production",
-      "url": "https://ibm.gov.in/",
-      "year": 2024
-    },
-    {
-      "title": "DGMS — accident statistics",
-      "url": "https://dgs.dnisc.in/",
-      "year": 2023
     },
     {
       "title": "The Hindu — India’s deadliest coal mine disasters: major tragedies since 1936",
