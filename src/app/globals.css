@@ -558,12 +558,25 @@ a {
     rgba(231, 220, 200, 0.05);
 }
 
+.piece[data-piece="water"] {
+  background:
+    radial-gradient(900px 280px at 18% -10%, rgba(106, 168, 196, 0.1), transparent 60%),
+    rgba(231, 220, 200, 0.025);
+}
+
+.piece[data-piece="water"]:hover {
+  background:
+    radial-gradient(900px 280px at 18% -10%, rgba(106, 168, 196, 0.18), transparent 60%),
+    rgba(231, 220, 200, 0.05);
+}
+
 .india-mark,
 .raj-mark,
 .states-mark,
 .works-mark,
 .crops-mark,
-.mines-mark {
+.mines-mark,
+.water-mark {
   position: relative;
 }
 
@@ -578,7 +591,9 @@ a {
 .crops-mark-svg svg,
 .crops-mark-dots,
 .mines-mark-svg svg,
-.mines-mark-dots {
+.mines-mark-dots,
+.water-mark-svg svg,
+.water-mark-dots {
   width: 100%;
   height: auto;
   display: block;
@@ -589,7 +604,8 @@ a {
 .states-mark-dots,
 .works-mark-dots,
 .crops-mark-dots,
-.mines-mark-dots {
+.mines-mark-dots,
+.water-mark-dots {
   position: absolute;
   inset: 0;
   overflow: visible;
@@ -659,6 +675,17 @@ a {
   animation: draw-land 2.4s ease forwards;
 }
 
+.water-mark-svg #fill-states path,
+.water-mark-svg #fill-northeast path {
+  fill: rgba(106, 168, 196, 0.08);
+  stroke: rgba(168, 206, 214, 0.88);
+  stroke-width: 0.7;
+  stroke-linejoin: round;
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  animation: draw-land 2.4s ease forwards;
+}
+
 .raj-mark-svg #fill-land path {
   fill: rgba(196, 160, 106, 0.07);
   stroke: rgba(196, 160, 106, 0.82);
@@ -680,7 +707,8 @@ a {
 .states-mark-dots circle,
 .works-mark-dots circle,
 .crops-mark-dots circle,
-.mines-mark-dots circle {
+.mines-mark-dots circle,
+.water-mark-dots circle {
   opacity: 0;
   transform-origin: center;
   animation: pop-dot 0.7s ease forwards;
@@ -834,11 +862,13 @@ a {
   .states-mark-svg path,
   .works-mark-svg path,
   .crops-mark-svg path,
+  .water-mark-svg path,
   .raj-mark-svg path,
   .india-mark-dots circle,
   .states-mark-dots circle,
   .works-mark-dots circle,
   .crops-mark-dots circle,
+  .water-mark-dots circle,
   .raj-mark-dots circle {
     animation: none !important;
     stroke-dashoffset: 0;

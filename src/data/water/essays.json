@@ -1,0 +1,42 @@
+[
+  {
+    "id": "stage",
+    "kicker": "Stage",
+    "title": "Extraction over what can be taken",
+    "color": "#6aa8c4",
+    "paragraphs": [
+      "The map colours each state by the stage of groundwater extraction in the 2025 assessment: annual extraction for irrigation, industry, and domestic use, divided by the annual extractable resource. The national stage is 60.63 percent. Recharge was 448.52 bcm, the extractable resource 407.75 bcm, and extraction 247.22 bcm.",
+      "A state average is not a block category. CGWB classifies 6,762 assessment units. Of those, 730 are over-exploited, 201 critical, 758 semi-critical, 4,946 safe, and 127 saline. The thresholds used here for the state average are the same quantity bands: safe at or below 70 percent, semi-critical above 70 and up to 90, critical above 90 and up to 100, over-exploited above 100."
+    ]
+  },
+  {
+    "id": "northwest",
+    "kicker": "Overdraft",
+    "title": "Three states take more than they recharge",
+    "color": "#c45c4a",
+    "paragraphs": [
+      "Punjab’s stage is 156.36 percent: extraction 26.27 bcm against an extractable resource of 16.80 bcm. Rajasthan is 147.11 percent, extraction 17.10 bcm against 11.62 bcm. Haryana is 136.75 percent, extraction 12.72 bcm against 9.30 bcm. Delhi is the only state or union territory in the critical band, at 92.10 percent.",
+      "The report places over-exploited units in the northwest, where withdrawals have run ahead of an otherwise abundant alluvial recharge; in arid parts of Rajasthan and Gujarat, where recharge itself is limited; and in parts of the crystalline south. Punjab’s 2025 stage is slightly lower than the 156.87 percent published for 2024. The map does not splice those two years onto one series."
+    ]
+  },
+  {
+    "id": "irrigation",
+    "kicker": "Irrigation",
+    "title": "Most of the draft is for crops",
+    "color": "#c9a227",
+    "paragraphs": [
+      "Of the 247.22 bcm extracted in 2025, irrigation took 215.10 bcm, or 87 percent. Domestic use took 27.89 bcm and industry 4.23 bcm. In Punjab, irrigation extraction was 24.89 bcm of 26.27 bcm. The crop atlas shows what those fields produced. This map shows the aquifer those fields drew on.",
+      "The lowest stages are in the humid northeast and the islands. Arunachal Pradesh is 0.41 percent, Andaman and Nicobar 2.27 percent, and Mizoram 4.03 percent. Uttar Pradesh extracts the largest volume, 46.89 bcm, at a stage of 70.00 percent."
+    ]
+  },
+  {
+    "id": "join",
+    "kicker": "Join",
+    "title": "The polygons are older than the returns",
+    "color": "#8a9a7a",
+    "paragraphs": [
+      "CGWB publishes Andhra Pradesh and Telangana as separate rows. The atlas outline still draws one Andhra Pradesh polygon, so that fill uses the Andhra Pradesh stage of 31.51 percent. Telangana’s 46.69 percent is shown on the same card and is not averaged into the fill.",
+      "Dadra and Nagar Haveli and Daman and Diu are one CGWB return, at 40.45 percent, and two atlas polygons. Both polygons carry that combined figure. Odisha is the CGWB name; the outline is labelled Orissa."
+    ]
+  }
+]

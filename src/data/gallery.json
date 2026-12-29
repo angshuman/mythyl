@@ -52,5 +52,14 @@
     "title": "Mines in India",
     "lede": "Named coal, metal, and industrial mines, with DGMS coal and non-coal fatality returns by state and nationally.",
     "cover": "mines-mark"
+  },
+  {
+    "id": "water",
+    "href": "/water",
+    "kind": "Map",
+    "span": "2025",
+    "title": "Groundwater in India",
+    "lede": "State stage of groundwater extraction from the Central Ground Water Board 2025 assessment, read against recharge, the extractable resource, and irrigation draft.",
+    "cover": "water-mark"
   }
 ]

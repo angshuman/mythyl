@@ -1,0 +1,21 @@
+{
+  "title": "CGWB National Compilation on Dynamic Ground Water Resources of India, 2025",
+  "fetched": [
+    "https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/711d8d476bbf498cd90f8038e7371227.pdf",
+    "https://cgwb.gov.in/cgwbpnm/publication-detail/1741",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
+  ],
+  "used": [
+    "At a glance: recharge 448.52 bcm, extractable 407.75 bcm, extraction 247.22 bcm, stage 60.63%",
+    "Annexure I state-wise recharge, extractable resource, irrigation, industrial, domestic, total extraction, and stage",
+    "Table 1.1 national series 2004–2025",
+    "Assessment-unit counts: 6762 total, 730 over-exploited, 201 critical, 758 semi-critical, 4946 safe, 127 saline",
+    "Section 6.2: irrigation 215.10 bcm (87%), domestic 27.89 bcm (11%), industrial 4.23 bcm (2%)",
+    "Section 2.1.1.11.1 category thresholds"
+  ],
+  "notUsed": [
+    "A prefatory paragraph in the same PDF prints 448.68 bcm, 407.88 bcm, 247.18 bcm and 60.6%. The atlas uses the At a glance table, Annexure I grand total, and the PIB annexure, which agree.",
+    "Figure 27 irrigation shares are chart approximations and are not stored.",
+    "District annexures are not mapped; the atlas is a state return."
+  ]
+}

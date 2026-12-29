@@ -6,7 +6,8 @@ export type GalleryCover =
   | "states-mark"
   | "works-mark"
   | "crops-mark"
-  | "mines-mark";
+  | "mines-mark"
+  | "water-mark";
 
 export type GalleryPiece = {
   id: string;
