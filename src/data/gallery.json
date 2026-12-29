@@ -48,9 +48,9 @@
     "id": "mines",
     "href": "/mines",
     "kind": "Map",
-    "span": "1990–now",
+    "span": "1936–now",
     "title": "Mines in India",
-    "lede": "Coal, metal, and industrial mines with production, employment, and DGMS fatality registers by state and nationally.",
+    "lede": "Named coal, metal, and industrial mines, with DGMS coal and non-coal fatality returns by state and nationally.",
     "cover": "mines-mark"
   }
 ]

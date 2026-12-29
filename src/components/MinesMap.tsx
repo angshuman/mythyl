@@ -28,8 +28,10 @@ import {
   accidentEvents,
   atlasStats,
   atYear,
+  compareFatalitySeries,
   deathTimelinePoints,
   employmentPoints,
+  fatalitySources,
   formatDeaths,
   formatOutput,
   formatThousands,
@@ -42,7 +44,9 @@ import {
   mineralLabel,
   mineAccidents,
   outputUnit,
+  primaryFatalitySeries,
   productionPoints,
+  sectorFromMinerals,
   type MineAccidentEvent,
   type MineMineralCategory,
   type MineRecord,
@@ -175,9 +179,18 @@ export function MinesMap() {
     });
   }, [enabledGroups, enabledMinerals, selectedState]);
 
+  const activeMinerals = MINERAL_DEFS.filter(
+    (row) => enabledMinerals[row.id] && enabledGroups[row.group],
+  ).map((row) => row.id);
+  const fatalitySector = selectedMine
+    ? selectedMine.mineral === "coal"
+      ? "coal"
+      : "non_coal"
+    : sectorFromMinerals(activeMinerals);
+
   const year =
     latest(productionPoints(selectedMine))?.year ??
-    latest(deathTimelinePoints(selectedMine, selectedState?.id ?? null, visible))?.year ??
+    latest(deathTimelinePoints(selectedMine, selectedState?.id ?? null, visible, fatalitySector))?.year ??
     CHART_MAX;
 
   const visibleAccidents = useMemo(() => accidentEvents(visible), [visible]);
@@ -459,6 +472,9 @@ export function MinesMap() {
         boolean
       >,
     );
+    setEnabledGroups(
+      Object.fromEntries(MINERAL_GROUPS.map((row) => [row.id, true])) as Record<MineralGroup, boolean>,
+    );
   }
 
   const mineFocus = selectedMine ?? hovered;
@@ -466,29 +482,33 @@ export function MinesMap() {
   const stateId = selectedState?.id ?? null;
   const prodPoints = productionPoints(selectedMine);
   const empPoints = employmentPoints(selectedMine);
-  const deathPoints = deathTimelinePoints(selectedMine, stateId, visible);
+  const deathPoints = selectedMine
+    ? deathTimelinePoints(selectedMine, stateId, visible, fatalitySector)
+    : primaryFatalitySeries(null, stateId, fatalitySector);
+  const compareDeaths = selectedMine ? [] : compareFatalitySeries(null, stateId, fatalitySector);
   const mineOutput = selectedMine ? latestOutput(selectedMine) : null;
   const mineJobs = selectedMine ? latestEmployment(selectedMine) : null;
   const deathNow = atYear(deathPoints, year) ?? latest(deathPoints);
-  const dgmsState = Boolean(stateId && SAFETY_STATE.rows.some((row) => row.stateId === stateId));
+  const compareNow = atYear(compareDeaths, year) ?? latest(compareDeaths);
+  const dgmsState = Boolean(
+    stateId && SAFETY_STATE.rows.some((row) => row.stateId === stateId || (stateId === "andhra-pradesh" && row.stateId === "telangana")),
+  );
+  const sectorLabel =
+    fatalitySector === "coal" ? "coal" : fatalitySector === "non_coal" ? "non-coal" : "coal";
   const deathScope = selectedMine?.accidents?.length
     ? "named pit accidents"
     : dgmsState
-      ? "state fatalities (DGMS)"
+      ? `${sectorLabel} fatalities (DGMS)`
       : stateId
         ? "named pit accidents"
-        : "India fatalities (DGMS)";
+        : `${sectorLabel} fatalities (DGMS)`;
+  const compareLabel = fatalitySector === "all" && !selectedMine ? "non-coal fatalities (DGMS)" : undefined;
+  const safetySources = fatalitySources(selectedMine, stateId, fatalitySector);
   const prodUnit = outputUnit(selectedMine);
   const chartHeight = compactUi ? 72 : 96;
-  const panelSources = selectedMine?.sources ?? META.sources;
-  const deathFrom =
-    deathPoints.length && (selectedMine?.accidents?.length || (stateId && !dgmsState))
-      ? Math.min(deathPoints[0].year, CHART_MIN)
-      : CHART_MIN;
-  const deathTo =
-    deathPoints.length && (selectedMine?.accidents?.length || (stateId && !dgmsState))
-      ? Math.max(deathPoints[deathPoints.length - 1].year, CHART_MAX)
-      : CHART_MAX;
+  const deathFrom = deathPoints.length ? deathPoints[0].year : CHART_MIN;
+  const deathTo = deathPoints.length ? deathPoints[deathPoints.length - 1].year : CHART_MAX;
+  const panelSources = selectedMine?.sources ?? [...META.sources, ...safetySources.filter((source) => !META.sources.some((row) => row.url === source.url))];
 
   function openMine(mine: MineRecord) {
     setSelectedMine(mine);
@@ -531,15 +551,18 @@ export function MinesMap() {
                   key={row.id}
                   type="button"
                   className={!groupsAllOn && enabledGroups[row.id] ? "on" : ""}
-                  onClick={() =>
-                    setEnabledGroups((current) => ({
-                      ...Object.fromEntries(MINERAL_GROUPS.map((item) => [item.id, false])) as Record<
-                        MineralGroup,
+                  onClick={() => {
+                    setEnabledGroups({
+                      ...Object.fromEntries(MINERAL_GROUPS.map((item) => [item.id, false])),
+                      [row.id]: true,
+                    } as Record<MineralGroup, boolean>);
+                    setEnabledMinerals(
+                      Object.fromEntries(MINERAL_DEFS.map((item) => [item.id, true])) as Record<
+                        MineMineralCategory,
                         boolean
                       >,
-                      [row.id]: true,
-                    }))
-                  }
+                    );
+                  }}
                 >
                   <i className="swatch" style={{ background: row.color }} />
                   {row.label}
@@ -597,7 +620,7 @@ export function MinesMap() {
                 <div className="map-strip-head">
                   <div>
                     <p className="map-kicker">
-                      {mineralLabel(selectedMine.mineral)} · {mineralGroup(selectedMine.mineral)}
+                      {mineralLabel(selectedMine.mineral)}
                     </p>
                     <h2>{selectedMine.name}</h2>
                   </div>
@@ -624,7 +647,7 @@ export function MinesMap() {
               <div>
                 <p className="map-kicker">
                   {selectedMine
-                    ? `${mineralLabel(selectedMine.mineral)} · ${mineralGroup(selectedMine.mineral)}`
+                    ? mineralLabel(selectedMine.mineral)
                     : selectedState
                       ? selectedState.region.replace("-", " ")
                       : "Republic"}
@@ -734,7 +757,7 @@ export function MinesMap() {
                       color={ACCIDENT_RED}
                       yFormat={(v) => String(v)}
                       readoutFormat={formatDeaths}
-                      yLabel={`Fatalities (${deathScope})`}
+                      yLabel={`Fatalities · ${deathScope}`}
                       height={chartHeight}
                       listEvents={false}
                     />
@@ -778,6 +801,11 @@ export function MinesMap() {
                         {formatDeaths(deathNow.value)} · {deathNow.year} ({deathScope})
                       </span>
                     ) : null}
+                    {compareNow && compareLabel ? (
+                      <span>
+                        {formatDeaths(compareNow.value)} · {compareNow.year} ({compareLabel})
+                      </span>
+                    ) : null}
                   </div>
                   <p className="spark-figure">
                     {stats.sites} named {stats.sites === 1 ? "site" : "sites"}
@@ -808,7 +836,7 @@ export function MinesMap() {
                     </ul>
                   ) : (
                     <p className="mine-series-note">
-                      No sourced production series on these named sites. Type counts are the atlas register.
+                      No sourced production series on these named sites.
                     </p>
                   )}
                   {stats.employment.length > 0 ? (
@@ -831,17 +859,37 @@ export function MinesMap() {
                   {deathPoints.length > 0 ? (
                     <SeriesChart
                       points={deathPoints}
+                      compare={compareDeaths.length ? compareDeaths : undefined}
+                      compareLabel={compareLabel}
                       marks={selectedMine ? accidentMarks(selectedMine) : []}
                       highlightYear={year}
-                      fromYear={deathFrom}
-                      toYear={deathTo}
+                      fromYear={Math.min(deathFrom, compareDeaths[0]?.year ?? deathFrom)}
+                      toYear={Math.max(deathTo, compareDeaths[compareDeaths.length - 1]?.year ?? deathTo)}
                       color={ACCIDENT_RED}
+                      compareColor="#c9a227"
                       yFormat={(v) => String(v)}
                       readoutFormat={formatDeaths}
-                      yLabel={`Fatalities (${deathScope})`}
+                      yLabel={
+                        compareLabel
+                          ? "Fatalities · DGMS coal, with non-coal for comparison"
+                          : `Fatalities · ${deathScope}`
+                      }
                       height={chartHeight}
                       listEvents={false}
                     />
+                  ) : null}
+                  {selectedState?.id === "andhra-pradesh" ? (
+                    <p className="mine-series-note">
+                      DGMS tables keep Telangana separate. This atlas draws one Andhra Pradesh polygon, so the
+                      fatality chart adds the Telangana rows to residual Andhra Pradesh.
+                    </p>
+                  ) : null}
+                  <p className="mine-series-note">
+                    DGMS calendar-year fatalities. Coal and non-coal stay separate. Named pit accidents are not
+                    added to these returns.
+                  </p>
+                  {visible.length === 0 ? (
+                    <p className="mine-series-note">No named sites match these filters.</p>
                   ) : null}
                   <div className="mine-roster">
                     {roster.map((group) => (

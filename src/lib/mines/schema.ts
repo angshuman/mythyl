@@ -71,6 +71,7 @@ export type MinesMeta = {
 };
 
 export type SafetySector = "coal" | "non_coal";
+export type SafetyScope = "all_mines" | "coal_mines" | "non_coal";
 
 export type SafetyStateRow = {
   year: number;
@@ -81,12 +82,13 @@ export type SafetyStateRow = {
   fatalities: number;
   seriousAccidents: number;
   seriouslyInjured: number;
+  provisional?: boolean;
   sources: SourceRef[];
 };
 
 export type SafetyNationalRow = {
   year: number;
-  scope: "all_mines" | "coal_mines";
+  scope: SafetyScope;
   fatalAccidents: number;
   fatalities: number;
   seriousAccidents: number;

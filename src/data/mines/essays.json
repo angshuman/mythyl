@@ -1,0 +1,32 @@
+[
+  {
+    "id": "register",
+    "kicker": "Register",
+    "title": "Named pits, not the DGMS universe",
+    "color": "#c47a3a",
+    "paragraphs": [
+      "The map is a register of named coal, metal, and industrial sites. It is not a census of every mine under the Mines Act. Marker colour is the mineral. A red marker is a site with a named accident in the atlas, not a live DGMS alert.",
+      "Production and employment appear only where a cited company or official table names that site. Most markers still have no annual series. Empty fields stay empty."
+    ]
+  },
+  {
+    "id": "fatalities",
+    "kicker": "Fatalities",
+    "title": "Coal and non-coal are two returns",
+    "color": "#e85d4c",
+    "paragraphs": [
+      "The fatality chart is DGMS calendar-year killed counts, reproduced in Lok Sabha answers. Coal mines and non-coal mines are separate annexures. On the India view the red line is coal and the comparison line is non-coal. Filtering to coal, or to metal and industrial minerals, switches the chart to that sector.",
+      "Statement 5.1 in DGMS Statistics of Mines in India, Volume I (Coal), 2014, records 144 coal-mine deaths in 2000 and 62 in 2014. Summing the later state coal annexures gives 55 coal deaths in 2015, 51 in 2021, 28 in 2022, 41 in 2023, 49 in 2024, and 51 in 2025. Non-coal deaths in the same parliamentary tables are 48 in 2015, 33 in 2023, 40 in 2024, and 63 in 2025. All-mines totals exist only from 2015, as the sum of those two annexures."
+    ]
+  },
+  {
+    "id": "sources",
+    "kicker": "Sources",
+    "title": "Do not splice a coal table onto all mines",
+    "color": "#8a7a5a",
+    "paragraphs": [
+      "State rows for 2015–2022 follow Lok Sabha Unstarred Question 2836, answered 6 August 2025. Rows for 2023–2025 follow the later Question 4081, answered 12 August 2026, which revised some 2023–24 state splits. National coal totals for 2021–2024 match Question 744. That February 2026 answer printed 2025 coal deaths as provisional 54; the August 2026 state table sums to 51.",
+      "Some Labour Ministry answers titled accidents in mines print national killed counts that match the coal series, not coal plus non-coal. This atlas does not treat those tables as an all-mines series. Named pit disasters, including Chinakuri, stay on the accident register and are not added to the DGMS year totals. Telangana remains a separate parliamentary row; the map draws one Andhra Pradesh polygon, so the Andhra chart adds the Telangana figures."
+    ]
+  }
+]

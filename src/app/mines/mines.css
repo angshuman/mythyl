@@ -57,6 +57,7 @@
   height: 100%;
   min-width: 0;
   min-height: 0;
+  overflow: hidden;
 }
 
 .map-page[data-atlas="mines"] .state-panel {

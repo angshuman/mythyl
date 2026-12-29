@@ -11,7 +11,9 @@ import type {
   MinesMeta,
   MinesSafetyNationalFile,
   MinesSafetyStateFile,
+  SafetyScope,
   SafetySector,
+  SourceRef,
 } from "./schema";
 
 export * from "./schema";
@@ -130,6 +132,20 @@ export function safetySectorFor(mine: MineRecord | null): SafetySector | "all" {
   return mine.mineral === "coal" ? "coal" : "non_coal";
 }
 
+/** Parliamentary DGMS tables keep Telangana separate; the atlas polygon is Andhra Pradesh. */
+export function dgmsStateIds(stateId: string): string[] {
+  if (stateId === "andhra-pradesh") return ["andhra-pradesh", "telangana"];
+  return [stateId];
+}
+
+export function sectorFromMinerals(minerals: readonly MineMineralCategory[]): SafetySector | "all" {
+  const coalOn = minerals.includes("coal");
+  const nonCoalOn = minerals.some((id) => id !== "coal");
+  if (coalOn && !nonCoalOn) return "coal";
+  if (!coalOn && nonCoalOn) return "non_coal";
+  return "all";
+}
+
 export function atYear<T extends { year: number }>(points: T[] | undefined, year: number): T | undefined {
   if (!points?.length) return undefined;
   let best: T | undefined;
@@ -173,8 +189,9 @@ function fatalitiesFromMineAccidents(mine: MineRecord): ChartPoint[] {
 }
 
 function stateFatalities(stateId: string, sector: SafetySector | "all"): ChartPoint[] {
+  const ids = new Set(dgmsStateIds(stateId));
   const rows = SAFETY_STATE.rows.filter((row) => {
-    if (row.stateId !== stateId) return false;
+    if (!row.stateId || !ids.has(row.stateId)) return false;
     if (sector === "all") return true;
     return row.sector === sector;
   });
@@ -187,14 +204,51 @@ function stateFatalities(stateId: string, sector: SafetySector | "all"): ChartPo
     .sort((a, b) => a.year - b.year);
 }
 
-function nationalFatalities(mine: MineRecord | null): ChartPoint[] {
-  const scope = mine?.mineral === "coal" ? "coal_mines" : "all_mines";
-  const rows =
-    mine?.mineral === "coal"
-      ? SAFETY_NATIONAL.rows.filter((row) => row.scope === "coal_mines")
-      : SAFETY_NATIONAL.rows.filter((row) => row.scope === "all_mines");
-  void scope;
-  return rows.map((row) => ({ year: row.year, value: row.fatalities })).sort((a, b) => a.year - b.year);
+function scopeFor(sector: SafetySector | "all"): SafetyScope {
+  if (sector === "coal") return "coal_mines";
+  if (sector === "non_coal") return "non_coal";
+  return "all_mines";
+}
+
+function nationalFatalities(sector: SafetySector | "all"): ChartPoint[] {
+  const scope = scopeFor(sector);
+  return SAFETY_NATIONAL.rows
+    .filter((row) => row.scope === scope)
+    .map((row) => ({ year: row.year, value: row.fatalities }))
+    .sort((a, b) => a.year - b.year);
+}
+
+export function fatalitySeries(
+  mine: MineRecord | null,
+  stateId: string | null,
+  sector: SafetySector | "all",
+): ChartPoint[] {
+  if (mine) return fatalitiesFromMineAccidents(mine);
+  if (stateId) return stateFatalities(stateId, sector);
+  return nationalFatalities(sector);
+}
+
+export function compareFatalitySeries(
+  mine: MineRecord | null,
+  stateId: string | null,
+  sector: SafetySector | "all",
+): ChartPoint[] {
+  if (mine || sector !== "all") return [];
+  if (stateId) return stateFatalities(stateId, "non_coal");
+  return nationalFatalities("non_coal");
+}
+
+export function primaryFatalitySeries(
+  mine: MineRecord | null,
+  stateId: string | null,
+  sector: SafetySector | "all",
+): ChartPoint[] {
+  if (mine) return fatalitiesFromMineAccidents(mine);
+  if (sector === "all") {
+    if (stateId) return stateFatalities(stateId, "coal");
+    return nationalFatalities("coal");
+  }
+  return fatalitySeries(mine, stateId, sector);
 }
 
 export function productionPoints(mine: MineRecord | null): ChartPoint[] {
@@ -222,15 +276,58 @@ export function deathTimelinePoints(
   mine: MineRecord | null,
   stateId: string | null,
   mines: readonly MineRecord[] = MINES,
+  sector: SafetySector | "all" = "all",
 ): ChartPoint[] {
   if (mine) return fatalitiesFromMineAccidents(mine);
-  const sector = safetySectorFor(mine);
-  if (stateId) {
-    const statePoints = stateFatalities(stateId, sector);
-    if (statePoints.length) return statePoints;
-    return namedAccidentPoints(mines.filter((row) => row.states.includes(stateId)));
+  const points = fatalitySeries(mine, stateId, sector);
+  if (points.length) return points;
+  if (stateId) return namedAccidentPoints(mines.filter((row) => row.states.includes(stateId)));
+  return [];
+}
+
+export function fatalitySources(
+  mine: MineRecord | null,
+  stateId: string | null,
+  sector: SafetySector | "all",
+): SourceRef[] {
+  if (mine) {
+    const seen = new Set<string>();
+    const rows: SourceRef[] = [];
+    for (const accident of mineAccidents(mine)) {
+      for (const source of accident.sources) {
+        if (seen.has(source.url)) continue;
+        seen.add(source.url);
+        rows.push(source);
+      }
+    }
+    return rows;
   }
-  return nationalFatalities(mine);
+  const seen = new Set<string>();
+  const rows: SourceRef[] = [];
+  if (stateId) {
+    const ids = new Set(dgmsStateIds(stateId));
+    for (const row of SAFETY_STATE.rows) {
+      if (!row.stateId || !ids.has(row.stateId)) continue;
+      if (sector !== "all" && row.sector !== sector) continue;
+      for (const source of row.sources) {
+        if (seen.has(source.url)) continue;
+        seen.add(source.url);
+        rows.push(source);
+      }
+    }
+    return rows;
+  }
+  for (const row of SAFETY_NATIONAL.rows) {
+    if (sector === "coal" && row.scope !== "coal_mines") continue;
+    if (sector === "non_coal" && row.scope !== "non_coal") continue;
+    if (sector === "all" && row.scope === "all_mines" && row.year < 2015) continue;
+    for (const source of row.sources) {
+      if (seen.has(source.url)) continue;
+      seen.add(source.url);
+      rows.push(source);
+    }
+  }
+  return rows;
 }
 
 export const STATUS_LABEL: Record<MineStatus, string> = {

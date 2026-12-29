@@ -1,50 +1,4557 @@
 {
-  "comparability": "State rows keyed by mythyl `stateId` where parliamentary names map cleanly. Coal and non-coal sectors are separate.",
-  "years": [2010, 2015, 2020, 2023],
+  "comparability": "Calendar-year DGMS returns for mines under the Mines Act, 1952. State coal and non-coal rows for 2015\u20132022 follow Lok Sabha Unstarred Question 2836 (6 August 2025), where 2024 was still marked provisional. Rows for 2023\u20132025 follow the later Lok Sabha Unstarred Question 4081 (12 August 2026), which revised some 2023\u201324 state splits while keeping the national coal fatality totals. Coal and non-coal are separate annexures. Odisha is stored as orissa and Uttaranchal as uttaranchal to join the atlas polygons. Telangana stays a parliamentary state name; the map folds it into Andhra Pradesh. Serious-accident counts follow the Coal Mines Regulations / Metalliferous Mines Regulations and are not media disaster tallies. Named pit accidents on the atlas are a separate register and are not added to these returns.",
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
   "rows": [
     {
-      "year": 2010,
+      "year": 2015,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 23,
+      "seriouslyInjured": 25,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
       "state": "Jharkhand",
       "stateId": "jharkhand",
       "sector": "coal",
-      "fatalAccidents": 42,
-      "fatalities": 68,
-      "seriousAccidents": 120,
-      "seriouslyInjured": 140,
-      "sources": [{ "title": "DGMS state tables — Jharkhand coal (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 11,
+      "fatalities": 11,
+      "seriousAccidents": 25,
+      "seriouslyInjured": 28,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 27,
+      "seriouslyInjured": 31,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 13,
+      "seriouslyInjured": 16,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 7,
+      "seriousAccidents": 187,
+      "seriouslyInjured": 187,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 20,
+      "seriouslyInjured": 21,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 13,
+      "seriouslyInjured": 13,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 22,
+      "fatalities": 45,
+      "seriousAccidents": 15,
+      "seriouslyInjured": 17,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 11,
+      "fatalities": 12,
+      "seriousAccidents": 24,
+      "seriouslyInjured": 25,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 14,
+      "seriouslyInjured": 14,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 10,
+      "fatalities": 12,
+      "seriousAccidents": 177,
+      "seriouslyInjured": 179,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 10,
+      "fatalities": 11,
+      "seriousAccidents": 20,
+      "seriouslyInjured": 21,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 7,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 11,
+      "fatalities": 12,
+      "seriousAccidents": 14,
+      "seriouslyInjured": 14,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 8,
+      "seriousAccidents": 11,
+      "seriouslyInjured": 11,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 12,
+      "fatalities": 13,
+      "seriousAccidents": 219,
+      "seriouslyInjured": 225,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 9,
+      "fatalities": 9,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 12,
+      "fatalities": 15,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 8,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 9,
+      "fatalities": 14,
+      "seriousAccidents": 13,
+      "seriouslyInjured": 21,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 9,
+      "seriousAccidents": 17,
+      "seriouslyInjured": 17,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 11,
+      "seriouslyInjured": 11,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 207,
+      "seriouslyInjured": 208,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 8,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 10,
+      "seriouslyInjured": 10,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 11,
+      "fatalities": 11,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 12,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 8,
+      "seriouslyInjured": 8,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 12,
+      "seriouslyInjured": 13,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 10,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 143,
+      "seriouslyInjured": 143,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 11,
+      "seriouslyInjured": 15,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 12,
+      "fatalities": 12,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 8,
+      "fatalities": 9,
+      "seriousAccidents": 11,
+      "seriouslyInjured": 16,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 5,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 9,
+      "fatalities": 12,
+      "seriousAccidents": 79,
+      "seriouslyInjured": 86,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 6,
+      "seriousAccidents": 8,
+      "seriouslyInjured": 14,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 10,
+      "seriouslyInjured": 10,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 15,
+      "seriouslyInjured": 17,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 7,
+      "seriousAccidents": 15,
+      "seriouslyInjured": 15,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 13,
+      "seriousAccidents": 126,
+      "seriouslyInjured": 128,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 10,
+      "fatalities": 11,
+      "seriousAccidents": 10,
+      "seriouslyInjured": 12,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 19,
+      "seriouslyInjured": 20,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 16,
+      "seriouslyInjured": 17,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 7,
+      "seriousAccidents": 18,
+      "seriouslyInjured": 18,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 9,
+      "seriouslyInjured": 11,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 7,
+      "seriousAccidents": 102,
+      "seriouslyInjured": 107,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 9,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 12,
+      "seriouslyInjured": 13,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
     },
     {
       "year": 2023,
       "state": "Jharkhand",
       "stateId": "jharkhand",
       "sector": "coal",
-      "fatalAccidents": 18,
-      "fatalities": 29,
-      "seriousAccidents": 62,
-      "seriouslyInjured": 71,
-      "sources": [{ "title": "DGMS state tables — Jharkhand coal (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 11,
+      "fatalities": 12,
+      "seriousAccidents": 16,
+      "seriouslyInjured": 18,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
     },
     {
-      "year": 2010,
+      "year": 2023,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 8,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 6,
+      "seriousAccidents": 67,
+      "seriouslyInjured": 67,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 8,
+      "seriouslyInjured": 12,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 6,
+      "seriousAccidents": 10,
+      "seriouslyInjured": 10,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 11,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 86,
+      "seriouslyInjured": 86,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 12,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "coal",
+      "fatalAccidents": 6,
+      "fatalities": 7,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 8,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "coal",
+      "fatalAccidents": 15,
+      "fatalities": 22,
+      "seriousAccidents": 12,
+      "seriouslyInjured": 16,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 6,
+      "seriousAccidents": 9,
+      "seriouslyInjured": 10,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 80,
+      "seriouslyInjured": 82,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 5,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 18,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Himachal Pradesh",
+      "stateId": "himachal-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
       "state": "Karnataka",
       "stateId": "karnataka",
       "sector": "non_coal",
-      "fatalAccidents": 14,
-      "fatalities": 22,
-      "seriousAccidents": 48,
-      "seriouslyInjured": 55,
-      "sources": [{ "title": "DGMS state tables — Karnataka non-coal (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 19,
+      "fatalities": 20,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Tripura",
+      "stateId": "tripura",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 8,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 8,
+      "seriouslyInjured": 8,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Goa",
+      "stateId": "goa",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Haryana",
+      "stateId": "haryana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 6,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 6,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "Uttaranchal",
+      "stateId": "uttaranchal",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 7,
+      "fatalities": 16,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Goa",
+      "stateId": "goa",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Haryana",
+      "stateId": "haryana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 16,
+      "fatalities": 23,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 7,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 8,
+      "fatalities": 10,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 7,
+      "fatalities": 9,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 17,
+      "fatalities": 18,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 10,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 7,
+      "fatalities": 7,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 9,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Haryana",
+      "stateId": "haryana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Himachal Pradesh",
+      "stateId": "himachal-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 6,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 6,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 8,
+      "fatalities": 8,
+      "seriousAccidents": 29,
+      "seriouslyInjured": 30,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Bihar",
+      "stateId": "bihar",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Haryana",
+      "stateId": "haryana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 7,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 7,
+      "seriousAccidents": 9,
+      "seriouslyInjured": 10,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 5,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 16,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 10,
+      "seriouslyInjured": 11,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 7,
+      "fatalities": 10,
+      "seriousAccidents": 15,
+      "seriouslyInjured": 18,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 6,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 3,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Haryana",
+      "stateId": "haryana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 5,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 10,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 12,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 12,
+      "fatalities": 14,
+      "seriousAccidents": 12,
+      "seriouslyInjured": 19,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 4,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 2836 \u2014 Safety of Miners (Annexures I & II), 6 August 2025",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2836_JmNkuZ.pdf?source=lsapps",
+          "year": 2025
+        }
+      ]
     },
     {
       "year": 2023,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 5,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 5,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 5,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 4,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 7,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 6,
+      "seriousAccidents": 9,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 0,
+      "fatalities": 0,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 4,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 8,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Karnataka",
+      "stateId": "karnataka",
+      "sector": "non_coal",
+      "fatalAccidents": 5,
+      "fatalities": 6,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 5,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 6,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 7,
+      "seriouslyInjured": 8,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 7,
+      "fatalities": 8,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 15,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Telangana",
+      "stateId": "telangana",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 3,
+      "fatalities": 6,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Andhra Pradesh",
+      "stateId": "andhra-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 12,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Assam",
+      "stateId": "assam",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Chhattisgarh",
+      "stateId": "chhattisgarh",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 4,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Gujarat",
+      "stateId": "gujarat",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Jharkhand",
+      "stateId": "jharkhand",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
       "state": "Karnataka",
       "stateId": "karnataka",
       "sector": "non_coal",
       "fatalAccidents": 7,
-      "fatalities": 11,
-      "seriousAccidents": 30,
-      "seriouslyInjured": 34,
-      "sources": [{ "title": "DGMS state tables — Karnataka non-coal (stub)", "url": "https://dgs.dnisc.in/" }]
+      "fatalities": 7,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 9,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Kerala",
+      "stateId": "kerala",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Madhya Pradesh",
+      "stateId": "madhya-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 5,
+      "seriousAccidents": 4,
+      "seriouslyInjured": 17,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Maharashtra",
+      "stateId": "maharashtra",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 2,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Odisha",
+      "stateId": "orissa",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 2,
+      "seriouslyInjured": 2,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Rajasthan",
+      "stateId": "rajasthan",
+      "sector": "non_coal",
+      "fatalAccidents": 4,
+      "fatalities": 4,
+      "seriousAccidents": 3,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Tamil Nadu",
+      "stateId": "tamil-nadu",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 2,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Tripura",
+      "stateId": "tripura",
+      "sector": "non_coal",
+      "fatalAccidents": 1,
+      "fatalities": 1,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 1,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "Uttar Pradesh",
+      "stateId": "uttar-pradesh",
+      "sector": "non_coal",
+      "fatalAccidents": 6,
+      "fatalities": 13,
+      "seriousAccidents": 1,
+      "seriouslyInjured": 3,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "state": "West Bengal",
+      "stateId": "west-bengal",
+      "sector": "non_coal",
+      "fatalAccidents": 2,
+      "fatalities": 3,
+      "seriousAccidents": 0,
+      "seriouslyInjured": 0,
+      "sources": [
+        {
+          "title": "Lok Sabha Unstarred Question No. 4081 \u2014 Mine accidents and loss of lives (Annexure-I), 12 August 2026",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4081_cehUGv.pdf",
+          "year": 2026
+        }
+      ]
     }
   ]
 }
