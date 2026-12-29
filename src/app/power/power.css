@@ -195,12 +195,34 @@
 }
 
 @media (max-width: 800px) {
-  .map-page[data-atlas="power"] .map-shell.state-shell-open {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto 1fr;
+  .map-page[data-atlas="power"] {
+    overflow-x: clip;
+    max-width: 100%;
   }
 
-  .map-page[data-atlas="power"] .map-shell.state-shell-open .map-canvas {
+  .map-page[data-atlas="power"] .map-stage:has(.state-shell-open) {
+    height: auto;
+    min-height: calc(100svh - 3.1rem);
+  }
+
+  .map-page[data-atlas="power"] .map-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    min-height: 48svh;
+  }
+
+  .map-page[data-atlas="power"] .map-shell.state-shell-open {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(36svh, 40svh) auto;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .map-page[data-atlas="power"] .map-shell .map-canvas {
+    position: relative;
+    inset: auto;
     grid-row: 1;
     grid-column: 1;
     min-height: 36svh;
@@ -210,6 +232,10 @@
   .map-page[data-atlas="power"] .map-shell.state-shell-open .map-canvas {
     min-height: 36svh;
     max-height: 40svh;
+  }
+
+  .map-page[data-atlas="power"] .map-shell.state-shell-open .map-card {
+    display: none;
   }
 
   .map-page[data-atlas="power"] .map-shell.state-shell-open .state-panel {

@@ -499,7 +499,7 @@ export function PowerMap() {
             ) : hoveredState && hoveredState.id !== selectedState?.id ? (
               <p className="map-tip">{hoveredState.name}</p>
             ) : null}
-            {selectedPlant ? (
+            {selectedPlant && !compactUi ? (
               <article className="map-card" data-locked="true">
                 <div className="map-strip-head">
                   <div>
