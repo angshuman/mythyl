@@ -113,23 +113,19 @@ function indiaFitPadding(mobile = isMobileViewport()) {
   return INDIA_FIT_PADDING;
 }
 
-function indiaMinZoom(mobile = isMobileViewport()) {
-  return mobile ? 2.75 : 3.4;
-}
-
 function fitCountry(map: MapLibreMap) {
   if (!map.loaded()) return;
   const width = map.getCanvas().clientWidth;
   const height = map.getCanvas().clientHeight;
   if (width < 80 || height < 80) return;
-  const wanted = indiaFitPadding();
+  const mobile = isMobileViewport();
+  const wanted = indiaFitPadding(mobile);
   const padding = {
     top: Math.min(wanted.top, Math.floor(height * 0.2)),
     bottom: Math.min(wanted.bottom, Math.floor(height * 0.24)),
     left: Math.min(wanted.left, Math.floor(width * 0.14)),
     right: Math.min(wanted.right, Math.floor(width * 0.14)),
   };
-  const mobile = isMobileViewport();
   try {
     map.fitBounds(INDIA_BOUNDS, {
       padding,
@@ -139,6 +135,10 @@ function fitCountry(map: MapLibreMap) {
   } catch {
     // MapLibre throws if the padded box cannot hold the bounds.
   }
+}
+
+function indiaMinZoom(mobile = isMobileViewport()) {
+  return mobile ? 2.75 : 3.4;
 }
 
 function flyToState(map: MapLibreMap, state: IndianState) {
