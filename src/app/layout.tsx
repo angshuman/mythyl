@@ -22,11 +22,35 @@ const instrument = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://mythyl.art"),
   title: {
     default: "mythyl",
     template: "%s · mythyl",
   },
   description: "A subject, made visible. Infographics from mythyl.",
+  openGraph: {
+    title: "mythyl",
+    description: "A subject, made visible. Infographics from mythyl.",
+    url: "/",
+    siteName: "mythyl",
+    type: "website",
+    locale: "en_IN",
+    images: [
+      {
+        url: "/og/home.jpg",
+        width: 1200,
+        height: 630,
+        alt: "mythyl",
+        type: "image/jpeg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "mythyl",
+    description: "A subject, made visible. Infographics from mythyl.",
+    images: ["/og/home.jpg"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

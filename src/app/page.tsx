@@ -16,6 +16,13 @@ import { AG_YEARS, CROPS, districtCount } from "@/lib/crops";
 import { STATES, EVENTS } from "@/lib/states";
 import { PROJECTS } from "@/lib/works";
 import { META as WATER, UNITS as WATER_UNITS } from "@/lib/water";
+import { shareMetadata } from "@/lib/share";
+
+export const metadata = shareMetadata({
+  description: "A subject, made visible. Infographics from mythyl.",
+  path: "/",
+  image: "/og/home.jpg",
+});
 
 export default async function Home() {
   const conflicts = allConflicts();
