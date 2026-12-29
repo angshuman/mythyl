@@ -1,0 +1,53 @@
+{
+  "span": "≥100 MW landmark registry (operating & under construction)",
+  "attribution": "185 plants from Wikidata geocoded power stations in India, capped for fuel mix. Transmission polylines are schematic corridors from cited references, not surveyed routes.",
+  "comparability": "Capacity is nameplate MW in the cited source. Operating vs construction is inferred from plant names and Wikidata status where present; announced units are optional on the map.",
+  "transmissionNote": "Grid v1 lite: ~10 major HVDC/765 kV corridor polylines for context; substations and flow data are out of scope.",
+  "operatingGw": 234.89,
+  "fuels": [
+    {
+      "id": "coal",
+      "label": "Coal"
+    },
+    {
+      "id": "gas",
+      "label": "Gas"
+    },
+    {
+      "id": "hydro",
+      "label": "Hydro"
+    },
+    {
+      "id": "nuclear",
+      "label": "Nuclear"
+    },
+    {
+      "id": "solar",
+      "label": "Solar"
+    },
+    {
+      "id": "wind",
+      "label": "Wind"
+    },
+    {
+      "id": "biomass",
+      "label": "Biomass & other thermal"
+    },
+    {
+      "id": "other",
+      "label": "Other"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikidata — power stations in India (P31 power station, P17 India, P2109 capacity ≥100 MW)",
+      "url": "https://query.wikidata.org/",
+      "year": 2025
+    },
+    {
+      "title": "Global Energy Monitor — Global Coal Plant Tracker (when used via --gem)",
+      "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/",
+      "year": 2025
+    }
+  ]
+}

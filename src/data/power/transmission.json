@@ -1,0 +1,321 @@
+{
+  "comparability": "Schematic centerlines for major inter-regional links; voltages from published project names.",
+  "lines": [
+    {
+      "id": "hvdc-thrissur-mohindergarh",
+      "name": "HVDC Chandrapur–Ladigarh (western HVDC corridor)",
+      "voltageKv": 500,
+      "kind": "hvdc",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 78.96,
+          "lat": 20.0
+        },
+        {
+          "lon": 76.2,
+          "lat": 21.5
+        },
+        {
+          "lon": 74.0,
+          "lat": 24.0
+        },
+        {
+          "lon": 76.1,
+          "lat": 28.7
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — HVDC Chandrapur–Ladigarh",
+          "url": "https://en.wikipedia.org/wiki/HVDC_Chandrapur%E2%80%93Ladigarh",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "hvdc-talcher-kolar",
+      "name": "HVDC Talcher–Kolar (Power Grid)",
+      "voltageKv": 500,
+      "kind": "hvdc",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 85.23,
+          "lat": 20.95
+        },
+        {
+          "lon": 82.0,
+          "lat": 17.5
+        },
+        {
+          "lon": 78.5,
+          "lat": 14.5
+        },
+        {
+          "lon": 77.8,
+          "lat": 13.1
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — HVDC Talcher–Kolar",
+          "url": "https://en.wikipedia.org/wiki/HVDC_Talcher%E2%80%93Kolar",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "hvdc-chamera-bhiwani",
+      "name": "HVDC Chamera–Bhiwani",
+      "voltageKv": 500,
+      "kind": "hvdc",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 76.35,
+          "lat": 32.35
+        },
+        {
+          "lon": 76.8,
+          "lat": 30.5
+        },
+        {
+          "lon": 77.2,
+          "lat": 28.8
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — HVDC Chamera–Bhiwani",
+          "url": "https://en.wikipedia.org/wiki/HVDC_Chamera%E2%80%93Bhiwani",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "nea-powergrid-exchange",
+      "name": "India–Nepal cross-border HVDC (Dhalkebar–Muzaffarpur)",
+      "voltageKv": 400,
+      "kind": "hvdc",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 85.98,
+          "lat": 26.65
+        },
+        {
+          "lon": 85.5,
+          "lat": 26.35
+        },
+        {
+          "lon": 85.39,
+          "lat": 26.12
+        }
+      ],
+      "sources": [
+        {
+          "title": "Power Grid — India–Nepal electricity trade",
+          "url": "https://www.powergrid.in/",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "erect-north-south-765",
+      "name": "Raipur–Wardha 765 kV (Western–Northern super corridor)",
+      "voltageKv": 765,
+      "kind": "ac",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 81.63,
+          "lat": 21.25
+        },
+        {
+          "lon": 79.8,
+          "lat": 21.0
+        },
+        {
+          "lon": 78.6,
+          "lat": 20.75
+        },
+        {
+          "lon": 78.0,
+          "lat": 20.6
+        }
+      ],
+      "sources": [
+        {
+          "title": "POSOCO/CTU — inter-regional transmission overview",
+          "url": "https://posoco.in/",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "southern-765-trichy",
+      "name": "Southern region 765 kV backbone (Trichy–Madurai segment)",
+      "voltageKv": 765,
+      "kind": "ac",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 78.7,
+          "lat": 10.8
+        },
+        {
+          "lon": 78.2,
+          "lat": 10.5
+        },
+        {
+          "lon": 77.7,
+          "lat": 10.2
+        },
+        {
+          "lon": 78.12,
+          "lat": 9.93
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tamil Nadu Transmission Corporation — EHV network",
+          "url": "https://www.tantransco.gov.in/",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "western-765-aurangabad",
+      "name": "Aurangabad–Solapur 765 kV (Western grid ring)",
+      "voltageKv": 765,
+      "kind": "ac",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 75.34,
+          "lat": 19.88
+        },
+        {
+          "lon": 75.6,
+          "lat": 18.8
+        },
+        {
+          "lon": 75.9,
+          "lat": 17.68
+        }
+      ],
+      "sources": [
+        {
+          "title": "Maharashtra State Electricity Transmission — EHV map",
+          "url": "https://mahatransco.in/",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "eastern-765-jamshedpur",
+      "name": "Jamshedpur–Ranchi 765 kV (Eastern corridor)",
+      "voltageKv": 765,
+      "kind": "ac",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 86.2,
+          "lat": 23.35
+        },
+        {
+          "lon": 85.6,
+          "lat": 23.2
+        },
+        {
+          "lon": 85.33,
+          "lat": 23.35
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jharkhand transmission — EHV lines (indicative)",
+          "url": "https://www.jharkhandtransmission.com/",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "north-eastern-400-guwahati",
+      "name": "North Eastern Region 400 kV spine (Bongaigaon–Silchar)",
+      "voltageKv": 400,
+      "kind": "ac",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 90.55,
+          "lat": 26.48
+        },
+        {
+          "lon": 91.0,
+          "lat": 25.5
+        },
+        {
+          "lon": 92.0,
+          "lat": 24.8
+        },
+        {
+          "lon": 92.78,
+          "lat": 24.83
+        }
+      ],
+      "sources": [
+        {
+          "title": "Northeastern transmission — POSOCO regional context",
+          "url": "https://posoco.in/",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "hvdc-raigarh-pugalur",
+      "name": "HVDC Raigarh–Pugalur (±800 kV UHVDC)",
+      "voltageKv": 800,
+      "kind": "hvdc",
+      "status": "operating",
+      "path": [
+        {
+          "lon": 83.4,
+          "lat": 21.9
+        },
+        {
+          "lon": 81.5,
+          "lat": 18.5
+        },
+        {
+          "lon": 79.5,
+          "lat": 15.0
+        },
+        {
+          "lon": 77.38,
+          "lat": 10.85
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — HVDC Raigarh–Pugalur",
+          "url": "https://en.wikipedia.org/wiki/HVDC_Raigarh%E2%80%93Pugalur",
+          "year": 2024
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStreetMap — power=line (reference only; not auto-imported in v1)",
+      "url": "https://wiki.openstreetmap.org/wiki/Tag:power%3Dline",
+      "year": 2024
+    },
+    {
+      "title": "Power Grid Corporation of India — national grid",
+      "url": "https://www.powergrid.in/",
+      "year": 2024
+    }
+  ]
+}

@@ -52,5 +52,14 @@
     "title": "Mines in India",
     "lede": "Coal, metal, and industrial mines with production, employment, and DGMS fatality registers by state and nationally.",
     "cover": "mines-mark"
+  },
+  {
+    "id": "power",
+    "href": "/power",
+    "kind": "Map",
+    "span": "now",
+    "title": "India power & grid",
+    "lede": "Landmark coal, gas, hydro, nuclear, solar, and wind plants ≥100 MW, with schematic HVDC and 765 kV corridors.",
+    "cover": "power-mark"
   }
 ]
