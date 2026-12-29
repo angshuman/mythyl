@@ -1,0 +1,180 @@
+[
+  {
+    "stateId": "arunachal-pradesh",
+    "operatingMw": 2880.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 2880.0
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "assam",
+    "operatingMw": 2000.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 2000.0
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "bihar",
+    "operatingMw": 0.0,
+    "constructionMw": 1980.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {}
+  },
+  {
+    "stateId": "chhattisgarh",
+    "operatingMw": 1200.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 1200.0,
+    "byFuelOperating": {
+      "coal": 1200.0
+    },
+    "coalShareOperating": 1.0
+  },
+  {
+    "stateId": "gujarat",
+    "operatingMw": 5249.7,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 4000.0,
+    "byFuelOperating": {
+      "coal": 4000.0,
+      "gas": 1249.7
+    },
+    "coalShareOperating": 0.762
+  },
+  {
+    "stateId": "himachal-pradesh",
+    "operatingMw": 1045.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 1045.0
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "jammu-and-kashmir",
+    "operatingMw": 1900.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 1900.0
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "jharkhand",
+    "operatingMw": 1600.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 1600.0,
+    "byFuelOperating": {
+      "coal": 1600.0
+    },
+    "coalShareOperating": 1.0
+  },
+  {
+    "stateId": "karnataka",
+    "operatingMw": 1600.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 1600.0,
+    "byFuelOperating": {
+      "coal": 1600.0
+    },
+    "coalShareOperating": 1.0
+  },
+  {
+    "stateId": "madhya-pradesh",
+    "operatingMw": 5280.0,
+    "constructionMw": 1200.0,
+    "operatingCoalMw": 4760.0,
+    "byFuelOperating": {
+      "coal": 4760.0,
+      "hydro": 520.0
+    },
+    "coalShareOperating": 0.902
+  },
+  {
+    "stateId": "maharashtra",
+    "operatingMw": 5487.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 2920.0,
+    "byFuelOperating": {
+      "coal": 2920.0,
+      "gas": 1967.0,
+      "hydro": 600.0
+    },
+    "coalShareOperating": 0.532
+  },
+  {
+    "stateId": "manipur",
+    "operatingMw": 1500.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 1500.0
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "rajasthan",
+    "operatingMw": 6380.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 6380.0,
+    "byFuelOperating": {
+      "coal": 6380.0
+    },
+    "coalShareOperating": 1.0
+  },
+  {
+    "stateId": "tamil-nadu",
+    "operatingMw": 0.0,
+    "constructionMw": 1600.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {}
+  },
+  {
+    "stateId": "telangana",
+    "operatingMw": 815.6,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 815.6
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "uttar-pradesh",
+    "operatingMw": 6480.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 6480.0,
+    "byFuelOperating": {
+      "coal": 6480.0
+    },
+    "coalShareOperating": 1.0
+  },
+  {
+    "stateId": "uttaranchal",
+    "operatingMw": 2120.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 0.0,
+    "byFuelOperating": {
+      "hydro": 2120.0
+    },
+    "coalShareOperating": 0.0
+  },
+  {
+    "stateId": "west-bengal",
+    "operatingMw": 2340.0,
+    "constructionMw": 0.0,
+    "operatingCoalMw": 2340.0,
+    "byFuelOperating": {
+      "coal": 2340.0
+    },
+    "coalShareOperating": 1.0
+  }
+]

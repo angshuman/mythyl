@@ -7,8 +7,10 @@ import { StatesMark } from "@/components/StatesMark";
 import { WorksMark } from "@/components/WorksMark";
 import { CropsMark } from "@/components/CropsMark";
 import { MinesMark } from "@/components/MinesMark";
+import { PowerMark } from "@/components/PowerMark";
 import { GALLERY, type GalleryPiece } from "@/lib/gallery";
 import { MINES } from "@/lib/mines";
+import { PLANTS, operatingGwTotal, operatingPlantCount } from "@/lib/power";
 import { allConflicts } from "@/lib/conflicts";
 import { allConflicts as allRaj, allIncidents as rajDays } from "@/lib/raj";
 import { AG_YEARS, CROPS, districtCount } from "@/lib/crops";
@@ -81,7 +83,13 @@ export default async function Home() {
                                   label: "operating",
                                 },
                               ]
-                            : []
+                            : piece.id === "power"
+                              ? [
+                                  { value: PLANTS.length, label: "plants" },
+                                  { value: operatingPlantCount(), label: "operating" },
+                                  { value: operatingGwTotal(), label: "GW operating" },
+                                ]
+                              : []
               }
             />
           ))}
@@ -108,6 +116,7 @@ function PieceCard({
         {piece.cover === "works-mark" ? <WorksMark /> : null}
         {piece.cover === "crops-mark" ? <CropsMark /> : null}
         {piece.cover === "mines-mark" ? <MinesMark /> : null}
+        {piece.cover === "power-mark" ? <PowerMark /> : null}
       </div>
       <div className="piece-copy">
         <p className="piece-kicker">

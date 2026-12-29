@@ -1,0 +1,3766 @@
+[
+  {
+    "id": "gujarat-hybrid-renewable-energy-park-q104434232",
+    "name": "Gujarat Hybrid Renewable Energy Park",
+    "fuel": "wind",
+    "capacityMw": 30000.0,
+    "status": "construction",
+    "operator": null,
+    "states": [],
+    "lon": 69.31253,
+    "lat": 24.12872,
+    "commissionedYear": null,
+    "summary": "Gujarat Hybrid Renewable Energy Park — 30000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Gujarat Hybrid Renewable Energy Park",
+        "url": "https://www.wikidata.org/wiki/Q104434232",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jaitapur-nuclear-power-project-q1642138",
+    "name": "Jaitapur Nuclear Power Project",
+    "fuel": "nuclear",
+    "capacityMw": 9900.0,
+    "status": "construction",
+    "operator": null,
+    "states": [],
+    "lon": 73.325,
+    "lat": 16.58333,
+    "commissionedYear": null,
+    "summary": "Jaitapur Nuclear Power Project — 9900 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jaitapur Nuclear Power Project",
+        "url": "https://www.wikidata.org/wiki/Q1642138",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "vindhyachal-thermal-power-station-q7932339",
+    "name": "Vindhyachal Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 4760.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [
+      "madhya-pradesh"
+    ],
+    "lon": 82.6689,
+    "lat": 24.0939,
+    "commissionedYear": null,
+    "summary": "Vindhyachal Thermal Power Station — 4760 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Vindhyachal Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7932339",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "mundra-thermal-power-station-q6935882",
+    "name": "Mundra Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 4620.0,
+    "status": "operating",
+    "operator": "Adani Power",
+    "states": [],
+    "lon": 69.55278,
+    "lat": 22.82278,
+    "commissionedYear": null,
+    "summary": "Mundra Thermal Power Station — 4620 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Mundra Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6935882",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "mundra-ultra-mega-power-plant-q15401787",
+    "name": "Mundra Ultra Mega Power Plant",
+    "fuel": "coal",
+    "capacityMw": 4000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "gujarat"
+    ],
+    "lon": 69.5283,
+    "lat": 22.816,
+    "commissionedYear": 2012,
+    "summary": "Mundra Ultra Mega Power Plant — 4000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Mundra Ultra Mega Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q15401787",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "patratu-super-thermal-power-project-keshav-q54306562",
+    "name": "Patratu Super Thermal Power Project(Keshav)",
+    "fuel": "coal",
+    "capacityMw": 4000.0,
+    "status": "construction",
+    "operator": null,
+    "states": [],
+    "lon": 85.29308,
+    "lat": 23.64232,
+    "commissionedYear": null,
+    "summary": "Patratu Super Thermal Power Project(Keshav) — 4000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Patratu Super Thermal Power Project(Keshav)",
+        "url": "https://www.wikidata.org/wiki/Q54306562",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "yadadri-thermal-power-plant-q24947561",
+    "name": "Yadadri Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 4000.0,
+    "status": "operating",
+    "operator": "Telangana State Power Generation Corporation Limited",
+    "states": [],
+    "lon": 79.579,
+    "lat": 16.70688,
+    "commissionedYear": null,
+    "summary": "Yadadri Thermal Power Plant — 4000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Yadadri Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q24947561",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sasan-ultra-mega-power-project-q11999601",
+    "name": "Sasan Ultra Mega Power Project",
+    "fuel": "coal",
+    "capacityMw": 3960.0,
+    "status": "construction",
+    "operator": "Reliance Power",
+    "states": [],
+    "lon": 82.6264,
+    "lat": 23.9777,
+    "commissionedYear": null,
+    "summary": "Sasan Ultra Mega Power Project — 3960 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sasan Ultra Mega Power Project",
+        "url": "https://www.wikidata.org/wiki/Q11999601",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jindal-tamnar-thermal-power-plant-q17059519",
+    "name": "Jindal Tamnar Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 3400.0,
+    "status": "operating",
+    "operator": "Jindal Steel",
+    "states": [],
+    "lon": 83.44947,
+    "lat": 22.10419,
+    "commissionedYear": null,
+    "summary": "Jindal Tamnar Thermal Power Plant — 3400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jindal Tamnar Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q17059519",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "neyveli-thermal-power-plant-q7021491",
+    "name": "Neyveli Thermal Power plant",
+    "fuel": "coal",
+    "capacityMw": 3390.0,
+    "status": "operating",
+    "operator": "NLC India Limited",
+    "states": [],
+    "lon": 79.4714,
+    "lat": 11.5928,
+    "commissionedYear": null,
+    "summary": "Neyveli Thermal Power plant — 3390 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Neyveli Thermal Power plant",
+        "url": "https://www.wikidata.org/wiki/Q7021491",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "tiroda-thermal-power-station-q15991647",
+    "name": "Tiroda Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 3300.0,
+    "status": "operating",
+    "operator": "Adani Power",
+    "states": [],
+    "lon": 79.96602,
+    "lat": 21.40954,
+    "commissionedYear": null,
+    "summary": "Tiroda Thermal Power Station — 3300 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Tiroda Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15991647",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rihand-thermal-power-station-q7333903",
+    "name": "Rihand Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 3000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.79,
+    "lat": 24.02667,
+    "commissionedYear": null,
+    "summary": "Rihand Thermal Power Station — 3000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rihand Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7333903",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "talcher-super-thermal-power-station-q7679080",
+    "name": "Talcher Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 3000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 85.0806,
+    "lat": 21.0883,
+    "commissionedYear": null,
+    "summary": "Talcher Super Thermal Power Station — 3000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Talcher Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7679080",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sipat-thermal-power-plant-q7525601",
+    "name": "Sipat Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 2980.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 82.292,
+    "lat": 22.1316,
+    "commissionedYear": null,
+    "summary": "Sipat Thermal Power Plant — 2980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sipat Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q7525601",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "chandrapur-super-thermal-power-station-q11963416",
+    "name": "Chandrapur Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2920.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [
+      "maharashtra"
+    ],
+    "lon": 79.29133,
+    "lat": 20.00497,
+    "commissionedYear": null,
+    "summary": "Chandrapur Super Thermal Power Station — 2920 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Chandrapur Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q11963416",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dibang-dam-q5272212",
+    "name": "Dibang Dam",
+    "fuel": "hydro",
+    "capacityMw": 2880.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "arunachal-pradesh"
+    ],
+    "lon": 95.77083,
+    "lat": 28.3375,
+    "commissionedYear": null,
+    "summary": "Dibang Dam — 2880 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dibang Dam",
+        "url": "https://www.wikidata.org/wiki/Q5272212",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "plant-q7645459",
+    "name": "सूरतगढ़ थर्मल पावर प्लांट श्रीगंगानगर ,राजस्थान",
+    "fuel": "coal",
+    "capacityMw": 2820.0,
+    "status": "operating",
+    "operator": "Rajasthan Rajya Vidyut Utpadan Nigam",
+    "states": [
+      "rajasthan"
+    ],
+    "lon": 74.0194,
+    "lat": 29.1817,
+    "commissionedYear": null,
+    "summary": "सूरतगढ़ थर्मल पावर प्लांट श्रीगंगानगर ,राजस्थान — 2820 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — सूरतगढ़ थर्मल पावर प्लांट श्रीगंगानगर ,राजस्थान",
+        "url": "https://www.wikidata.org/wiki/Q7645459",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ntpc-dadri-q6955488",
+    "name": "NTPC Dadri",
+    "fuel": "coal",
+    "capacityMw": 2654.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 77.6085,
+    "lat": 28.6003,
+    "commissionedYear": null,
+    "summary": "NTPC Dadri — 2654 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — NTPC Dadri",
+        "url": "https://www.wikidata.org/wiki/Q6955488",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "anpara-thermal-power-station-q3446157",
+    "name": "Anpara Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2630.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.78806,
+    "lat": 24.20351,
+    "commissionedYear": null,
+    "summary": "Anpara Thermal Power Station — 2630 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Anpara Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q3446157",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "korba-super-thermal-power-plant-q6431466",
+    "name": "Korba Super Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 2600.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.6816,
+    "lat": 22.3858,
+    "commissionedYear": null,
+    "summary": "Korba Super Thermal Power Plant — 2600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Korba Super Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q6431466",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ntpc-ramagundam-q6955491",
+    "name": "NTPC Ramagundam",
+    "fuel": "coal",
+    "capacityMw": 2600.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 79.45611,
+    "lat": 18.755,
+    "commissionedYear": null,
+    "summary": "NTPC Ramagundam — 2600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — NTPC Ramagundam",
+        "url": "https://www.wikidata.org/wiki/Q6955491",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "shree-singaji-thermal-power-project-q18358221",
+    "name": "Shree Singaji Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 2520.0,
+    "status": "construction",
+    "operator": "Madhya Pradesh Power Generation Company Limited",
+    "states": [],
+    "lon": 76.5361,
+    "lat": 22.1028,
+    "commissionedYear": null,
+    "summary": "Shree Singaji Thermal Power Project — 2520 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Shree Singaji Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q18358221",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "koradi-thermal-power-station-q6431326",
+    "name": "Koradi Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2400.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [],
+    "lon": 79.09889,
+    "lat": 21.24889,
+    "commissionedYear": null,
+    "summary": "Koradi Thermal Power Station — 2400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Koradi Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6431326",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kudgi-super-thermal-power-project-q15717503",
+    "name": "Kudgi Super Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 2400.0,
+    "status": "construction",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 75.8333,
+    "lat": 16.5,
+    "commissionedYear": null,
+    "summary": "Kudgi Super Thermal Power Project — 2400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kudgi Super Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q15717503",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "vedanta-jharsuguda-power-plant-q16968782",
+    "name": "Vedanta Jharsuguda Power Plant",
+    "fuel": "coal",
+    "capacityMw": 2400.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 84.05511,
+    "lat": 21.7884,
+    "commissionedYear": null,
+    "summary": "Vedanta Jharsuguda Power Plant — 2400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Vedanta Jharsuguda Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16968782",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kahalgaon-super-thermal-power-station-q11979879",
+    "name": "Kahalgaon Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2340.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 87.26472,
+    "lat": 25.24,
+    "commissionedYear": null,
+    "summary": "Kahalgaon Super Thermal Power Station — 2340 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kahalgaon Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q11979879",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "mejia-thermal-power-station-q6810485",
+    "name": "Mejia Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2340.0,
+    "status": "operating",
+    "operator": "Damodar Valley Corporation",
+    "states": [
+      "west-bengal"
+    ],
+    "lon": 87.13472,
+    "lat": 23.46028,
+    "commissionedYear": null,
+    "summary": "Mejia Thermal Power Station — 2340 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Mejia Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6810485",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "chhabra-supercritical-thermal-power-plant-q5094738",
+    "name": "Chhabra supercritical Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 2320.0,
+    "status": "operating",
+    "operator": "Rajasthan Rajya Vidyut Utpadan Nigam",
+    "states": [
+      "rajasthan"
+    ],
+    "lon": 77.0383,
+    "lat": 24.6236,
+    "commissionedYear": null,
+    "summary": "Chhabra supercritical Thermal Power Plant — 2320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Chhabra supercritical Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q5094738",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "mauda-super-thermal-power-station-q15401797",
+    "name": "Mauda Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2320.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 79.3978,
+    "lat": 21.1797,
+    "commissionedYear": null,
+    "summary": "Mauda Super Thermal Power Station — 2320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Mauda Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15401797",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "wanakbori-thermal-power-station-q7967045",
+    "name": "Wanakbori Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2270.0,
+    "status": "operating",
+    "operator": "Gujarat State Electricity Corporation Limited",
+    "states": [],
+    "lon": 73.36064,
+    "lat": 22.87622,
+    "commissionedYear": null,
+    "summary": "Wanakbori Thermal Power Station — 2270 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Wanakbori Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7967045",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bhadla-solar-park-q28154067",
+    "name": "Bhadla solar park",
+    "fuel": "solar",
+    "capacityMw": 2245.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 71.91525,
+    "lat": 27.53967,
+    "commissionedYear": null,
+    "summary": "Bhadla solar park — 2245 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Bhadla solar park",
+        "url": "https://www.wikidata.org/wiki/Q28154067",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "farakka-super-thermal-power-station-q5434790",
+    "name": "Farakka Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2100.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 87.89417,
+    "lat": 24.7725,
+    "commissionedYear": 1986,
+    "summary": "Farakka Super Thermal Power Station — 2100 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Farakka Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q5434790",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "pavagada-solar-park-q29026621",
+    "name": "Pavagada Solar Park",
+    "fuel": "solar",
+    "capacityMw": 2050.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.4139,
+    "lat": 14.2693,
+    "commissionedYear": null,
+    "summary": "Pavagada Solar Park — 2050 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Pavagada Solar Park",
+        "url": "https://www.wikidata.org/wiki/Q29026621",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "balco-thermal-power-station-q120424181",
+    "name": "BALCO Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2010.0,
+    "status": "operating",
+    "operator": "Bharat Aluminium Company",
+    "states": [],
+    "lon": 82.74066,
+    "lat": 22.39749,
+    "commissionedYear": null,
+    "summary": "BALCO Thermal Power Station — 2010 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — BALCO Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q120424181",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kudankulam-nuclear-power-plant-q337376",
+    "name": "Kudankulam Nuclear Power Plant",
+    "fuel": "nuclear",
+    "capacityMw": 2000.0,
+    "status": "operating",
+    "operator": "Nuclear Power Corporation of India",
+    "states": [],
+    "lon": 77.7125,
+    "lat": 8.16833,
+    "commissionedYear": null,
+    "summary": "Kudankulam Nuclear Power Plant — 2000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kudankulam Nuclear Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q337376",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "simhadri-super-thermal-power-plant-q7517708",
+    "name": "Simhadri Super Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 2000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 83.0897,
+    "lat": 17.5938,
+    "commissionedYear": null,
+    "summary": "Simhadri Super Thermal Power Plant — 2000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Simhadri Super Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q7517708",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "singrauli-super-thermal-power-station-q12000573",
+    "name": "Singrauli Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 2000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.70638,
+    "lat": 24.10517,
+    "commissionedYear": null,
+    "summary": "Singrauli Super Thermal Power Station — 2000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Singrauli Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q12000573",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "subansiri-lower-dam-q1872594",
+    "name": "Subansiri Lower Dam",
+    "fuel": "hydro",
+    "capacityMw": 2000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "assam"
+    ],
+    "lon": 94.259,
+    "lat": 27.55236,
+    "commissionedYear": null,
+    "summary": "Subansiri Lower Dam — 2000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Subansiri Lower Dam",
+        "url": "https://www.wikidata.org/wiki/Q1872594",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bara-thermal-power-station-q18110236",
+    "name": "Bara Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1980.0,
+    "status": "operating",
+    "operator": "Jaypee Group",
+    "states": [],
+    "lon": 81.6579,
+    "lat": 25.1975,
+    "commissionedYear": null,
+    "summary": "Bara Thermal Power Station — 1980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Bara Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q18110236",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "barh-super-thermal-power-station-q15196740",
+    "name": "Barh Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1980.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 85.74517,
+    "lat": 25.4865,
+    "commissionedYear": 1999,
+    "summary": "Barh Super Thermal Power Station — 1980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Barh Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15196740",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ghatampur-thermal-power-station-q18125091",
+    "name": "Ghatampur Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1980.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "uttar-pradesh"
+    ],
+    "lon": 80.18848,
+    "lat": 25.97593,
+    "commissionedYear": null,
+    "summary": "Ghatampur Thermal Power Station — 1980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Ghatampur Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q18125091",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "lalitpur-thermal-power-station-q18127114",
+    "name": "Lalitpur Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1980.0,
+    "status": "operating",
+    "operator": "Lalitpur Power Generation Company Limited",
+    "states": [
+      "uttar-pradesh"
+    ],
+    "lon": 78.64602,
+    "lat": 24.79743,
+    "commissionedYear": null,
+    "summary": "Lalitpur Thermal Power Station — 1980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Lalitpur Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q18127114",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "nabinagar-super-thermal-power-project-q18128408",
+    "name": "Nabinagar Super Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 1980.0,
+    "status": "construction",
+    "operator": null,
+    "states": [
+      "bihar"
+    ],
+    "lon": 84.15711,
+    "lat": 24.77619,
+    "commissionedYear": null,
+    "summary": "Nabinagar Super Thermal Power Project — 1980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Nabinagar Super Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q18128408",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "talwandi-sabo-power-project-q16948227",
+    "name": "Talwandi Sabo Power Project",
+    "fuel": "coal",
+    "capacityMw": 1980.0,
+    "status": "construction",
+    "operator": "Punjab State Power Corporation",
+    "states": [],
+    "lon": 75.23643,
+    "lat": 29.92355,
+    "commissionedYear": 2013,
+    "summary": "Talwandi Sabo Power Project — 1980 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Talwandi Sabo Power Project",
+        "url": "https://www.wikidata.org/wiki/Q16948227",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dabhol-power-station-q5207477",
+    "name": "Dabhol Power Station",
+    "fuel": "gas",
+    "capacityMw": 1967.0,
+    "status": "operating",
+    "operator": "Ratnagiri Gas and Power",
+    "states": [
+      "maharashtra"
+    ],
+    "lon": 73.16639,
+    "lat": 17.55972,
+    "commissionedYear": null,
+    "summary": "Dabhol Power Station — 1967 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dabhol Power Station",
+        "url": "https://www.wikidata.org/wiki/Q5207477",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "north-chennai-thermal-power-station-q7054795",
+    "name": "North Chennai Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1830.0,
+    "status": "operating",
+    "operator": "Tamil Nadu Generation and Distribution Corporation",
+    "states": [],
+    "lon": 80.32667,
+    "lat": 13.2475,
+    "commissionedYear": null,
+    "summary": "North Chennai Thermal Power Station — 1830 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — North Chennai Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7054795",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ksk-mahanadi-power-project-q16976467",
+    "name": "KSK Mahanadi Power Project",
+    "fuel": "coal",
+    "capacityMw": 1800.0,
+    "status": "construction",
+    "operator": "KSK Energy Ventures Limited",
+    "states": [],
+    "lon": 82.41295,
+    "lat": 21.96173,
+    "commissionedYear": null,
+    "summary": "KSK Mahanadi Power Project — 1800 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — KSK Mahanadi Power Project",
+        "url": "https://www.wikidata.org/wiki/Q16976467",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kothagudem-thermal-power-station-q6433975",
+    "name": "Kothagudem Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1800.0,
+    "status": "operating",
+    "operator": "Telangana State Power Generation Corporation Limited",
+    "states": [],
+    "lon": 80.69,
+    "lat": 17.62,
+    "commissionedYear": null,
+    "summary": "Kothagudem Thermal Power Station — 1800 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kothagudem Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6433975",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dr-narla-tata-rao-thermal-power-station-q5304541",
+    "name": "Dr Narla Tata Rao Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1760.0,
+    "status": "operating",
+    "operator": "Andhra Pradesh Power Generation Corporation",
+    "states": [],
+    "lon": 80.54081,
+    "lat": 16.59676,
+    "commissionedYear": null,
+    "summary": "Dr Narla Tata Rao Thermal Power Station — 1760 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dr Narla Tata Rao Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q5304541",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "tanda-thermal-power-plant-q7682395",
+    "name": "Tanda thermal power plant",
+    "fuel": "coal",
+    "capacityMw": 1760.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.60018,
+    "lat": 26.5892,
+    "commissionedYear": null,
+    "summary": "Tanda thermal power plant — 1760 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Tanda thermal power plant",
+        "url": "https://www.wikidata.org/wiki/Q7682395",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ib-thermal-power-station-q11992992",
+    "name": "Ib Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1740.0,
+    "status": "operating",
+    "operator": "Odisha Power Generation Corporation",
+    "states": [],
+    "lon": 83.86248,
+    "lat": 21.69137,
+    "commissionedYear": null,
+    "summary": "Ib Thermal Power Station — 1740 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Ib Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q11992992",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "raichur-thermal-power-station-q7283704",
+    "name": "Raichur Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1720.0,
+    "status": "operating",
+    "operator": "Karnataka Power Corporation Limited",
+    "states": [],
+    "lon": 77.34194,
+    "lat": 16.355,
+    "commissionedYear": null,
+    "summary": "Raichur Thermal Power Station — 1720 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Raichur Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7283704",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bellary-thermal-power-station-q15198264",
+    "name": "Bellary Thermal Power station",
+    "fuel": "coal",
+    "capacityMw": 1700.0,
+    "status": "operating",
+    "operator": "Karnataka Power Corporation Limited",
+    "states": [],
+    "lon": 76.71772,
+    "lat": 15.19208,
+    "commissionedYear": null,
+    "summary": "Bellary Thermal Power station — 1700 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Bellary Thermal Power station",
+        "url": "https://www.wikidata.org/wiki/Q15198264",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "srisailam-dam-q1552235",
+    "name": "Srisailam Dam",
+    "fuel": "hydro",
+    "capacityMw": 1670.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 78.89722,
+    "lat": 16.08694,
+    "commissionedYear": 1960,
+    "summary": "Srisailam Dam — 1670 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Srisailam Dam",
+        "url": "https://www.wikidata.org/wiki/Q1552235",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rayalaseema-thermal-power-station-q7298370",
+    "name": "Rayalaseema Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1650.0,
+    "status": "operating",
+    "operator": "Andhra Pradesh Power Generation Corporation",
+    "states": [],
+    "lon": 78.46,
+    "lat": 14.7,
+    "commissionedYear": null,
+    "summary": "Rayalaseema Thermal Power Station — 1650 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rayalaseema Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7298370",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "darlipali-super-thermal-power-station-q24906108",
+    "name": "Darlipali Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 83.89259,
+    "lat": 21.96341,
+    "commissionedYear": null,
+    "summary": "Darlipali Super Thermal Power Station — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Darlipali Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q24906108",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gadarwara-super-thermal-power-plant-q17747196",
+    "name": "Gadarwara Super Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 78.8567,
+    "lat": 22.8561,
+    "commissionedYear": null,
+    "summary": "Gadarwara Super Thermal Power Plant — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Gadarwara Super Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q17747196",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "godda-thermal-power-station-q114045206",
+    "name": "Godda Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "jharkhand"
+    ],
+    "lon": 87.14323,
+    "lat": 24.81201,
+    "commissionedYear": null,
+    "summary": "Godda Thermal Power Station — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Godda Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q114045206",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "lara-super-thermal-power-project-q18922729",
+    "name": "LARA Super Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "construction",
+    "operator": null,
+    "states": [],
+    "lon": 83.4656,
+    "lat": 21.7492,
+    "commissionedYear": null,
+    "summary": "LARA Super Thermal Power Project — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — LARA Super Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q18922729",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sagardighi-thermal-power-station-q11999079",
+    "name": "Sagardighi Thermal Power Station.",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "operating",
+    "operator": "West Bengal Power Development Corporation Limited",
+    "states": [],
+    "lon": 88.10117,
+    "lat": 24.36825,
+    "commissionedYear": null,
+    "summary": "Sagardighi Thermal Power Station. — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sagardighi Thermal Power Station.",
+        "url": "https://www.wikidata.org/wiki/Q11999079",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sri-damodaram-sanjeevaiah-thermal-power-station-q7585812",
+    "name": "Sri Damodaram Sanjeevaiah Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "operating",
+    "operator": "Andhra Pradesh Power Generation Corporation",
+    "states": [],
+    "lon": 80.12324,
+    "lat": 14.32821,
+    "commissionedYear": null,
+    "summary": "Sri Damodaram Sanjeevaiah Thermal Power Station — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sri Damodaram Sanjeevaiah Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7585812",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "uppur-thermal-power-project-q24947558",
+    "name": "Uppur Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "construction",
+    "operator": null,
+    "states": [
+      "tamil-nadu"
+    ],
+    "lon": 78.90861,
+    "lat": 9.58483,
+    "commissionedYear": null,
+    "summary": "Uppur Thermal Power Project — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Uppur Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q24947558",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "yermarus-thermal-power-station-q19899118",
+    "name": "Yermarus Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1600.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "karnataka"
+    ],
+    "lon": 77.3525,
+    "lat": 16.29111,
+    "commissionedYear": null,
+    "summary": "Yermarus Thermal Power Station — 1600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Yermarus Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q19899118",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "feroze-gandhi-unchahar-thermal-power-plant-q5445210",
+    "name": "Feroze Gandhi Unchahar Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1550.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 81.3274,
+    "lat": 25.9146,
+    "commissionedYear": null,
+    "summary": "Feroze Gandhi Unchahar Thermal Power Plant — 1550 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Feroze Gandhi Unchahar Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q5445210",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sugen-mega-power-plant-q120079702",
+    "name": "SUGEN Mega Power Plant",
+    "fuel": "gas",
+    "capacityMw": 1530.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 72.98893,
+    "lat": 21.34055,
+    "commissionedYear": null,
+    "summary": "SUGEN Mega Power Plant — 1530 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — SUGEN Mega Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q120079702",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "indira-gandhi-super-thermal-power-project-q16934765",
+    "name": "Indira Gandhi Super Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 1500.0,
+    "status": "construction",
+    "operator": null,
+    "states": [],
+    "lon": 76.3753,
+    "lat": 28.4786,
+    "commissionedYear": null,
+    "summary": "Indira Gandhi Super Thermal Power Project — 1500 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Indira Gandhi Super Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q16934765",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "muppandal-wind-farm-q55624152",
+    "name": "Muppandal Wind Farm",
+    "fuel": "wind",
+    "capacityMw": 1500.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.59,
+    "lat": 8.25,
+    "commissionedYear": null,
+    "summary": "Muppandal Wind Farm — 1500 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Muppandal Wind Farm",
+        "url": "https://www.wikidata.org/wiki/Q55624152",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "nathpa-jhakri-hydro-power-station-q65199764",
+    "name": "Nathpa Jhakri Hydro Power station",
+    "fuel": "hydro",
+    "capacityMw": 1500.0,
+    "status": "operating",
+    "operator": "SJVN",
+    "states": [],
+    "lon": 77.70617,
+    "lat": 31.4995,
+    "commissionedYear": null,
+    "summary": "Nathpa Jhakri Hydro Power station — 1500 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Nathpa Jhakri Hydro Power station",
+        "url": "https://www.wikidata.org/wiki/Q65199764",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "pragati-iii-combined-cycle-power-plant-q7237608",
+    "name": "Pragati-III Combined Cycle Power Plant",
+    "fuel": "gas",
+    "capacityMw": 1500.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.07,
+    "lat": 28.79472,
+    "commissionedYear": null,
+    "summary": "Pragati-III Combined Cycle Power Plant — 1500 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Pragati-III Combined Cycle Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q7237608",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "tipaimukh-dam-q2884997",
+    "name": "Tipaimukh Dam",
+    "fuel": "hydro",
+    "capacityMw": 1500.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "manipur"
+    ],
+    "lon": 93.01528,
+    "lat": 24.23639,
+    "commissionedYear": null,
+    "summary": "Tipaimukh Dam — 1500 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Tipaimukh Dam",
+        "url": "https://www.wikidata.org/wiki/Q2884997",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "vallur-thermal-power-station-q16902514",
+    "name": "Vallur Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1500.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 80.3058,
+    "lat": 13.2339,
+    "commissionedYear": null,
+    "summary": "Vallur Thermal Power Station — 1500 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Vallur Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q16902514",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "lanco-kondapalli-power-plant-q11981567",
+    "name": "Lanco Kondapalli Power Plant",
+    "fuel": "gas",
+    "capacityMw": 1476.0,
+    "status": "operating",
+    "operator": "Lanco Infratech",
+    "states": [],
+    "lon": 80.55134,
+    "lat": 16.64003,
+    "commissionedYear": null,
+    "summary": "Lanco Kondapalli Power Plant — 1476 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Lanco Kondapalli Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11981567",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sardar-sarovar-dam-q2120392",
+    "name": "Sardar Sarovar Dam",
+    "fuel": "hydro",
+    "capacityMw": 1450.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 73.74722,
+    "lat": 21.83028,
+    "commissionedYear": null,
+    "summary": "Sardar Sarovar Dam — 1450 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sardar Sarovar Dam",
+        "url": "https://www.wikidata.org/wiki/Q2120392",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "mettur-thermal-power-station-q6825517",
+    "name": "Mettur Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1440.0,
+    "status": "operating",
+    "operator": "Tamil Nadu Generation and Distribution Corporation",
+    "states": [],
+    "lon": 77.81361,
+    "lat": 11.77194,
+    "commissionedYear": null,
+    "summary": "Mettur Thermal Power Station — 1440 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Mettur Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6825517",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "uchpinda-thermal-power-station-q116036357",
+    "name": "Uchpinda Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1440.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 83.12124,
+    "lat": 21.88689,
+    "commissionedYear": null,
+    "summary": "Uchpinda Thermal Power Station — 1440 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Uchpinda Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q116036357",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dgen-mega-power-plant-q120080744",
+    "name": "DGEN Mega Power Plant",
+    "fuel": "gas",
+    "capacityMw": 1400.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 72.61263,
+    "lat": 21.70572,
+    "commissionedYear": null,
+    "summary": "DGEN Mega Power Plant — 1400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — DGEN Mega Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q120080744",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rajpura-thermal-power-plant-q16964130",
+    "name": "Rajpura Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1400.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 76.57698,
+    "lat": 30.55707,
+    "commissionedYear": null,
+    "summary": "Rajpura Thermal Power Plant — 1400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rajpura Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16964130",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "tarapur-atomic-power-station-q1739475",
+    "name": "Tarapur Atomic Power Station",
+    "fuel": "nuclear",
+    "capacityMw": 1400.0,
+    "status": "operating",
+    "operator": "Nuclear Power Corporation of India",
+    "states": [],
+    "lon": 72.66111,
+    "lat": 19.82778,
+    "commissionedYear": null,
+    "summary": "Tarapur Atomic Power Station — 1400 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Tarapur Atomic Power Station",
+        "url": "https://www.wikidata.org/wiki/Q1739475",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bhakra-dam-q83436",
+    "name": "Bhakra Dam",
+    "fuel": "hydro",
+    "capacityMw": 1379.6,
+    "status": "operating",
+    "operator": "Bhakra Beas Management Board",
+    "states": [],
+    "lon": 76.43333,
+    "lat": 31.41083,
+    "commissionedYear": 1948,
+    "summary": "Bhakra Dam — 1380 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Bhakra Dam",
+        "url": "https://www.wikidata.org/wiki/Q83436",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "raikheda-power-plant-q11996994",
+    "name": "Raikheda Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1370.0,
+    "status": "operating",
+    "operator": "Adani Power",
+    "states": [],
+    "lon": 81.85495,
+    "lat": 21.45028,
+    "commissionedYear": null,
+    "summary": "Raikheda Power Plant — 1370 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Raikheda Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11996994",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "amravati-thermal-power-project-q16973684",
+    "name": "Amravati Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 1350.0,
+    "status": "construction",
+    "operator": "RattanIndia",
+    "states": [],
+    "lon": 77.90163,
+    "lat": 21.08056,
+    "commissionedYear": null,
+    "summary": "Amravati Thermal Power Project — 1350 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Amravati Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q16973684",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rattanindia-nashik-thermal-power-station-q16968877",
+    "name": "RattanIndia Nashik Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1350.0,
+    "status": "operating",
+    "operator": "RattanIndia",
+    "states": [],
+    "lon": 74.08334,
+    "lat": 19.86633,
+    "commissionedYear": null,
+    "summary": "RattanIndia Nashik Thermal Power Station — 1350 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — RattanIndia Nashik Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q16968877",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "hasdeo-thermal-power-station-q15223227",
+    "name": "Hasdeo Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1340.0,
+    "status": "operating",
+    "operator": "Chhattisgarh State Power Generation Company Limited",
+    "states": [],
+    "lon": 82.6888,
+    "lat": 22.4118,
+    "commissionedYear": null,
+    "summary": "Hasdeo Thermal Power Station — 1340 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Hasdeo Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15223227",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "khaparkheda-thermal-power-station-q6400459",
+    "name": "Khaparkheda Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1340.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [],
+    "lon": 79.12152,
+    "lat": 21.27614,
+    "commissionedYear": null,
+    "summary": "Khaparkheda Thermal Power Station — 1340 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Khaparkheda Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6400459",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sanjay-gandhi-thermal-power-station-q7418432",
+    "name": "Sanjay Gandhi Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1340.0,
+    "status": "operating",
+    "operator": "Madhya Pradesh Power Generation Company Limited",
+    "states": [],
+    "lon": 81.065,
+    "lat": 23.3058,
+    "commissionedYear": null,
+    "summary": "Sanjay Gandhi Thermal Power Station — 1340 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sanjay Gandhi Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7418432",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "satpura-thermal-power-station-q7426453",
+    "name": "Satpura Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1330.0,
+    "status": "operating",
+    "operator": "Madhya Pradesh Power Generation Company Limited",
+    "states": [],
+    "lon": 78.17476,
+    "lat": 22.11253,
+    "commissionedYear": null,
+    "summary": "Satpura Thermal Power Station — 1330 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Satpura Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7426453",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "chausa-thermal-power-plant-q85749693",
+    "name": "Chausa thermal power plant",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "SJVN",
+    "states": [],
+    "lon": 83.88264,
+    "lat": 25.4622,
+    "commissionedYear": null,
+    "summary": "Chausa thermal power plant — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Chausa thermal power plant",
+        "url": "https://www.wikidata.org/wiki/Q85749693",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jaypee-nigrie-supercritical-thermal-power-plant-q119666279",
+    "name": "Jaypee Nigrie Supercritical Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Jaiprakash Power Ventures Limited",
+    "states": [],
+    "lon": 81.90504,
+    "lat": 24.1498,
+    "commissionedYear": null,
+    "summary": "Jaypee Nigrie Supercritical Thermal Power Plant — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jaypee Nigrie Supercritical Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q119666279",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jhajjar-power-station-q11978559",
+    "name": "Jhajjar Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 76.35139,
+    "lat": 28.48917,
+    "commissionedYear": null,
+    "summary": "Jhajjar Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jhajjar Power Station",
+        "url": "https://www.wikidata.org/wiki/Q11978559",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "katwa-super-thermal-power-station-q24937165",
+    "name": "Katwa Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 88.07722,
+    "lat": 23.60222,
+    "commissionedYear": null,
+    "summary": "Katwa Super Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Katwa Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q24937165",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kawai-thermal-power-station-q15991682",
+    "name": "Kawai Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Adani Power",
+    "states": [],
+    "lon": 76.73638,
+    "lat": 24.7776,
+    "commissionedYear": null,
+    "summary": "Kawai Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kawai Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15991682",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "khargone-super-thermal-power-station-q20706924",
+    "name": "Khargone Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 75.84389,
+    "lat": 22.05694,
+    "commissionedYear": null,
+    "summary": "Khargone Super Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Khargone Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q20706924",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "khurja-super-thermal-power-plant-q56274878",
+    "name": "Khurja Super Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.90319,
+    "lat": 28.16676,
+    "commissionedYear": null,
+    "summary": "Khurja Super Thermal Power Plant — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Khurja Super Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q56274878",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "lanco-babandh-power-plant-q11959949",
+    "name": "Lanco Babandh Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Lanco Infratech",
+    "states": [],
+    "lon": 85.29581,
+    "lat": 20.82679,
+    "commissionedYear": null,
+    "summary": "Lanco Babandh Power Plant — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Lanco Babandh Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11959949",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "lanco-vidarbha-thermal-power-plant-q12009684",
+    "name": "Lanco Vidarbha Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Lanco Infratech",
+    "states": [],
+    "lon": 78.48642,
+    "lat": 20.82242,
+    "commissionedYear": null,
+    "summary": "Lanco Vidarbha Thermal Power Plant — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Lanco Vidarbha Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q12009684",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "meja-thermal-power-station-q18127969",
+    "name": "Meja Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "uttar-pradesh"
+    ],
+    "lon": 81.94072,
+    "lat": 25.14569,
+    "commissionedYear": null,
+    "summary": "Meja Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Meja Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q18127969",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "painampuram-thermal-power-station-q119998705",
+    "name": "Painampuram Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Sembcorp Energy India Limited",
+    "states": [],
+    "lon": 80.14153,
+    "lat": 14.32953,
+    "commissionedYear": null,
+    "summary": "Painampuram Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Painampuram Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q119998705",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sembcorp-gayatri-power-limited-q119998670",
+    "name": "Sembcorp Gayatri Power Limited",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Sembcorp Energy India Limited",
+    "states": [],
+    "lon": 80.14491,
+    "lat": 14.35162,
+    "commissionedYear": null,
+    "summary": "Sembcorp Gayatri Power Limited — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sembcorp Gayatri Power Limited",
+        "url": "https://www.wikidata.org/wiki/Q119998670",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "solapur-super-thermal-power-station-q17086365",
+    "name": "Solapur Super Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 75.9831,
+    "lat": 17.5544,
+    "commissionedYear": null,
+    "summary": "Solapur Super Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Solapur Super Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q17086365",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "udangudi-thermal-power-station-q119592190",
+    "name": "Udangudi Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1320.0,
+    "status": "operating",
+    "operator": "Tamil Nadu Generation and Distribution Corporation",
+    "states": [],
+    "lon": 78.06051,
+    "lat": 8.43718,
+    "commissionedYear": null,
+    "summary": "Udangudi Thermal Power Station — 1320 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Udangudi Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q119592190",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "harduaganj-thermal-power-station-q5656355",
+    "name": "Harduaganj Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1270.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 78.13,
+    "lat": 28.0175,
+    "commissionedYear": null,
+    "summary": "Harduaganj Thermal Power Station — 1270 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Harduaganj Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q5656355",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kota-super-thermal-power-plant-q6433826",
+    "name": "Kota Super Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1240.0,
+    "status": "operating",
+    "operator": "Rajasthan Rajya Vidyut Utpadan Nigam",
+    "states": [
+      "rajasthan"
+    ],
+    "lon": 75.8169,
+    "lat": 25.1717,
+    "commissionedYear": null,
+    "summary": "Kota Super Thermal Power Plant — 1240 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kota Super Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q6433826",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "vedanta-jharsuguda-captive-power-plant-q16944537",
+    "name": "Vedanta Jharsuguda Captive Power Plant",
+    "fuel": "other",
+    "capacityMw": 1215.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 84.04183,
+    "lat": 21.81675,
+    "commissionedYear": null,
+    "summary": "Vedanta Jharsuguda Captive Power Plant — 1215 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Vedanta Jharsuguda Captive Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16944537",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bhusawal-thermal-power-station-q4902216",
+    "name": "Bhusawal Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1210.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [],
+    "lon": 75.84656,
+    "lat": 21.04381,
+    "commissionedYear": null,
+    "summary": "Bhusawal Thermal Power Station — 1210 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Bhusawal Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q4902216",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "angul-thermal-power-station-q17049314",
+    "name": "Angul Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 84.98552,
+    "lat": 21.12624,
+    "commissionedYear": null,
+    "summary": "Angul Thermal Power Station — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Angul Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q17049314",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "anuppur-thermal-power-project-q19456858",
+    "name": "Anuppur Thermal Power Project",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "construction",
+    "operator": "Hindustan Powerprojects",
+    "states": [
+      "madhya-pradesh"
+    ],
+    "lon": 81.7854,
+    "lat": 23.06508,
+    "commissionedYear": null,
+    "summary": "Anuppur Thermal Power Project — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Anuppur Thermal Power Project",
+        "url": "https://www.wikidata.org/wiki/Q19456858",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dbpl-baradarha-thermal-power-station-q19891267",
+    "name": "DBPL Baradarha Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "chhattisgarh"
+    ],
+    "lon": 83.18737,
+    "lat": 21.91042,
+    "commissionedYear": null,
+    "summary": "DBPL Baradarha Thermal Power Station — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — DBPL Baradarha Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q19891267",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "essar-salaya-power-plant-q16943918",
+    "name": "Essar Salaya Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": "Essar Energy",
+    "states": [],
+    "lon": 69.70991,
+    "lat": 22.30541,
+    "commissionedYear": null,
+    "summary": "Essar Salaya Power Plant — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Essar Salaya Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16943918",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jsw-ratnagiri-power-station-q16919014",
+    "name": "JSW Ratnagiri Power Station",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 73.21268,
+    "lat": 17.29704,
+    "commissionedYear": 2007,
+    "summary": "JSW Ratnagiri Power Station — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — JSW Ratnagiri Power Station",
+        "url": "https://www.wikidata.org/wiki/Q16919014",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "lanco-anpara-power-plant-q11983043",
+    "name": "Lanco Anpara Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.79755,
+    "lat": 24.20446,
+    "commissionedYear": null,
+    "summary": "Lanco Anpara Power Plant — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Lanco Anpara Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11983043",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "mahan-power-plant-q16946943",
+    "name": "Mahan Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": "Adani Power",
+    "states": [],
+    "lon": 82.41607,
+    "lat": 24.00766,
+    "commissionedYear": null,
+    "summary": "Mahan Power Plant — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Mahan Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16946943",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "raghunathpur-thermal-power-station-q16963844",
+    "name": "Raghunathpur Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": "Damodar Valley Corporation",
+    "states": [],
+    "lon": 86.66667,
+    "lat": 23.53333,
+    "commissionedYear": null,
+    "summary": "Raghunathpur Thermal Power Station — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Raghunathpur Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q16963844",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rajiv-gandhi-thermal-power-station-q7286221",
+    "name": "Rajiv Gandhi Thermal Power Station",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": "Haryana Power Generation Corporation",
+    "states": [],
+    "lon": 75.85989,
+    "lat": 29.34716,
+    "commissionedYear": null,
+    "summary": "Rajiv Gandhi Thermal Power Station — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rajiv Gandhi Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7286221",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rauza-thermal-power-plant-q11998427",
+    "name": "Rauza Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": "Reliance Power",
+    "states": [
+      "uttar-pradesh"
+    ],
+    "lon": 79.9374,
+    "lat": 27.8186,
+    "commissionedYear": null,
+    "summary": "Rauza Thermal Power Plant — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rauza Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11998427",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "teesta-iii-hydropower-plant-q56368296",
+    "name": "Teesta III Hydropower Plant",
+    "fuel": "hydro",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 88.54169,
+    "lat": 27.52767,
+    "commissionedYear": null,
+    "summary": "Teesta III Hydropower Plant — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Teesta III Hydropower Plant",
+        "url": "https://www.wikidata.org/wiki/Q56368296",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "udupi-thermal-power-plant-q11990788",
+    "name": "Udupi Thermal Power Plant",
+    "fuel": "coal",
+    "capacityMw": 1200.0,
+    "status": "operating",
+    "operator": "Adani Power",
+    "states": [],
+    "lon": 74.8,
+    "lat": 13.15972,
+    "commissionedYear": null,
+    "summary": "Udupi Thermal Power Plant — 1200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Udupi Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11990788",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kakrapar-atomic-power-station-q1739415",
+    "name": "Kakrapar Atomic Power Station",
+    "fuel": "nuclear",
+    "capacityMw": 1140.0,
+    "status": "operating",
+    "operator": "Nuclear Power Corporation of India",
+    "states": [],
+    "lon": 73.35,
+    "lat": 21.23861,
+    "commissionedYear": null,
+    "summary": "Kakrapar Atomic Power Station — 1140 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kakrapar Atomic Power Station",
+        "url": "https://www.wikidata.org/wiki/Q1739415",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rajasthan-atomic-power-station-q250830",
+    "name": "Rajasthan Atomic Power Station",
+    "fuel": "nuclear",
+    "capacityMw": 1080.0,
+    "status": "operating",
+    "operator": "Nuclear Power Corporation of India",
+    "states": [],
+    "lon": 75.61389,
+    "lat": 24.87222,
+    "commissionedYear": 1963,
+    "summary": "Rajasthan Atomic Power Station — 1080 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rajasthan Atomic Power Station",
+        "url": "https://www.wikidata.org/wiki/Q250830",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jaisalmer-wind-park-q6124268",
+    "name": "Jaisalmer Wind Park",
+    "fuel": "wind",
+    "capacityMw": 1064.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 70.87222,
+    "lat": 26.94444,
+    "commissionedYear": 2001,
+    "summary": "Jaisalmer Wind Park — 1064 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jaisalmer Wind Park",
+        "url": "https://www.wikidata.org/wiki/Q6124268",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "karcham-wangtoo-hydroelectric-plant-q13447506",
+    "name": "Karcham Wangtoo Hydroelectric Plant",
+    "fuel": "hydro",
+    "capacityMw": 1045.0,
+    "status": "operating",
+    "operator": "JSW Energy",
+    "states": [
+      "himachal-pradesh"
+    ],
+    "lon": 78.01522,
+    "lat": 31.5432,
+    "commissionedYear": 2005,
+    "summary": "Karcham Wangtoo Hydroelectric Plant — 1045 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Karcham Wangtoo Hydroelectric Plant",
+        "url": "https://www.wikidata.org/wiki/Q13447506",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "sharavathi-hydro-power-station-q12000161",
+    "name": "Sharavathi hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 1035.0,
+    "status": "operating",
+    "operator": "Karnataka Power Corporation Limited",
+    "states": [],
+    "lon": 74.76744,
+    "lat": 14.23356,
+    "commissionedYear": null,
+    "summary": "Sharavathi hydro power station — 1035 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Sharavathi hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q12000161",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "indirasagar-power-house-q56368136",
+    "name": "Indirasagar Power House",
+    "fuel": "hydro",
+    "capacityMw": 1000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 76.46942,
+    "lat": 22.28872,
+    "commissionedYear": null,
+    "summary": "Indirasagar Power House — 1000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Indirasagar Power House",
+        "url": "https://www.wikidata.org/wiki/Q56368136",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kadapa-ultra-mega-solar-park-q29467239",
+    "name": "Kadapa Ultra Mega Solar Park",
+    "fuel": "solar",
+    "capacityMw": 1000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 78.27716,
+    "lat": 14.9197,
+    "commissionedYear": null,
+    "summary": "Kadapa Ultra Mega Solar Park — 1000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kadapa Ultra Mega Solar Park",
+        "url": "https://www.wikidata.org/wiki/Q29467239",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "koyna-iv-hydro-power-station-q56367896",
+    "name": "Koyna IV hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 1000.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [],
+    "lon": 73.68344,
+    "lat": 17.46061,
+    "commissionedYear": null,
+    "summary": "Koyna IV hydro power station — 1000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Koyna IV hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q56367896",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kurnool-ultra-mega-solar-park-q29467237",
+    "name": "Kurnool Ultra Mega Solar Park",
+    "fuel": "solar",
+    "capacityMw": 1000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 78.28375,
+    "lat": 15.68152,
+    "commissionedYear": null,
+    "summary": "Kurnool Ultra Mega Solar Park — 1000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kurnool Ultra Mega Solar Park",
+        "url": "https://www.wikidata.org/wiki/Q29467237",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "pakal-dul-dam-q17052876",
+    "name": "Pakal Dul Dam",
+    "fuel": "hydro",
+    "capacityMw": 1000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "jammu-and-kashmir"
+    ],
+    "lon": 75.8136,
+    "lat": 33.4572,
+    "commissionedYear": 2018,
+    "summary": "Pakal Dul Dam — 1000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Pakal Dul Dam",
+        "url": "https://www.wikidata.org/wiki/Q17052876",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "tehri-dam-q69091",
+    "name": "Tehri Dam",
+    "fuel": "hydro",
+    "capacityMw": 1000.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "uttaranchal"
+    ],
+    "lon": 78.48056,
+    "lat": 30.37778,
+    "commissionedYear": null,
+    "summary": "Tehri Dam — 1000 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Tehri Dam",
+        "url": "https://www.wikidata.org/wiki/Q69091",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dehar-power-plant-q11965021",
+    "name": "Dehar Power Plant",
+    "fuel": "hydro",
+    "capacityMw": 990.0,
+    "status": "operating",
+    "operator": "Bhakra Beas Management Board",
+    "states": [],
+    "lon": 76.86866,
+    "lat": 31.41314,
+    "commissionedYear": null,
+    "summary": "Dehar Power Plant — 990 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dehar Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11965021",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "aditya-captive-power-plant-q56276849",
+    "name": "Aditya Captive Power Plant",
+    "fuel": "other",
+    "capacityMw": 900.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 84.0153,
+    "lat": 21.7235,
+    "commissionedYear": null,
+    "summary": "Aditya Captive Power Plant — 900 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Aditya Captive Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q56276849",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "baglihar-dam-q460350",
+    "name": "Baglihar Dam",
+    "fuel": "hydro",
+    "capacityMw": 900.0,
+    "status": "operating",
+    "operator": "Jammu and Kashmir State Power Development Corporation",
+    "states": [
+      "jammu-and-kashmir"
+    ],
+    "lon": 75.32778,
+    "lat": 33.16194,
+    "commissionedYear": 1999,
+    "summary": "Baglihar Dam — 900 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Baglihar Dam",
+        "url": "https://www.wikidata.org/wiki/Q460350",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "nagjhari-hydroelectric-power-station-q19382498",
+    "name": "Nagjhari hydroelectric power station",
+    "fuel": "hydro",
+    "capacityMw": 900.0,
+    "status": "operating",
+    "operator": "Karnataka Power Corporation Limited",
+    "states": [],
+    "lon": 74.64744,
+    "lat": 15.07858,
+    "commissionedYear": 1974,
+    "summary": "Nagjhari hydroelectric power station — 900 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Nagjhari hydroelectric power station",
+        "url": "https://www.wikidata.org/wiki/Q19382498",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "purulia-pumped-storage-power-station-q11996504",
+    "name": "Purulia Pumped Storage Power Station",
+    "fuel": "other",
+    "capacityMw": 900.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 86.09147,
+    "lat": 23.19311,
+    "commissionedYear": null,
+    "summary": "Purulia Pumped Storage Power Station — 900 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Purulia Pumped Storage Power Station",
+        "url": "https://www.wikidata.org/wiki/Q11996504",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kaiga-atomic-power-station-q1739416",
+    "name": "Kaiga Atomic Power Station..",
+    "fuel": "nuclear",
+    "capacityMw": 880.0,
+    "status": "operating",
+    "operator": "Nuclear Power Corporation of India",
+    "states": [],
+    "lon": 74.43889,
+    "lat": 14.86667,
+    "commissionedYear": null,
+    "summary": "Kaiga Atomic Power Station.. — 880 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kaiga Atomic Power Station..",
+        "url": "https://www.wikidata.org/wiki/Q1739416",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ratle-hydroelectric-plant-q16249756",
+    "name": "Ratle Hydroelectric Plant",
+    "fuel": "hydro",
+    "capacityMw": 850.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 75.80836,
+    "lat": 33.17725,
+    "commissionedYear": 2018,
+    "summary": "Ratle Hydroelectric Plant — 850 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Ratle Hydroelectric Plant",
+        "url": "https://www.wikidata.org/wiki/Q16249756",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "renusagar-power-plant-q16910964",
+    "name": "Renusagar Power Plant",
+    "fuel": "other",
+    "capacityMw": 840.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.792,
+    "lat": 24.1816,
+    "commissionedYear": null,
+    "summary": "Renusagar Power Plant — 840 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Renusagar Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16910964",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "nagarjuna-sagar-dam-q1112896",
+    "name": "Nagarjuna Sagar Dam",
+    "fuel": "hydro",
+    "capacityMw": 815.6,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "telangana"
+    ],
+    "lon": 79.31222,
+    "lat": 16.57667,
+    "commissionedYear": null,
+    "summary": "Nagarjuna Sagar Dam — 816 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Nagarjuna Sagar Dam",
+        "url": "https://www.wikidata.org/wiki/Q1112896",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "koldam-hydroelectric-power-station-q65199789",
+    "name": "Koldam hydroelectric power station",
+    "fuel": "hydro",
+    "capacityMw": 800.0,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 76.87594,
+    "lat": 31.38208,
+    "commissionedYear": 2000,
+    "summary": "Koldam hydroelectric power station — 800 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Koldam hydroelectric power station",
+        "url": "https://www.wikidata.org/wiki/Q65199789",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "parbati-ii-hydro-power-station-q65199809",
+    "name": "Parbati II hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 800.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.32753,
+    "lat": 31.7835,
+    "commissionedYear": 2009,
+    "summary": "Parbati II hydro power station — 800 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Parbati II hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q65199809",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "moolamattom-hydro-power-station-q13114204",
+    "name": "Moolamattom hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 780.0,
+    "status": "operating",
+    "operator": "Kerala State Electricity Board",
+    "states": [],
+    "lon": 76.85962,
+    "lat": 9.78909,
+    "commissionedYear": null,
+    "summary": "Moolamattom hydro power station — 780 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Moolamattom hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q13114204",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rajahmundry-power-plant-q11996996",
+    "name": "Rajahmundry Power Plant",
+    "fuel": "gas",
+    "capacityMw": 768.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 81.81051,
+    "lat": 16.92476,
+    "commissionedYear": null,
+    "summary": "Rajahmundry Power Plant — 768 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rajahmundry Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11996996",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rewa-ultra-mega-solar-q24929801",
+    "name": "Rewa Ultra Mega Solar",
+    "fuel": "solar",
+    "capacityMw": 750.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 81.5744,
+    "lat": 24.4802,
+    "commissionedYear": null,
+    "summary": "Rewa Ultra Mega Solar — 750 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rewa Ultra Mega Solar",
+        "url": "https://www.wikidata.org/wiki/Q24929801",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ongc-tripura-power-plant-q16896197",
+    "name": "ONGC Tripura Power Plant",
+    "fuel": "gas",
+    "capacityMw": 726.6,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 91.43859,
+    "lat": 23.49833,
+    "commissionedYear": null,
+    "summary": "ONGC Tripura Power Plant — 727 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — ONGC Tripura Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16896197",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gspc-pipavav-power-station-q120422842",
+    "name": "GSPC Pipavav Power Station",
+    "fuel": "gas",
+    "capacityMw": 702.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 71.46913,
+    "lat": 20.89849,
+    "commissionedYear": null,
+    "summary": "GSPC Pipavav Power Station — 702 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — GSPC Pipavav Power Station",
+        "url": "https://www.wikidata.org/wiki/Q120422842",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "salal-hydroelectric-power-station-q7403509",
+    "name": "Salal Hydroelectric Power Station",
+    "fuel": "hydro",
+    "capacityMw": 690.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 74.80964,
+    "lat": 33.13997,
+    "commissionedYear": null,
+    "summary": "Salal Hydroelectric Power Station — 690 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Salal Hydroelectric Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7403509",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "uran-gas-turbine-power-station-q15991528",
+    "name": "Uran Gas Turbine Power Station",
+    "fuel": "gas",
+    "capacityMw": 672.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [],
+    "lon": 72.97021,
+    "lat": 18.88144,
+    "commissionedYear": null,
+    "summary": "Uran Gas Turbine Power Station — 672 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Uran Gas Turbine Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15991528",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ntpc-auraiya-gas-power-station-q4822081",
+    "name": "NTPC Auraiya Gas Power Station",
+    "fuel": "gas",
+    "capacityMw": 663.4,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 79.5278,
+    "lat": 26.6286,
+    "commissionedYear": null,
+    "summary": "NTPC Auraiya Gas Power Station — 663 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — NTPC Auraiya Gas Power Station",
+        "url": "https://www.wikidata.org/wiki/Q4822081",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jhanor-gandhar-thermal-power-station-q6190893",
+    "name": "Jhanor-Gandhar Thermal Power Station",
+    "fuel": "gas",
+    "capacityMw": 657.4,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 73.11394,
+    "lat": 21.82415,
+    "commissionedYear": null,
+    "summary": "Jhanor-Gandhar Thermal Power Station — 657 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jhanor-Gandhar Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6190893",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kawas-thermal-power-station-q6379713",
+    "name": "Kawas Thermal Power Station",
+    "fuel": "gas",
+    "capacityMw": 656.2,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 72.6889,
+    "lat": 21.1706,
+    "commissionedYear": null,
+    "summary": "Kawas Thermal Power Station — 656 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kawas Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q6379713",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "paguthan-combined-cycle-power-plant-q11994626",
+    "name": "Paguthan Combined Cycle Power Plant",
+    "fuel": "gas",
+    "capacityMw": 655.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "gujarat"
+    ],
+    "lon": 72.97904,
+    "lat": 21.78063,
+    "commissionedYear": null,
+    "summary": "Paguthan Combined Cycle Power Plant — 655 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Paguthan Combined Cycle Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11994626",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gujarat-solar-park-1-q65117789",
+    "name": "Gujarat solar park 1",
+    "fuel": "solar",
+    "capacityMw": 615.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 71.20608,
+    "lat": 23.90294,
+    "commissionedYear": null,
+    "summary": "Gujarat solar park 1 — 615 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Gujarat solar park 1",
+        "url": "https://www.wikidata.org/wiki/Q65117789",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "essar-vadinar-power-plant-q16908984",
+    "name": "Essar Vadinar Power Plant",
+    "fuel": "other",
+    "capacityMw": 612.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 69.7378,
+    "lat": 22.32457,
+    "commissionedYear": null,
+    "summary": "Essar Vadinar Power Plant — 612 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Essar Vadinar Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16908984",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "indravati-power-plant-q11977045",
+    "name": "Indravati power plant",
+    "fuel": "hydro",
+    "capacityMw": 600.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.85929,
+    "lat": 19.42696,
+    "commissionedYear": 1978,
+    "summary": "Indravati power plant — 600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Indravati power plant",
+        "url": "https://www.wikidata.org/wiki/Q11977045",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kameng-hydro-power-station-q56368383",
+    "name": "Kameng hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 600.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 92.68289,
+    "lat": 27.16478,
+    "commissionedYear": null,
+    "summary": "Kameng hydro power station — 600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kameng hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q56368383",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kishau-dam-q17065743",
+    "name": "Kishau Dam",
+    "fuel": "hydro",
+    "capacityMw": 600.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "uttaranchal"
+    ],
+    "lon": 77.7044,
+    "lat": 30.7498,
+    "commissionedYear": null,
+    "summary": "Kishau Dam — 600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kishau Dam",
+        "url": "https://www.wikidata.org/wiki/Q17065743",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "koyna-dam-q1785742",
+    "name": "Koyna Dam",
+    "fuel": "hydro",
+    "capacityMw": 600.0,
+    "status": "operating",
+    "operator": "Maharashtra State Power Generation Company Limited",
+    "states": [
+      "maharashtra"
+    ],
+    "lon": 73.75222,
+    "lat": 17.40167,
+    "commissionedYear": null,
+    "summary": "Koyna Dam — 600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Koyna Dam",
+        "url": "https://www.wikidata.org/wiki/Q1785742",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "loharinag-pala-hydro-power-project-q19380121",
+    "name": "Loharinag Pala Hydro Power Project",
+    "fuel": "hydro",
+    "capacityMw": 600.0,
+    "status": "construction",
+    "operator": null,
+    "states": [],
+    "lon": 78.61806,
+    "lat": 30.81833,
+    "commissionedYear": null,
+    "summary": "Loharinag Pala Hydro Power Project — 600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Loharinag Pala Hydro Power Project",
+        "url": "https://www.wikidata.org/wiki/Q19380121",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ranjit-sagar-hydro-power-station-q65199065",
+    "name": "Ranjit Sagar hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 600.0,
+    "status": "operating",
+    "operator": "Punjab State Power Corporation",
+    "states": [],
+    "lon": 75.73125,
+    "lat": 32.43969,
+    "commissionedYear": null,
+    "summary": "Ranjit Sagar hydro power station — 600 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Ranjit Sagar hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q65199065",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dhuvaran-thermal-power-station-q17747140",
+    "name": "Dhuvaran Thermal Power Station",
+    "fuel": "gas",
+    "capacityMw": 595.0,
+    "status": "operating",
+    "operator": "Gujarat State Electricity Corporation Limited",
+    "states": [],
+    "lon": 72.75286,
+    "lat": 22.23959,
+    "commissionedYear": null,
+    "summary": "Dhuvaran Thermal Power Station — 595 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dhuvaran Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q17747140",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dhuvaran-gas-based-ccpp-q16947651",
+    "name": "Dhuvaran Gas Based CCPP",
+    "fuel": "gas",
+    "capacityMw": 594.7,
+    "status": "operating",
+    "operator": "Gujarat State Electricity Corporation Limited",
+    "states": [
+      "gujarat"
+    ],
+    "lon": 72.7525,
+    "lat": 22.2398,
+    "commissionedYear": null,
+    "summary": "Dhuvaran Gas Based CCPP — 595 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dhuvaran Gas Based CCPP",
+        "url": "https://www.wikidata.org/wiki/Q16947651",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "chamera-i-hydro-power-station-q65199086",
+    "name": "Chamera I hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 540.0,
+    "status": "operating",
+    "operator": "NHPC Limited",
+    "states": [],
+    "lon": 75.91903,
+    "lat": 32.61786,
+    "commissionedYear": 1985,
+    "summary": "Chamera I hydro power station — 540 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Chamera I hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q65199086",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "omkareshwar-dam-q19320716",
+    "name": "Omkareshwar Dam",
+    "fuel": "hydro",
+    "capacityMw": 520.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "madhya-pradesh"
+    ],
+    "lon": 76.163,
+    "lat": 22.2437,
+    "commissionedYear": null,
+    "summary": "Omkareshwar Dam — 520 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Omkareshwar Dam",
+        "url": "https://www.wikidata.org/wiki/Q19320716",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "parbati-iii-hydro-power-station-q65199812",
+    "name": "Parbati III hydro power station",
+    "fuel": "hydro",
+    "capacityMw": 520.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.24236,
+    "lat": 31.75044,
+    "commissionedYear": null,
+    "summary": "Parbati III hydro power station — 520 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Parbati III hydro power station",
+        "url": "https://www.wikidata.org/wiki/Q65199812",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "tapovan-vishnugad-hydropower-plant-q24948031",
+    "name": "Tapovan Vishnugad Hydropower Plant",
+    "fuel": "hydro",
+    "capacityMw": 520.0,
+    "status": "operating",
+    "operator": null,
+    "states": [
+      "uttaranchal"
+    ],
+    "lon": 79.62753,
+    "lat": 30.49414,
+    "commissionedYear": 2013,
+    "summary": "Tapovan Vishnugad Hydropower Plant — 520 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Tapovan Vishnugad Hydropower Plant",
+        "url": "https://www.wikidata.org/wiki/Q24948031",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "essar-hazira-power-plant-q16894378",
+    "name": "Essar Hazira Power Plant",
+    "fuel": "gas",
+    "capacityMw": 515.0,
+    "status": "operating",
+    "operator": "Essar Energy",
+    "states": [],
+    "lon": 72.65638,
+    "lat": 21.11307,
+    "commissionedYear": null,
+    "summary": "Essar Hazira Power Plant — 515 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Essar Hazira Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16894378",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "balimela-hydro-power-plant-q11960081",
+    "name": "Balimela hydro power plant",
+    "fuel": "hydro",
+    "capacityMw": 510.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 82.06038,
+    "lat": 18.20745,
+    "commissionedYear": null,
+    "summary": "Balimela hydro power plant — 510 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Balimela hydro power plant",
+        "url": "https://www.wikidata.org/wiki/Q11960081",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "teesta-v-hydroelectric-power-station-q12005336",
+    "name": "Teesta V hydroelectric power station",
+    "fuel": "hydro",
+    "capacityMw": 510.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 88.46053,
+    "lat": 27.25233,
+    "commissionedYear": null,
+    "summary": "Teesta V hydroelectric power station — 510 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Teesta V hydroelectric power station",
+        "url": "https://www.wikidata.org/wiki/Q12005336",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "hirakud-captive-power-plant-q16917818",
+    "name": "Hirakud Captive Power Plant",
+    "fuel": "other",
+    "capacityMw": 467.5,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 83.90865,
+    "lat": 21.52976,
+    "commissionedYear": null,
+    "summary": "Hirakud Captive Power Plant — 468 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Hirakud Captive Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16917818",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gautami-combined-cycle-power-plant-q16889538",
+    "name": "Gautami Combined Cycle Power Plant",
+    "fuel": "gas",
+    "capacityMw": 464.0,
+    "status": "operating",
+    "operator": "GVK",
+    "states": [],
+    "lon": 82.12903,
+    "lat": 17.03888,
+    "commissionedYear": null,
+    "summary": "Gautami Combined Cycle Power Plant — 464 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Gautami Combined Cycle Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q16889538",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "jegurupadu-combined-cycle-power-plant-q11978364",
+    "name": "Jegurupadu Combined Cycle Power Plant",
+    "fuel": "gas",
+    "capacityMw": 445.0,
+    "status": "operating",
+    "operator": "GVK",
+    "states": [],
+    "lon": 81.86038,
+    "lat": 16.93178,
+    "commissionedYear": null,
+    "summary": "Jegurupadu Combined Cycle Power Plant — 445 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Jegurupadu Combined Cycle Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11978364",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "konaseema-gas-power-q120451102",
+    "name": "Konaseema Gas Power",
+    "fuel": "gas",
+    "capacityMw": 445.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 81.86261,
+    "lat": 16.7349,
+    "commissionedYear": null,
+    "summary": "Konaseema Gas Power — 445 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Konaseema Gas Power",
+        "url": "https://www.wikidata.org/wiki/Q120451102",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "madras-atomic-power-station-q972715",
+    "name": "Madras Atomic Power Station",
+    "fuel": "nuclear",
+    "capacityMw": 440.0,
+    "status": "operating",
+    "operator": "Bhavini",
+    "states": [],
+    "lon": 80.175,
+    "lat": 12.55833,
+    "commissionedYear": null,
+    "summary": "Madras Atomic Power Station — 440 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Madras Atomic Power Station",
+        "url": "https://www.wikidata.org/wiki/Q972715",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "narora-atomic-power-station-q1312991",
+    "name": "Narora Atomic Power Station",
+    "fuel": "nuclear",
+    "capacityMw": 440.0,
+    "status": "operating",
+    "operator": "Nuclear Power Corporation of India",
+    "states": [],
+    "lon": 78.40833,
+    "lat": 28.15833,
+    "commissionedYear": null,
+    "summary": "Narora Atomic Power Station — 440 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Narora Atomic Power Station",
+        "url": "https://www.wikidata.org/wiki/Q1312991",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "kashipur-sravanthi-power-station-q119661928",
+    "name": "Kashipur Sravanthi Power Station",
+    "fuel": "gas",
+    "capacityMw": 439.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 78.97494,
+    "lat": 29.15503,
+    "commissionedYear": null,
+    "summary": "Kashipur Sravanthi Power Station — 439 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Kashipur Sravanthi Power Station",
+        "url": "https://www.wikidata.org/wiki/Q119661928",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "faridabad-thermal-power-plant-q5435280",
+    "name": "Faridabad Thermal Power Plant",
+    "fuel": "gas",
+    "capacityMw": 431.6,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.3583,
+    "lat": 28.3461,
+    "commissionedYear": null,
+    "summary": "Faridabad Thermal Power Plant — 432 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Faridabad Thermal Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q5435280",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "anta-thermal-power-station-q4770874",
+    "name": "Anta Thermal Power Station",
+    "fuel": "gas",
+    "capacityMw": 419.3,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 76.31944,
+    "lat": 25.18389,
+    "commissionedYear": null,
+    "summary": "Anta Thermal Power Station — 419 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Anta Thermal Power Station",
+        "url": "https://www.wikidata.org/wiki/Q4770874",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "vemagiri-power-plant-q119629819",
+    "name": "Vemagiri Power Plant",
+    "fuel": "gas",
+    "capacityMw": 388.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 81.81301,
+    "lat": 16.92472,
+    "commissionedYear": null,
+    "summary": "Vemagiri Power Plant — 388 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Vemagiri Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q119629819",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "utran-gas-based-power-station-q16963944",
+    "name": "Utran Gas Based Power Station",
+    "fuel": "gas",
+    "capacityMw": 374.0,
+    "status": "operating",
+    "operator": "Gujarat State Electricity Corporation Limited",
+    "states": [],
+    "lon": 72.87091,
+    "lat": 21.22877,
+    "commissionedYear": null,
+    "summary": "Utran Gas Based Power Station — 374 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Utran Gas Based Power Station",
+        "url": "https://www.wikidata.org/wiki/Q16963944",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "rajiv-gandhi-combined-cycle-power-plant-q7286193",
+    "name": "Rajiv Gandhi Combined Cycle Power Plant",
+    "fuel": "gas",
+    "capacityMw": 359.6,
+    "status": "operating",
+    "operator": "NTPC Limited",
+    "states": [],
+    "lon": 76.43028,
+    "lat": 9.23889,
+    "commissionedYear": null,
+    "summary": "Rajiv Gandhi Combined Cycle Power Plant — 360 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Rajiv Gandhi Combined Cycle Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q7286193",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "bpscl-power-plant-q15991696",
+    "name": "BPSCL Power Plant",
+    "fuel": "other",
+    "capacityMw": 338.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 86.093,
+    "lat": 23.686,
+    "commissionedYear": null,
+    "summary": "BPSCL Power Plant — 338 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — BPSCL Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q15991696",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "dholpur-combined-cycle-power-station-q15991671",
+    "name": "Dholpur Combined Cycle Power Station",
+    "fuel": "gas",
+    "capacityMw": 330.0,
+    "status": "operating",
+    "operator": "Rajasthan Rajya Vidyut Utpadan Nigam",
+    "states": [],
+    "lon": 77.84894,
+    "lat": 26.70276,
+    "commissionedYear": null,
+    "summary": "Dholpur Combined Cycle Power Station — 330 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Dholpur Combined Cycle Power Station",
+        "url": "https://www.wikidata.org/wiki/Q15991671",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "pragati-i-combined-cycle-gas-power-station-q7237615",
+    "name": "Pragati-I Combined Cycle Gas Power Station",
+    "fuel": "gas",
+    "capacityMw": 330.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 77.25273,
+    "lat": 28.61514,
+    "commissionedYear": null,
+    "summary": "Pragati-I Combined Cycle Gas Power Station — 330 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Pragati-I Combined Cycle Gas Power Station",
+        "url": "https://www.wikidata.org/wiki/Q7237615",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "vadodara-power-plant-q17749958",
+    "name": "Vadodara Power Plant",
+    "fuel": "gas",
+    "capacityMw": 305.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 73.10143,
+    "lat": 22.37621,
+    "commissionedYear": null,
+    "summary": "Vadodara Power Plant — 305 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Vadodara Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q17749958",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "ghatghar-pumped-storage-power-station-q11971933",
+    "name": "Ghatghar pumped-storage power station",
+    "fuel": "other",
+    "capacityMw": 250.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 73.64942,
+    "lat": 19.53324,
+    "commissionedYear": null,
+    "summary": "Ghatghar pumped-storage power station — 250 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Ghatghar pumped-storage power station",
+        "url": "https://www.wikidata.org/wiki/Q11971933",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "madhya-pradesh-i-q108809407",
+    "name": "Madhya Pradesh I",
+    "fuel": "solar",
+    "capacityMw": 200.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 76.21528,
+    "lat": 23.22722,
+    "commissionedYear": null,
+    "summary": "Madhya Pradesh I — 200 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — Madhya Pradesh I",
+        "url": "https://www.wikidata.org/wiki/Q108809407",
+        "year": 2025
+      }
+    ]
+  },
+  {
+    "id": "gmr-vasavi-diesel-power-plant-q11971401",
+    "name": "GMR Vasavi Diesel Power Plant",
+    "fuel": "other",
+    "capacityMw": 198.0,
+    "status": "operating",
+    "operator": null,
+    "states": [],
+    "lon": 80.2702,
+    "lat": 13.0983,
+    "commissionedYear": null,
+    "summary": "GMR Vasavi Diesel Power Plant — 198 MW nameplate capacity in Wikidata, geocoded for the mythyl plant registry.",
+    "sources": [
+      {
+        "title": "Wikidata — GMR Vasavi Diesel Power Plant",
+        "url": "https://www.wikidata.org/wiki/Q11971401",
+        "year": 2025
+      }
+    ]
+  }
+]
